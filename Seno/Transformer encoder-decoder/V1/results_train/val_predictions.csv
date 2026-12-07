@@ -1,0 +1,3001 @@
+task_id,query_input,n_words,truth,pred_1,pred_2,correct@2
+TR00161,beno,1,oeno,oeno,qeno,True
+TR00161,hepel dalkal hotkes padulhu sokgo kiwo ora,7,orua,ora,ora,False
+TR00161,nipu nipu ora nowegami,4,wefamino,nowefami,nowevami,False
+TR00161,ombon ewisbir nipu nobelatde,4,oeluazceno,noaelasce,noaelagqe,False
+TR00161,nobelatde yutmipuga tehusu tunus ora,5,oraao,ora,rao,False
+TR00198,dasbal nobelatde teklore etak teklore demti dusan,7,dbsafan,dusanan,dusanan,False
+TR00198,meskanen ledano nipu baboyu gikat,5,gikalan,gikatan,gikatan,False
+TR00198,ora hotkes nogi ewadaro ora,5,oraan,oraan,ojraan,True
+TR00198,mukam,1,mukaean,mukaman,mukdman,False
+TR00198,ora tekla,2,teklaan,teklaan,tekdaan,True
+TR00216,pindolgi,1,binpolhi,binpolsi,binpojsi,False
+TR00216,nokumtu towodusyu osoki nobelatde moyuyekam,5,moyuyelam,moyuyewam,moyuyewam,False
+TR00216,tenine lisude,2,jisute,lisupe,lisute,False
+TR00216,owi padulhu,2,qaejlhj,fapulhu,fatulhu,False
+TR00216,ewopum sesnuham nogi kelit bokpe nipu,6,niqu,nifu,nibu,False
+TR00221,ora mobagi,2,bwbgggbwbggg,mgbggimgbggi,mgbgggmgbggi,False
+TR00221,dogeyu gegamosmi demti ewopum osoki owi,6,wggwgg,oowi,owwg,False
+TR00221,kanu,1,kakacu,kangkang,kanu,False
+TR00221,nobelatde tini teklore ora ayil neger,6,nwggnwgg,neggrneggr,neggrneg,False
+TR00221,sesokogi osoki dogeyu nipu ora renemi,6,rwngmirwngmi,rerenemi,rerengmi,False
+TR00300,ora yuti osoki tenine oli owi,6,lwh,lwz,twz,False
+TR00300,suhum,1,ctrtm,slhlm,rlhlm,False
+TR00300,kiwo,1,kzgn,kzgf,kzwf,False
+TR00300,nipu sinus palwa,3,prlwz,prlwr,pflwr,False
+TR00300,teklore supame temukubi nogi ora,5,lrf,lrr,trr,False
+TR00423,nerdita ora,2,jrv,jrrr,jrv,True
+TR00423,omo dogeyu dalkal,3,dvldvlvl,daldalkal,drldrlkrl,False
+TR00423,dusan nowegami nowegami osoki puwaso goso,6,gjgjsj,gjgjsj,gogoso,True
+TR00423,nowegami teklore dipobe,3,dddrpobe,didipobe,drdrpobe,False
+TR00423,sinus dalkal ayil,3,ayil,ayil,aydl,True
+TR00543,hotkes nowegami tenine tenrubemo agupo dalkal ewadaro,7,eawador,ewadaro,ehadaro,False
+TR00543,tunus nobelatde,2,ohebtaled,oobelatde,oobelated,False
+TR00543,suye goso mukik nobelatde dukho ora supame,7,usapef,usapee,supaee,False
+TR00543,gegamosmi teklore nipu towodusyu dukol nobelatde sayuke hepel,8,hepel,hepel,ehepel,True
+TR00543,mukik,1,hukik,ukik,ukikk,False
+TR00546,donade,1,ddonkdde,ddonnkde,ddonkde,False
+TR00546,nobelatde wanoyenim dogeyu kasre ora nobelatde teklore,7,ttekkoe,ttekklore,ttekklorre,False
+TR00546,yumapi,1,yumkppi,yyumkppi,yyumappi,False
+TR00546,tobu ora notalege,3,netolugu,notalege,notalegd,False
+TR00546,biktobu,1,bbikkttobbu,bbikkttobbu,bbikkttobb,True
+TR00590,nobelatde towodusyu agupo teklore magogi ora nowegami,7,wefamino,wegamino,wegamino,False
+TR00590,yawuwo nerdita,2,ditaner,ditaner,datiner,True
+TR00590,oli kisponrin lawut goso retiga mordeki nogi ewisbir,8,wiisibiire,wisbire,ewisbir,False
+TR00590,kelit hune nogi sipik gikat,5,kattgi,katgi,gatgi,False
+TR00590,ora alo wumo dumta irno,5,noirrn,noir,roir,False
+TR00645,nowegami lasidi teklore,3,drdlnrd,dwdlnrd,drdlnrd,True
+TR00645,punusi nipu ora hotkes lalolubi owi nobelatde,7,nudrlzddr,nubrlzddr,nubrlzddr,False
+TR00645,temukubi,1,hrmakhbv,hrmhkhbv,hrmhkhpv,False
+TR00645,nobelatde tehusu mobagi titwi,4,dvdwa,dvdwv,dvdwh,False
+TR00645,nokumtu weknilo ilunot teklore modukutpu nobelatde nobelatde,7,nudrlzddr,nubrlzddr,nubrlzddd,False
+TR00654,alo gegamosmi padulhu nipu nowegami yesiwam teklore,7,tnklxcn,tnklxrn,tnklxrn,False
+TR00654,nobelatde nobelatde garkuka itol nobelatde,5,nqbglctdg,nqbglctdg,nqbglctdg,True
+TR00654,nogi kiwo,2,kkwq,kkwq,kkwk,True
+TR00654,petuklat,1,pntdkljt,pntdkljt,pntdklnt,True
+TR00654,munsowe yutmipuga,2,ywtmkpwgc,ywtmkpwgc,ywtmkpwgw,True
+TR00671,goso nowegami koltibe minpi mukik ora,6,ooka,oora,oora,False
+TR00671,dipobe,1,didipobe,didipobe,dipobe,True
+TR00671,teklore,1,tektekaloke,tekteklore,tekteklofe,False
+TR00671,turmo supame lopikmil lopikmil,4,lolopikmil,lolopikmil,lolopikmil,True
+TR00671,supame wata,2,wawata,wawama,papama,False
+TR00684,itaweyi nobelatde nipu nobelatde nowegami nelibi,6,kubuno,libine,xibine,False
+TR00684,biktobu,1,tobebek,tobubik,tobubbk,False
+TR00684,supame hena,2,nahe,nahe,nahe,True
+TR00684,ubutdi,1,betdee,butdiu,betdiu,False
+TR00684,nudam supame,2,pamesu,pamesu,pamesu,True
+TR00689,sokgo retiga,2,reliya,reliya,reliqa,True
+TR00689,reruda nowegami sinus teklore nobelatde moli,6,moli,moli,moli,True
+TR00689,nipu,1,nijluj,nilu,nizu,False
+TR00689,pindolgi nobelatde misa hotkes nobelatde,5,noxelataze,noleladne,noleladne,False
+TR00689,babuke,1,xabaujge,xaluge,xaluue,False
+TR00757,mukik,1,mumukikmu,mumukikmu,mumpkikmu,True
+TR00757,palwa,1,palpalwapal,palpalwapal,palpplwapal,True
+TR00757,lalolubi ora wutu lisude,4,lilisudeli,lilisudeli,lilisudili,True
+TR00757,ewisbir palwa soliso elhuhes,4,elelhuhesel,elelhuhesel,eelhuhesel,True
+TR00757,dogeyu ora nokumtu,3,nonokujtuno,nonokumtuno,nonokumduno,False
+TR00764,uhu,1,uhu,uhu,uhuu,True
+TR00764,nipu,1,niyu,niyu,niku,True
+TR00764,lisude nobelatde nobelatde suye pila yutmipuga gegamosmi,7,pepamosmi,pepamosmi,fepamosmi,True
+TR00764,nipu kikyul amo oli gegamosmi gegamosmi nobelatde padulhu,8,gauulhuu,gauulhu,gamulhu,False
+TR00764,goso,1,poso,poso,posuo,True
+TR00928,nipu,1,ninipu,ninipu,ninupu,True
+TR00928,renemi gurumde ayil dogeyu,4,dodogeyu,dodogeyu,dodogeyu,True
+TR00928,mobagi nogi towodusyu nokumtu punusi nowegami rugewe,7,rurugewe,rurugewe,kukugewe,True
+TR00928,ora dukho,2,dukdukho,dukdukho,dukho,True
+TR00928,lemile gegamosmi wiyunkot nobelatde dumta oli,6,ooli,ooli,ooli,True
+TR00968,loma,1,muli,lima,limp,False
+TR00968,reye nobelatde,2,ndbtlptdd,nnbdlztdd,nnbdlutdd,False
+TR00968,sinus teklore,2,ttkldrt,tdklnrd,tnklnrd,False
+TR00968,ora,1,rui,irp,orp,False
+TR00968,supame widaso,2,whdzfx,whdzsn,wrdzsn,False
+TR01044,meskanen nobelatde suye kiwo,4,iiiiwo,eieiwo,yiyiwo,False
+TR01044,ora gikat muma,3,momomu,mumuma,mumuma,False
+TR01044,ute sayuke nipu,3,ninidu,ninidu,niniju,True
+TR01044,oli lorha letsani ahorpepo modukutpu lasidi rugewe dogeyu,8,lolooeyu,fofoieyu,roroueyu,False
+TR01044,towodusyu emnu medoru,3,memeroru,memeroru,memeforu,True
+TR01121,ahorpepo,1,tozpeexoa,tozxexoa,zozexopa,False
+TR01121,boswo ora wonityu ora,4,zao,zao,zao,True
+TR01121,nobelatde ora ora teklore wisima,5,aiaaui,aiuaei,aiuaui,False
+TR01121,kikyul,1,kutkeis,qutsis,sutsis,False
+TR01121,nogi beno,2,jove,voje,roje,False
+TR01134,ewisbir suye makyo ora osoki lopikmil,6,hwgufkltlo,mflpfkllo,mflpfkllo,False
+TR01134,hohogi,1,gfhkhkho,hlgfhlho,hlgfhtho,False
+TR01134,ninalu letsani teklore dogeyu ora nowegami,6,mwgxwancno,mfgxwbnlno,mfgxwbncno,False
+TR01134,dipobe,1,bbpldfdi,bbpldfdi,dfptbjdi,True
+TR01134,padulhu nipu gikat itaweyi,4,yewatxoi,wbyftfii,yfwbtfii,False
+TR01257,ewisbir,1,ewiisibiiri,ewiisibiiri,ewiisbiiri,True
+TR01257,wuriru gikat donade alpa nobelatde,5,lozejable,vojetable,vojejarbe,False
+TR01257,gegamosmi mordeki,2,uozlesi,uozlesi,uoplesi,True
+TR01257,siye nipu ora,3,ona,ona,opa,True
+TR01257,ora gegamosmi nobelatde wiyunkot ora nobelatde,6,lozejapze,joxetable,vojetable,False
+TR01314,teklore tunus ora,3,oopaan,ooraan,oolaan,False
+TR01314,renemi ora,2,oolaan,ooraan,oolaan,True
+TR01314,mukam teklore padulhu sokgo,4,soktokgoon,soksokgoon,soksokgoon,False
+TR01314,ekiru munsowe letlokar nelibi petuklat nipu lerolir nogi,8,nonogiin,nonogiin,nonogiin,True
+TR01314,kiwipar nipu nudam ubutdi misa,5,mimitaan,mimisaan,mimisaan,False
+TR01327,nelibi rupehi,2,rupeeheiin,rupehiin,rupeheiin,False
+TR01327,dalkal,1,dalkalan,dalkalan,dalkalean,True
+TR01327,itol,1,itolon,itolon,itoleon,True
+TR01327,lisude titwi goso,3,gosoon,gosoon,geosoon,True
+TR01327,goso retiga gegamosmi gegamosmi nobelatde,5,lobelatedeeen,fobelatdeen,gobelatdeen,False
+TR01359,ida,1,iqa,iaa,iha,False
+TR01359,ewadaro yutmipuga ora supame supame,5,sucame,sucame,sucame,True
+TR01359,nobelatde lawut rupehi misa,4,misa,misa,misa,True
+TR01359,palwa wiyunkot dogeyu padulhu,4,maqalhu,maaulhu,maeulhu,False
+TR01359,nobelatde ora uwu palwa demti nipu kuta,7,huga,huga,huga,True
+TR01361,nobelatde nobelatde lasidi,3,irisac,iyisal,idisal,False
+TR01361,ewadaro dogeyu gegamosmi retiga,4,abiher,agiter,anicer,False
+TR01361,mamo,1,omam,omam,ocam,True
+TR01361,nokumtu mordeki nowegami solum nipu dogeyu,6,uyebor,uyeboy,uyegoy,False
+TR01361,soliso garkuka ora supame ora,5,aro,aro,aro,True
+TR01504,supame silegako supame yopipu ora,5,ojbo,ojbo,ojao,True
+TR01504,dogeyu gurumde asibo,3,asiboa,asiboa,bsiboa,True
+TR01504,nobelatde sayuke lisude reye litepas,5,iitepasli,yitepasli,bitepasli,False
+TR01504,ora ayil ora nipu ewopum supame,6,supamesu,supamesu,supbmesu,True
+TR01504,misa nipu nobelatde suye hotkes,5,heotkeshot,hotkeshot,hotkeshot,False
+TR01587,padulhu letsani supame,3,emahusen,emavusen,emavusen,False
+TR01587,uhu misa padulhu nimeso,4,oseminon,oseminon,oseminon,True
+TR01587,dukho,1,ohqujon,ohqujon,ohzujon,True
+TR01587,imo,1,omion,omion,imion,True
+TR01587,nobelatde supame nipu ewisbir nowegami sinus yutmipuga butabosu,8,usiohadulun,usohazuhun,usohaluhun,False
+TR01629,amo,1,moa,moaa,moaqa,False
+TR01629,rakomiyo simos amo,3,moa,moaa,moqaa,False
+TR01629,lawut reruda pindolgi logumen,4,loguqmeqnlo,mengulolo,menguqlolo,False
+TR01629,nipu teklore mukam alpa sesnuham,5,sesnuuhaamses,hamnusesses,hamsusesses,False
+TR01629,dimi amo,2,moa,moaa,moa,True
+TR01690,gonupen teklore pishe goso pindolgi nobelatde,6,nobevatde,nobelatde,nobelatde,False
+TR01690,dogeyu,1,momemu,momeyu,momemu,True
+TR01690,emnu munsowe retiga boswo bonkam,5,baonakaama,bonkam,monkam,False
+TR01690,mobagi,1,momami,momami,momagi,True
+TR01690,nobelatde gurumde aruyimok gilu gegamosmi ora,6,ora,ora,ora,True
+TR01756,amo teklore ora nokumtu,4,nujumjo,nurumjo,nuaumjo,False
+TR01756,lisude,1,lusuei,lusesi,luseci,False
+TR01756,sayuke alpa goso hepel nipu,5,nuwi,nuxi,nufi,False
+TR01756,nipu,1,nugi,nuxi,nusi,False
+TR01756,retiga nudam gonupen punusi oli walo,6,wola,wola,wola,True
+TR01915,ewopum misa pishe oli mobagi lisude nowegami ewisbir,8,ewisbirwa,ewisbirwa,ewisbirwa,True
+TR01915,ora nowegami nobelatde padulhu,4,pazdulhupa,padulhupa,padulhupa,False
+TR01915,walo,1,walowa,walowa,galowa,True
+TR01915,dimi nogi,2,fogina,nogina,fogina,True
+TR01915,sesokogi ora,2,orara,orara,oraara,True
+TR01966,suye ayil dasbal nobelatde uni ewisbir demti nipu,8,sugina,suqina,suqina,False
+TR01966,hotkes,1,qevhowha,cevhovha,cevwovha,False
+TR01966,teklore dimi,2,pidida,pifida,pigida,False
+TR01966,gurumde eskunla meskanen nowegami nobelatde,5,eeoawjenona,seaaweeqona,seaaiqeqona,False
+TR01966,dira,1,uadida,qagida,qafida,False
+TR02030,odisa padulhu itaweyi supame ora tekla hokme,7,vocue,hokme,vokme,False
+TR02030,ora sesnuham yutmipuga supame supame piwedum,6,vivevuu,giwedum,piwedum,False
+TR02030,dogeyu,1,voyevu,vovevu,voveyu,False
+TR02030,tekla amebu ora nipu nipu minetsa,6,uinetsa,uivetsa,uinetsa,True
+TR02030,ewopum widaso nokumtu,3,uokumtu,vokumtu,vokuutu,False
+TR02039,bipayu natuno yayi wanoyenim nobelatde hepel goso nunan,8,nauiannu,nunannu,nunannu,False
+TR02039,towodusyu wutu dalkal dogeyu lopikmil,5,lopaikmillo,lopikmillo,lopikmillo,False
+TR02039,linseme gegamosmi boswo nipu puwaso ewadaro,6,ewadaroe,ewadaroe,ewadaroe,True
+TR02039,kanpi hepel ewadaro,3,ewadaaroe,ewadaroe,ewadaraoe,False
+TR02039,bonkam ora ayil,3,ayila,ayila,ayaila,True
+TR02054,nobelatde leloda hotkes nudam ora,5,ltara,lsara,llara,False
+TR02054,yutmipuga,1,yetmopagoya,yutmipugaya,ybtmipugaya,False
+TR02054,tihubuk ora lisude tuyi,4,nisuta,tuyita,tiyuta,False
+TR02054,tenine,1,tbnenita,tbninbta,tbnbnbta,False
+TR02054,ora ora nokumtu dipobe nobelatde ora,6,lsara,llara,llara,False
+TR02293,gegamosmi,1,gegegamosmiga,gegegamosmiga,gegegamzsmiga,True
+TR02293,nobelatde,1,nonobexatdena,nonobexatdena,nonobehatdena,True
+TR02293,hepel nobelatde leloda wutu,4,wuwutuwa,wuwutuwa,wuwutuwa,True
+TR02293,nokumtu emnu,2,ememnuma,ememnuma,ememnzma,True
+TR02293,ora hepel lorha,3,codcodhala,xoxodhala,cocoihala,False
+TR02383,nobelatde hademkon,2,hokdxmkpn,hkdxmkyn,hkdomkyn,False
+TR02383,ora retiga reyupi supame teklore lisude padulhu tobu,8,tybn,tybn,tybn,True
+TR02383,reyupi ayil nobelatde lerolir,4,lorhlkr,lorylsr,lorylfr,False
+TR02383,nipu reye ledano lorha,4,lyrhf,lyrhk,lyrhc,False
+TR02383,lawut leloda suktar ora,4,prf,yrk,prk,False
+TR02391,nipu lasidi supame ora ulne,5,ulije,ude,ufe,False
+TR02391,ewisbir nipu,2,linu,fihu,lihu,False
+TR02391,ora nipu pindolgi padulhu,4,havudzu,nabujfu,nabujzu,False
+TR02391,lisude nipu dogeyu,3,oesu,voyequ,boyequ,False
+TR02391,pindolgi dogeyu lerolir,3,felofil,dejodij,dejojij,False
+TR02458,lisude nudam worpa ora beno,5,dbdnno,dedeno,dbdbnl,False
+TR02458,weknilo teklore nogi,3,nlnxii,nlnlii,nlnlqi,False
+TR02458,ora,1,lxra,oora,llra,False
+TR02458,hotkes dogeyu,2,vlfxieyuq,flflibyu,flflibyu,False
+TR02458,kikyul uwu magogi reye pindolgi,5,rinzinnllahr,rinrinfolii,rinrinfllii,False
+TR02501,dogeyu,1,dogeyu,dogfyu,dogeyu,True
+TR02501,letsani nelibi nokumtu ora solum,5,solsk,soluk,soluk,False
+TR02501,kanpi,1,kalpi,kalpi,kflpi,True
+TR02501,tenine,1,telile,telile,telilf,True
+TR02501,bokpe nogi dogeyu tenrubemo gegamosmi ora,6,orf,ora,ora,False
+TR02550,nowegami nipu,2,oifuun,tifuun,fifuun,False
+TR02550,rugewe,1,xgmeceen,xufeceen,yufeceen,False
+TR02550,nobelatde ora gegamosmi goso,4,fotoon,fofoon,fofoon,False
+TR02550,dogeyu nowegami emnu kewen,4,fexeoen,feceten,meceten,False
+TR02550,muma nobelatde lalolubi yalpepo ora padulhu,6,fcfumiuun,fafurnuun,fafurnuun,False
+TR02564,towodusyu atiliye dogeyu,3,dpgfyv,dpgfyv,dpgfyv,True
+TR02564,lalolubi nowegami tenine hokme dimi dasbal,6,dbsbbl,dbsbbl,dbsbbl,True
+TR02564,dusan,1,dpsvn,desen,desvn,False
+TR02564,teklore,1,tzdljrz,tzklerz,tzklere,False
+TR02564,ora ora supame yikge,4,yddgex,ydkgz,yjkgz,False
+TR02575,kiwo hotkes,2,hetkes,hetkes,hetekes,True
+TR02575,ledano ayil supame ora walo nogi,6,novgiv,nege,nevge,False
+TR02575,pishe retiga kumere,3,kuvmere,kemere,kevmere,False
+TR02575,rehor,1,reher,reher,rpher,True
+TR02575,hotkes ulne,2,flne,plne,ulne,False
+TR02642,retiga nowegami gegamosmi nipu,4,puni,puni,puni,True
+TR02642,ahorpepo,1,popehola,popehota,popehora,False
+TR02642,notalege,1,gefetano,gefetano,gegetano,True
+TR02642,wutu,1,tuwu,tuwu,tufu,True
+TR02642,nowegami dogeyu,2,yudnge,yugedo,yufedo,False
+TR02673,gonupen,1,nuwennoga,nuwennoga,nuwengoga,True
+TR02673,adi,1,akida,akida,awida,True
+TR02673,ora pebohum,2,iohumwepa,gohumpepa,iohumpepa,False
+TR02673,ora honelo yuti wanehim gurumde,5,uumkenuga,rumdeguga,guremduga,False
+TR02673,nipu kikyul kisponrin nobelatde supame miyimas,6,masmyyima,yimasmima,miyamisma,False
+TR02713,dusan,1,dusandu,dusandu,ducandu,True
+TR02713,lopikmil dilumutor gikat mukik yegebos dukho nokumtu,7,nokumuuno,nokumtuno,nikumtuno,False
+TR02713,gikat lalolubi letsani puma,4,qunapu,pumapu,pumapu,False
+TR02713,ora,1,orao,orao,ocao,True
+TR02713,ewisbir nobelatde babuke kewen ariyu pishe matnetsi,7,matnetsimat,matnetsimat,macnetsimat,True
+TR02725,ewisbir teklore munsowe nowegami ora lalolubi retiga nipu,8,nbhnni,nbpnni,nbpcni,False
+TR02725,nipu pindolgi dilumutor letlokar teklore ora rupehi dogeyu,8,vhgxjndo,dhgxyndo,dhgxyndo,False
+TR02725,teklore nobelatde dogeyu padulhu owi lisude,6,lqscdmli,lbsndxli,lbsndxli,False
+TR02725,teklore,1,txclwrbtek,txklhrxtek,txkllrbtek,False
+TR02725,weknilo dukol dogeyu ora munsowe ekiru,6,xkbrce,xkbrne,xkbrne,False
+TR02756,dogeyu asibo teklore goso,4,foso,boso,qoso,False
+TR02756,hotkes nobelatde lalolubi,3,laloluli,laloluli,lalnluli,True
+TR02756,matnetsi,1,maoneosi,maoneosi,maoneosn,True
+TR02756,nudam nelibi palwa koltibe,4,uoldile,foldipe,foloipe,False
+TR02756,amo,1,amo,amo,amn,True
+TR02763,ubi,1,qbeu,qbeu,qbzu,True
+TR02763,rehor yegebos nipu nudam rebir,5,rvbzrre,raberre,rqberre,False
+TR02763,teklore,1,taklkratek,taklkratek,tkklkratek,True
+TR02763,lisude,1,lesqdali,lesqdali,lesldali,True
+TR02763,sayuke hogohabi,2,hfgfhrbuho,hkgkhwbeho,hfgfhrbzho,False
+TR02823,dogeyu nobelatde gegamosmi nogi tukek ora,6,ora,ora,ora,True
+TR02823,gehokil,1,gehokil,gehokil,gekokil,True
+TR02823,boyoru ora puwaso teklore pindolgi,5,iglodeip,pildolgi,pikdolgi,False
+TR02823,misa goso teklore,3,teklore,erolket,teklore,True
+TR02823,nelibi,1,kelibi,belibi,jelibi,False
+TR02850,dogunti bonkam pinabo,3,ginaco,qinaco,ginaco,True
+TR02850,dogeyu goso ora gegamosmi nobelatde supame amo,7,amo,amo,amo,True
+TR02850,meskanen kikyul yikge palwa ora reye dipobe,7,yikowe,uiwoie,uiwoie,False
+TR02850,ora teklore nobelatde hotkes dalkal,5,etlval,ualbal,oalbal,False
+TR02850,ora,1,ora,ora,ara,True
+TR02861,wisima nowegami,2,weyomino,weyamino,noweyami,False
+TR02861,uwu emnu ora,3,rao,rao,roa,True
+TR02861,nogi moyuyekam,2,momoyuyecom,yuyecammo,moyuyecyam,False
+TR02861,tobu,1,otuo,tototu,tocu,False
+TR02861,teklore bokpe hotkes nudam ora ora ayil,7,aayil,yila,yila,False
+TR02867,kanpi poras nipu ora,4,ofa,oxa,osa,False
+TR02867,ruyeyi,1,suzezi,suzezi,suzeei,True
+TR02867,ora,1,osa,osa,oxa,True
+TR02867,nogi lawut,2,maxuh,maxuu,maxuk,False
+TR02867,ruyeyi oli teklore gurumde nedeyagu,5,oejeejyaajuuj,oeeezahu,oeeezahuj,False
+TR02910,gehokil gegamosmi dusan retiga,4,sewetigaan,xexexixaan,xexetigaan,False
+TR02910,dogeyu sesokogi suye gegamosmi neger kanu,6,kavkavnuun,kakanuun,kakanuun,False
+TR02910,rupehi nobelatde nipu,3,ninipuun,ninipuun,ninixuun,True
+TR02910,hademkon natuno meskanen mukam demti oli magogi,7,mamagovgivin,mamagogiin,mamagogiin,False
+TR02910,goso,1,xyxysyon,xyxyxyxyon,xyxysyon,True
+TR02922,rebir,1,riber,riber,rwber,True
+TR02922,wiyunkot,1,twknuyiw,toknuyiw,twknuyiw,True
+TR02922,dogeyu nokumtu nogi amo,4,omw,oma,oma,False
+TR02922,puma goso lisude,3,edqusil,edusil,edusil,False
+TR02922,nipu owi ayil,3,ljya,liya,lwya,False
+TR03028,turmo ora itaweyi koltibe pindolgi tagak retiga,7,roexediqa,xexezima,xexeziea,False
+TR03028,ahorpepo gikat aspulha nipu meskanen,5,seyqatet,seseeyajel,seseeyaajel,False
+TR03028,nipu yuboga,2,wuwuzoea,eeuzoma,eeuzooa,False
+TR03028,dalkal hemik letlokar ora hune palwa,6,poalovarga,nanaloa,nananoa,False
+TR03028,dusan sesnuham,2,qeqlufas,yeyyeyjunak,yeyyeyjunao,False
+TR03105,supame wutu nobelatde pene lisude,5,yisude,yisude,zisude,True
+TR03105,misa amebu ora nobelatde ora retiga,6,eetiza,eetiga,eetiga,False
+TR03105,tenrubemo padulhu mordeki ekiru nipu,5,nipu,nipu,nipu,True
+TR03105,gisubu tagak,2,zazaz,zazaz,tagak,True
+TR03105,mukik ayil gehokil nobelatde misa,5,misa,misa,misa,True
+TR03125,ulne supame pindolgi pindolgi sayuke,5,saydka,sayuke,sayeke,False
+TR03125,padulhu letsani itol nobelatde ora amo,6,amk,amo,amo,False
+TR03125,teklore teklore,2,teklora,teklore,taklore,False
+TR03125,nobelatde nobelatde,2,nobelatdq,nobelatde,nobelatda,False
+TR03125,yanahu teklore,2,teklora,teklore,teklore,False
+TR03198,ora nowegami hotkes yutmipuga nobelatde,5,boexafpezo,pexafxezo,pexafpezo,False
+TR03198,nudam,1,pauvb,paybu,payzu,False
+TR03198,nipu nobelatde,2,bovpaxhvrf,zezafpezo,zexafpezo,False
+TR03198,ora nobelatde dogeyu nobelatde,4,pezabllbo,tebabledo,tebabxedo,False
+TR03198,renemi pindolgi tunus ewisbir,4,kigpife,gifgine,gifniie,False
+TR03208,towodusyu,1,ooxrkuntu,ooxoeutzu,ooxoduutzu,False
+TR03208,sinus lalolubi ewadaro norumot pindolgi nobelatde ayil dukol,8,yulrs,yuluo,yulos,False
+TR03208,supame walo,2,ramr,raso,ramo,False
+TR03208,nipu emnu gikat pinabo tekla dumta nipu,7,iipuu,iiku,iiqu,False
+TR03208,dipobe,1,yiqrie,yiqobue,yiqoce,False
+TR03221,kuta ubi,2,ibwin,ubiin,ubwin,False
+TR03221,irno supame yilmikli magogi nowegami moyuyekam ora,7,oraan,oraan,oraan,True
+TR03221,eskunla ayil gegamosmi temukubi ora,5,oraan,oraan,oraan,True
+TR03221,lisude supame nobelatde lisude tagak,5,tagakan,tagakan,tagakan,True
+TR03221,nudam,1,widafan,wudafan,wudakan,False
+TR03261,renemi teklore,2,tekjope,tektekjope,tekjope,True
+TR03261,lisude ora,2,ota,opa,oja,False
+TR03261,nobelatde wisima teklore suye teklore ayil,6,ayqj,aayij,ayij,False
+TR03261,nopu,1,nonopu,nonopu,nononu,True
+TR03261,nokumtu,1,nonokumtu,nonokumtu,nokumtu,True
+TR03263,ayil ora,2,yaora,yaora,yaora,True
+TR03263,kisponrin puwaso aspulha ora teklore ora,6,yaora,yaora,yaora,True
+TR03263,sipik wumasa ora,3,yaora,yaora,yaora,True
+TR03263,moli medoru kelit titwi,4,linaita,diaiata,diaaata,False
+TR03263,nobelatde rakomiyo nipu siye,4,fezisa,fezisa,fezisa,True
+TR03287,ayil,1,iyslya,iyalya,iyaaya,False
+TR03287,itol misa ora megober petuklat teklore padulhu mukik,8,mihuqhma,mipupma,mizupma,False
+TR03287,nobelatde ora,2,acrora,arora,acrora,True
+TR03287,pila miyimas pindolgi walo teklore lopikmil nokumtu magogi,8,modiqdama,movivama,molivama,False
+TR03287,boyoru supame,2,samemusa,sauemusa,saaemusa,False
+TR03323,litepas goso nogi pila nakuyot wisima nipu,7,mqne,puni,pgni,False
+TR03323,gegamosmi pila worpa wure hademkon nudam hepel hepel,8,mclhc,pclhc,hcpcl,False
+TR03323,kumere ora boyoru nobelatde oli aspulha seko walo,8,lumwy,lmwy,lmws,False
+TR03323,dipobe hokme,2,mchmk,mchmk,mchmkm,True
+TR03323,ayil nudam dogeyu,3,geyuuduo,yudoge,yugedo,False
+TR03445,nobelatde,1,depatbenona,depatbenona,devatbenona,True
+TR03445,ora teklore,2,geokattekta,fefotekta,loretekta,False
+TR03445,yayi,1,yiyaya,yiyaya,viyaya,True
+TR03445,pindolgi solum koltibe suye,4,yesusa,yesusa,yesusa,True
+TR03445,nobelatde hepel goso pedumi,4,midupepa,midupepa,midupepa,True
+TR03464,omo,1,omoo,omoo,omlo,True
+TR03464,nipu,1,nipuni,nipuni,niluni,True
+TR03464,nogi dimi,2,dimidi,dimidi,dimldi,True
+TR03464,ora,1,orlo,orlo,orao,True
+TR03464,nipu lopikmil,2,llpikmillo,lopikmillo,llpikmillo,True
+TR03518,pishe atiliye,2,auimize,auimize,auimizd,True
+TR03518,yutmipuga demti medoru yanahu nobelatde towodusyu,6,rouobuqwu,rouobuqwu,rouobuqzu,True
+TR03518,minetsa gikat,2,hilau,hilau,hilau,True
+TR03518,ruyeyi,1,vbcbcb,vuceci,vuzeci,False
+TR03518,goso yalpepo tekla supame,4,wbtaqe,wutaqe,qutaqe,False
+TR03523,nokumtu titwi dusan ora supame,5,duxaxmeesu,duxaxesu,dulaxesu,False
+TR03523,wisima teklore,2,eestowetek,eevwocetek,eeswocetek,False
+TR03523,nobelatde hurnumpe,2,puwsuxaehur,suzyuxaehur,sucyuxaehur,False
+TR03523,ora nobelatde nudam hotkes ega,5,epae,ecae,eoae,False
+TR03523,misa puma,2,uuxapu,auxapu,auuapu,False
+TR03560,dimi palwa,2,pulwupal,pulwjpal,pylwfpal,False
+TR03560,tekla,1,tykljtek,tyklftek,tyklytek,False
+TR03560,ora kutlosito modukutpu dogeyu dogeyu,5,dignysdo,dmgcysdo,dxgnyddo,False
+TR03560,hotkes dimi nogi,3,nmgcno,nxgrno,nxgrno,False
+TR03560,aspulha kisponrin,2,kcspfnrrnkis,kcspxnrrnkis,kgspxnrrnkis,False
+TR03600,sayuke ora worpa nokumtu ariyu aspulha wisima eskunla,8,rskznlh,zskbnln,zskbnln,False
+TR03600,dipobe goso ora,3,trh,jrj,nrn,False
+TR03600,ora gehokil nipu amo,4,jmz,zmt,lmv,False
+TR03600,dumta nipu nobelatde sinus nobelatde nipu dogeyu ripewabu,8,rvpjwhbd,rnprwnbd,rnprwjbd,False
+TR03600,renemi boyoru letsani retiga hurnumpe tawengago kukuru,7,khkzrb,kdkbrd,kdkbrh,False
+TR03623,nogi,1,nigup,nigu,niga,False
+TR03623,ewisbir,1,jwisbfr,ewisbir,ewisbur,False
+TR03623,tunus luba,2,labu,luba,labu,True
+TR03623,nedeyagu lalolubi ora nudam marbe,5,mfrba,mfrbf,mfrbf,False
+TR03623,dogeyu tobu,2,rubup,tubu,tfbu,False
+TR03702,nobelatde teklore ora ora,4,ebura,orara,obara,False
+TR03702,itaweyi supame wutu ayil baboyu nipu,6,uponna,upinna,ipunna,False
+TR03702,supame nipu reyupi ora ubutdi,5,idbububa,idtububa,idtububa,False
+TR03702,dogeyu rebir,2,riberra,riberra,rebirra,True
+TR03702,padulhu lisude magogi kiwipar goso,5,osogga,osogga,osogga,True
+TR03726,rugewe,1,rsrsgcm,rsrsgcwm,rmrmgcwm,False
+TR03726,misa,1,mgmgi,mgmjsy,mgmgsy,False
+TR03726,supame hokme dusan pishe teklore tunus,6,tstsnss,tmtmncs,tstsnss,True
+TR03726,nobelatde reye pishe,3,pqspac,pgspgshw,pqspgshw,False
+TR03726,letsani,1,lctlctsinq,lctlctsyng,lmtlctsyng,False
+TR03764,ora wata ora,3,oqra,ora,orav,False
+TR03764,asibo towodusyu amo,3,fmf,amo,amo,False
+TR03764,kiwo emnu petuklat ora nipu,5,nipu,nipu,nipu,True
+TR03764,dogeyu dogeyu medoru,3,mkdfru,medoru,medork,False
+TR03764,odisa sinus nakuyot,3,nkkkpkt,nakuyot,nakuyovt,False
+TR03805,ora sinus goso mobagi,4,mabigo,mabigo,mabigo,True
+TR03805,ora minetsa beno,3,yone,bone,bone,False
+TR03805,hepel supame sinus,3,sunis,sunis,sunbs,True
+TR03805,teklore teklore ayil towodusyu,4,towauusyo,towudusyo,towudusyo,False
+TR03805,nakuyot,1,nukoyaq,nukoyat,nakuyot,False
+TR03842,wure,1,bude,buke,puke,False
+TR03842,kelit koltibe dipobe,3,wiboue,pibone,wibone,False
+TR03842,supame tenine sipik baboyu wanoyenim lerolir,6,sekoeid,lekolik,lekoeik,False
+TR03842,beno ora nowegami supame supame dogeyu nobelatde nokumtu,8,goduyau,godufmu,zodufmu,False
+TR03842,hepel towodusyu,2,aopowuefu,mopowusyu,fopowueku,False
+TR03852,rakomiyo,1,qaqosieo,qaqoqqiso,qaqoqqiqo,False
+TR03852,tekla teklore ora itaweyi misa sayuke nudam,7,tuqjaqz,mucaq,muxaq,False
+TR03852,mobagi lisude goso suye,4,yuee,ruse,ruxe,False
+TR03852,nogi kiwo,2,jiqvoq,jiqvoq,jiqqoq,True
+TR03852,tekla dogeyu lasidi ewopum odisa dasbal pindolgi letsani,8,rezyaai,kesaari,kesaari,False
+TR03904,ora,1,osa,osa,oxa,True
+TR03904,nogi ora petuklat yikge,4,eiqme,oiqame,eiqame,False
+TR03904,gegamosmi ora yayi,3,jiju,oaxi,oaei,False
+TR03904,ora,1,osa,osa,oxa,True
+TR03904,ora amebu,2,anehu,asehu,axehu,False
+TR03985,yokage ora reruda ewadaro gegamosmi demti,6,demiti,demti,demti,False
+TR03985,ayil supame,2,supame,supiame,supame,True
+TR03985,sehupu,1,sehiuqpu,sehiupu,sehiupiu,False
+TR03985,misa gurumde,2,guaumde,gurumde,gurumdeq,False
+TR03985,kikyul temukubi ewisbir,3,ewiiqsbia,ewisbir,ewisbiir,False
+TR04006,tekla towodusyu amebu simos,4,iimo,bivob,bivob,False
+TR04006,solum,1,olum,uouuv,ouuuo,False
+TR04006,logumen yumapi,2,huhumapi,huvayi,huvayi,False
+TR04006,nobelatde nowegami lisude nobelatde,4,wokeuacme,wokeuacme,wokeuacme,True
+TR04006,misa ora,2,oaa,oaa,oaa,True
+TR04022,nowegami teklore nerdita sesnuham,4,hajmnssmsses,hgmnsmsseses,hgmnssksses,False
+TR04022,rebir rupehi kewen weryo nudam wisima oli amebu,8,bamcoa,bamesa,bgmgaa,False
+TR04022,rupehi sesnuham dasbal nobelatde dogeyu,5,scsksudo,yagedodo,yggedodo,False
+TR04022,ripewabu nogi supame,3,mcsgscsu,mksgsgsu,mksgossu,False
+TR04022,lasidi nobelatde palwa,3,sisgopal,wgsclpal,wgpglpal,False
+TR04205,gegamosmi towodusyu wisima amo pindolgi supame,6,sqpazsqpazhe,susupazmez,susuzpame,False
+TR04205,nokumtu pindolgi,2,pqndozgpqndozgbi,piznpizndozlgiz,piznpizndozlgi,False
+TR04205,lisude sinus nobelatde hepel letlokar palwa,6,pazlpazlwa,palpalwa,pazlpazlwaz,False
+TR04205,nobelatde dukol,2,dqkozgdqkozg,duzduzkozl,duzduzkol,False
+TR04205,latlitpi,1,latlatwitpi,latlatliztpiz,latlatlqtpq,False
+TR04209,demti,1,femfemti,demdemti,pemdemti,False
+TR04209,nipu,1,ninipu,ninipu,ninifu,True
+TR04209,retiga behokhal beno demti dogeyu,5,dodogeyu,dodogeyu,totogeyu,True
+TR04209,lisude magogi teklore misa lisude sesokogi,6,sesesokogi,sesesokogi,sesesokofi,True
+TR04209,wanoyenim wumasa petuklat supame gegamosmi hademkon,6,hahademkan,hahademkon,hahadaemkon,False
+TR04239,miyimas nunan nipu dogeyu,4,yobeyyu,poseku,poseku,False
+TR04239,ayil teklore moyuyekam,3,yokuyyeoaq,yokukeway,yokukewam,False
+TR04239,walo yikge dukol yokage pene,5,tere,beqe,seqe,False
+TR04239,ahorpepo supame,2,eukahe,eubaye,eubahe,False
+TR04239,modukutpu,1,pogunuwsu,pogunuwsu,poguwuwsu,True
+TR04249,nipu hepel ewopum ora ayil kisponrin honelo,7,honeloj,honelo,honelo,False
+TR04249,linseme ora,2,ora,ora,oraj,True
+TR04249,natuno,1,natunj,natuno,natujno,False
+TR04249,reye,1,roeye,reye,reyoe,False
+TR04249,palwa nowegami teklore,3,ttkljrt,ttkldrt,teklore,False
+TR04273,nogi,1,nonoqi,nonoqi,nonomi,True
+TR04273,lisude palwa dogeyu amo teklore,5,xexeulore,zeqzeqlore,zeqzeqlore,False
+TR04273,petuklat,1,tetedualap,tetezuqlaz,tehezuqlaz,False
+TR04273,dogeyu sipik,2,sisirixo,sisiviq,sisilig,False
+TR04273,tuyi nipu emnu,3,ememnu,ememnu,ememnu,True
+TR04283,letsani nipu itol dimi,4,imoidin,ikibin,ikibin,False
+TR04283,kisponrin nowegami ora teklore dulmi ora gegamosmi towodusyu,8,uwsubowiotiun,uysudoowotun,uysudouwotun,False
+TR04283,punusi nobelatde tunus nowegami,4,imoageuolin,ikaeeuonin,ikaeeuolin,False
+TR04283,amo hepel petuklat hotkes gegamosmi ayil amo letsani,8,inoasitiejin,ilaqtelin,ilaqtejin,False
+TR04283,muma,1,akukan,akukan,akuman,True
+TR04371,suhum ega yilmikli,3,iriliin,yildikliin,yilikliin,False
+TR04371,kisponrin magogi nipu ewopum ora,5,aoan,aroan,aoan,True
+TR04371,nokumtu,1,aoutuun,auunun,auutun,False
+TR04371,palwa dogeyu nipu goso,4,goson,gosoon,gosoon,False
+TR04371,boyoru ora nogi owi tawengago ora emnu meskanen,8,reskakecen,daskenen,daskejen,False
+TR04374,dusan dogeyu towodusyu nowegami nudam ora kelit dusan,8,naud,nasud,nusad,False
+TR04374,supame tekla tehusu,3,uhuhet,usuhet,usuhet,False
+TR04374,ewisbir amo goso,3,osog,osog,osog,True
+TR04374,ute oli soliso,3,osilo,osilos,osilo,True
+TR04374,sesnuham gurumde banol nowegami padulhu,5,uhludep,uhludap,uhludup,False
+TR04391,ayil ayil goso lerolir ilunot supame pindolgi,7,pindopgi,rifolrin,rinfolui,False
+TR04391,surye luba,2,dauu,dalu,palu,False
+TR04391,aspulha nogi lalolubi hotkes hotkes nipu wanehim dalkal,8,kaudau,malral,malfal,False
+TR04391,hotkes,1,keshev,keshoh,keshov,False
+TR04391,nowegami supame hemik,3,mimhae,hemim,hemim,False
+TR04460,irno ora dasbal nobelatde wisima nobelatde butabosu,7,subotinu,subotabu,subotabu,False
+TR04460,yayi aspulha teklore seko rupehi ora padulhu,7,hudulpa,hudulpa,hudufpa,True
+TR04460,odisa gegamosmi wisima towodusyu,4,kupueiofo,yuduswoto,yuduswoko,False
+TR04460,renemi,1,minere,minere,minexe,True
+TR04460,nopu rupehi,2,hiperu,hiperu,hipedu,True
+TR04513,gegamosmi,1,kezlaxodxi,geraroxri,gexaroxri,False
+TR04513,ora gegamosmi tunus,3,eueij,eueuj,yueuj,False
+TR04513,nobelatde ewopum,2,ynygul,ebouur,ebouud,False
+TR04513,supame behokhal,2,gesovyac,gemobyac,geyobyac,False
+TR04513,misa,1,mira,mixa,mira,True
+TR04586,sayuke,1,siyckm,siyckm,siycky,True
+TR04586,dusan goso retiga,3,rytcgu,rytcgi,rytqgi,False
+TR04586,puma ora dogeyu moyuyekam kikyul reno,6,rmnw,ryni,ryni,False
+TR04586,palwa ora mobagi,3,mubggo,mibigc,mwbigc,False
+TR04586,uwu uhu,2,chc,chc,cho,True
+TR04597,nobelatde seyoti nipu tekla ayil nipu,6,viju,viju,vixu,True
+TR04597,nowegami ora nobelatde dusan lemile,5,eife,tegife,eei,False
+TR04597,kelit,1,ei,ei,eii,True
+TR04597,pishe idi hotkes nude,4,uxe,vuxe,vuxe,False
+TR04597,gikat,1,ia,ia,iaa,True
+TR04600,sipik,1,skpkk,sipik,sipkk,False
+TR04600,bipayu tuyi etak padulhu nogi ora kisponrin lasidi,8,laskdk,lasidi,lcskdk,False
+TR04600,itaweyi oli,2,slm,oli,olk,False
+TR04600,uhu,1,uhw,uhu,uhw,True
+TR04600,nobelatde ora nobelatde,3,nohelatde,nqbglctdg,nobglctdg,False
+TR04637,ewadaro teklore ulne ayil,4,liaa,yila,yila,False
+TR04637,ora ekiru nokumtu supame,4,suqame,suqame,suame,True
+TR04637,hepel towodusyu ubi,3,oya,icu,igu,False
+TR04637,ahorpepo nobelatde tihubuk,3,pugujiy,uihucul,uihucul,False
+TR04637,hohogi reyupi nokumtu,3,wuhawqa,nolumuu,nulumuo,False
+TR04659,hotkes basel hotkes nobelatde ewisbir ayil,6,aayil,aayil,aayil,True
+TR04659,temukubi,1,eemuvumi,eeemuvumi,eemuvumi,True
+TR04659,reye dalkal retiga dalkal ora nokumtu nobelatde,7,nonomelaeoe,nomelaeoe,nonomelaeoe,True
+TR04659,pebohum dasbal yutmipuga nowegami hotkes alpa ora asibo,8,asico,aasimo,aasiao,False
+TR04659,meskanen gehokil siye aspulha,4,aasaulxa,asasoulha,asasaulha,False
+TR04691,wumo,1,omuwa,omuw,amuw,False
+TR04691,nipu tunus dogeyu lisude,4,eaumim,eausil,edusil,False
+TR04691,danilwo ora eyo,3,oye,oye,oye,True
+TR04691,padulhu wanehim kanpi,3,ipnak,imnak,ipnak,True
+TR04691,hokme lopikmil pila gegamosmi,4,imsaomageg,imsomaded,imsomageg,False
+TR04759,turmo latlitpi logumen,3,lolumen,loeumen,loeumen,False
+TR04759,padulhu nipu letsani padulhu magogi elhuhes,6,elhuhes,elhuhes,elhuhes,True
+TR04759,amebu,1,amevu,amegu,amepu,False
+TR04759,amo nuder,2,lubep,nuber,nubep,False
+TR04759,mukik nobelatde ora,3,ora,ora,ora,True
+TR04833,hepel ora supame dogeyu nowegami teklore gegamosmi,7,gemosmige,gegamosmi,gamosmige,False
+TR04833,ayil megober nobelatde ora ora ora,6,rao,rao,rao,True
+TR04833,padulhu supame,2,supame,supame,pamesu,True
+TR04833,nipu,1,puni,nipu,puni,True
+TR04833,yutmipuga amo dukol padulhu supame ora ayil nudam,8,damnu,nudam,damnu,True
+TR04866,nipu mamo,2,qaxoon,qaqoon,qavoon,False
+TR04866,towodusyu matnetsi supame amo ewadaro hotkes,6,lovveuen,loxoewen,loxmewen,False
+TR04866,dogeyu,1,hokecuun,hokecuun,horecuun,True
+TR04866,itol letsani,2,peewapiin,pexwariin,pexdariin,False
+TR04866,oli hepel padulhu ewadaro sayuke,5,daaukeen,wacuoeen,wacuveen,False
+TR04876,itaweyi,1,itaweyita,itaweyita,btaweyita,True
+TR04876,owi yalpepo lopikmil reruda titwi,5,titwita,titwita,titwita,True
+TR04876,wumasa,1,wumasawa,wumasawa,wumahawa,True
+TR04876,teklore nobelatde nobelatde supame lisude,5,lisudela,lisudela,lisudela,True
+TR04876,nobelatde,1,nbbelatdena,nobelatdena,nbbelatdena,True
+TR04963,supame teklore nobelatde yikge dukol ora,6,auoan,aroan,aroan,False
+TR04963,sibadat magogi,2,iuomamin,imozamin,izozamin,False
+TR04963,dukgese hotkes nipu ora ora ayil koltibe,7,esikloben,ezijlojjen,ezijlojben,False
+TR04963,gikat bokpe tunus,3,sunukun,sunuzun,sunukun,True
+TR04963,logumen nipu padulhu lisude ora,5,aroan,aroan,aroan,True
+TR04996,goso asibo hotkes nobelatde,4,momobelasde,momobelasde,momoaekasde,True
+TR04996,nipu supame,2,rurupale,ruruoale,susupale,False
+TR04996,supame wanehim ora,3,ooqa,ooqa,oora,True
+TR04996,nopoben pindolgi,2,ooimdokgi,ooimdolgi,pimpimdolgi,False
+TR04996,ora hotkes petuklat,3,ooectukkat,pepetuklat,ooesujkas,False
+TR05017,palwa,1,wagzgv,kazav,iazav,False
+TR05017,reruda soliso,2,cgvgcg,covico,covico,False
+TR05017,suye sesnuham,2,rgwpgcgc,rawxucec,rawuxgce,False
+TR05017,gilu megober palwa amo,4,koa,woa,wga,False
+TR05017,sayuke teklore goso,3,ygqg,coqo,cgqo,False
+TR05038,nobelatde goso dogeyu nobelatde supame gikat letsani,7,ixaistel,ifastel,ihastel,False
+TR05038,owi nowegami,2,iwagewof,ieagewof,ieagewoh,False
+TR05038,dogeyu nipu,2,upif,upif,upih,True
+TR05038,norumot,1,toeurof,toeurof,toeuroe,True
+TR05038,litepas dusan rabok ora,4,aro,aro,aro,True
+TR05055,nipu sesokogi,2,sesocmoiisa,sesoronisa,sesooofisa,False
+TR05055,rupehi amo kekutem towodusyu goso rebir,6,redirra,reiirra,reiirra,False
+TR05055,wuriru teklore tukek ora hotkes nobelatde nobelatde,7,nuodelaudena,nokelacmena,nokelackena,False
+TR05055,umet dusan borumbisi,3,focrumbisiba,aorumsisiba,morummisiba,False
+TR05055,danilwo pene ayil uma ora,5,orara,orara,orara,True
+TR05057,padulhu hepel emnu,3,enuuma,enouma,ennuma,False
+TR05057,supame ora supame,3,tuqanesa,tuqanesa,tuqenesa,True
+TR05057,retiga hepel misa nudam,4,oueanna,oueanna,oueana,True
+TR05057,teklore padulhu nobelatde nobelatde eskunla,5,ettuostsa,etluomasa,etluomasa,False
+TR05057,walo,1,hamowa,hamowa,htmowa,True
+TR05163,ora adi teklore ewisbir padulhu dukol modukutpu,7,madgkgtpg,madgkgtpg,madgkgtpg,True
+TR05163,hotkes nokumtu ora nobelatde,4,nabqlmtdq,nabqlmtdq,nqbqlmtdq,True
+TR05163,gurumde nobelatde mogi pishe supame ora,6,grm,grm,qrm,True
+TR05163,dusan nogi misa puba,4,pgbm,pgbm,pgbm,True
+TR05163,pila,1,pulm,pulm,palm,True
+TR05300,retiga,1,tigare,tigare,tigarej,True
+TR05300,retiga aspulha gegamosmi hena,4,nahe,nahe,nahe,True
+TR05300,ninalu ora kikyul suktar,4,tsrsuk,tarsuk,tarsuk,False
+TR05300,ora tunus wanoyenim nipu,4,puni,puni,nipu,True
+TR05300,nunan nobelatde,2,belatdeno,belatdeno,belajtdeno,True
+TR05301,dipobe ora boyoru lemile nobelatde,5,beieaqecona,seaaiqecona,seaaiqecona,False
+TR05301,adi misa ayil goso amebu nipu palwa dogeyu,8,nuvesoda,nuvesoda,nuvesoda,True
+TR05301,erok nobelatde poras nakuyot,4,inozumana,noizucana,noizucaana,False
+TR05301,owi nobelatde osoki wutu reyupi supame rebe,7,qegira,qegera,qeqera,False
+TR05301,ora tekla nobelatde nowegami,4,bivazlecona,bivalecona,bivalecona,False
+TR05336,nipu marbe nipu,3,iu,ui,nipu,False
+TR05336,supame,1,supame,supame,supsme,True
+TR05336,nobelatde nudam,2,yudax,nudam,udam,False
+TR05336,nipu,1,nipu,nipu,nips,True
+TR05336,ora medoru,2,xedoye,medoyu,medoxu,False
+TR05346,osoki,1,hshkb,hshkb,hshkx,True
+TR05346,amebu nudam kasre padulhu turmo ora tobu,7,tzbf,tdbn,tdbj,False
+TR05346,dogeyu punusi nelibi lasidi magogi dukol demti supame,8,sfpalmx,sjppmt,sjppmx,False
+TR05346,dogeyu kelit gegamosmi muma munsowe dukol,6,dfkzd,djkdl,djkdl,False
+TR05346,esede dalkal nobelatde uwu nowegami wutu,6,wjtj,wjtj,wftj,True
+TR05430,kisponrin,1,eiujoylih,gimlohlih,gimlohnih,False
+TR05430,ewisbir nowegami natuno minetsa rebir nipu dusan sinus,8,mihuu,mihum,mihum,False
+TR05430,nogi nipu ora teklore ayil,5,awij,asif,auif,False
+TR05430,nobelatde teklore ninalu nobelatde,4,lozejatde,jovefapze,jovefapze,False
+TR05430,didikti,1,xixieni,zixiepi,zixieni,False
+TR05450,padulhu,1,uhluyfak,uhluoar,uhluyar,False
+TR05450,teklore,1,erolmeo,erolmev,erolvev,False
+TR05450,gurumde ayil teklore,3,exolleu,erolxex,erolxeq,False
+TR05450,palwa hepel,2,leaeh,leaeh,lereh,True
+TR05450,loma petuklat,2,ealvueea,ealvueea,eaeavuee,True
+TR05482,rupehi supame basel tobu,4,tobu,tobu,tobu,True
+TR05482,pindolgi miyimas punusi yayi dusan,5,disal,dusaq,dusap,False
+TR05482,ora ayil,2,gyil,ayil,gyil,True
+TR05482,gegamosmi hotkes modukutpu nobelatde misa litepas pishe,7,pishe,pishe,pishe,True
+TR05482,lisude,1,laside,lisude,liside,False
+TR05486,makrisno boyoru,2,boboloru,boboyoru,boboyoru,False
+TR05486,hotkes dukgese,2,dukdukgefe,dukdukgese,dukdukgele,False
+TR05486,kelit,1,kekelit,kekelit,kekefit,True
+TR05486,dogeyu nobelatde nowegami gegamosmi petuklat ora kisponrin,7,kifkifpolrip,kikkikpolril,kiskispolril,False
+TR05486,honelo gikat nobelatde,3,fobobelatde,lolobelatde,fofobelatde,False
+TR05530,banol nowegami,2,nlwehamiin,nowebamiin,nowefamiin,False
+TR05530,ora dogeyu,2,sovlyuun,yobeyuun,sobeyuun,False
+TR05530,ora,1,oraan,oraan,ooaan,True
+TR05530,modukutpu,1,moyufuokuun,moyufuokuun,moyufufkuun,True
+TR05530,lerolir weknilo owi gegamosmi,4,bebamlsmiin,bebamosmiin,hebamosmiin,False
+TR05549,tuyi,1,suyi,suyi,euyi,True
+TR05549,nobelatde palwa natuno nobelatde,4,nooelause,noaelasce,noqelaise,False
+TR05549,temukubi,1,semuxuhi,semujuai,semujuoi,False
+TR05549,nobelatde,1,noaelagee,noaelasce,noaelaise,False
+TR05549,dogeyu supame goso dogeyu,4,coteyu,cofeyu,coveyu,False
+TR05697,palwa nudam ora ayil,4,avyjl,gyol,gyovl,False
+TR05697,nobelatde nobelatde supame goso nobelatde hurnumpe wata,7,wltl,wgtg,wgtg,False
+TR05697,mukam,1,makgm,mfkgm,makgm,True
+TR05697,lasidi goso lopikmil nudam tuyi,5,tfyt,tayo,tayt,False
+TR05697,magogi dogeyu misa nipu letsani simos eskunla boris,8,bzrts,buros,buros,False
+TR05700,bokpe,1,epktb,epkob,jpkob,False
+TR05700,gegamosmi muma nogi hotkes seko eskunla teklore poras,8,sarop,sarop,zarop,True
+TR05700,dusan boyoru gisubu ora kuke,5,ekzk,ekuk,ekuk,False
+TR05700,reruda,1,fdurer,adurer,jdurer,False
+TR05700,gegamosmi boyoru demti dogeyu nudam,5,madun,madun,mudan,True
+TR05853,nudam wuriru duya dogeyu,4,ioledu,ioledu,moledu,True
+TR05853,supame ora supame,3,buyave,buyave,buyafe,True
+TR05853,padulhu,1,gauucyu,gauucyu,gauuyyu,True
+TR05853,rebir,1,iesii,iesii,iesie,True
+TR05853,ilunot,1,cueoki,icueok,icueek,False
+TR05873,gurumde hotkes hotkes ombon,4,vmbvn,cmbcn,vmbcn,False
+TR05873,ayil gegamosmi reyupi lawut nobelatde suye misa,7,mwso,mwso,mdso,True
+TR05873,ewisbir tuyi ega teklore nobelatde teklore,6,tzkljrz,tsklcrs,tsklcrs,False
+TR05873,hotkes nipu suhum yilmikli nobelatde,5,nvbllhtds,ncbslotds,ncbslhtds,False
+TR05873,gegamosmi yalpepo pila tunus nobelatde supame kikyul sorenti,8,sjrzntd,scrsntw,scrsntw,False
+TR05954,yegebos wumo lemile umet suye nobelatde,6,qdtmlqbanno,kdtmlqbanno,kdtxlqbanno,False
+TR05954,loma ora,2,mrao,srgo,aroo,False
+TR05954,tuyi dipobe,2,qbapuddi,qbapuddi,qbapaddi,True
+TR05954,nipu retiga tobu yayi nowegami kanu honelo,7,xolknuhho,glknghho,glknuhho,False
+TR05954,gegamosmi nobelatde nokumtu aruyimok dusan teklore nogi asibo,8,obisaa,gbusaa,abusaa,False
+TR05974,teklore wisima lisude supame tunus,5,puauf,pujuo,pujuo,False
+TR05974,nipu bipayu nobelatde pedumi retiga,5,nexita,nexika,nexica,False
+TR05974,itaweyi ewopum,2,eweotuz,eaotui,eaotuq,False
+TR05974,mobagi ora nuder,3,juqev,juzev,juhev,False
+TR05974,tuyi boyoru,2,xoyeovu,xocovu,xoconu,False
+TR06020,suktar hepel,2,lepehen,lepehen,qepehen,True
+TR06020,supame,1,edapusen,epapusen,erapusen,False
+TR06020,ripewabu,1,ubawepirun,ubawepirun,ubawepiwun,True
+TR06020,ewopum nobelatde nobelatde goso palwa,5,awlapan,awlapan,awlapan,True
+TR06020,punusi boyoru nobelatde supame gegamosmi lasidi,6,idisalin,idisalin,idisalin,True
+TR06048,dogeyu,1,docgeyuda,dogeyuda,dcgeyuda,False
+TR06048,aspulha tenrubemo gisubu lasidi ora nobelatde nokumtu,7,nozkumtuna,nokumtuna,nokumtuna,False
+TR06048,nogi donade gehokil luba,4,lubala,lubala,lubala,True
+TR06048,gegamosmi palwa amo mordeki dadomral,5,dadomrazlda,dadomralda,dadomralda,False
+TR06048,hepel nipu supame letlokar nowegami teklore,6,tekloreta,tekloreta,tekloreta,True
+TR06081,tuyi,1,tiyu,tiyu,tivyu,True
+TR06081,emnu,1,uvmne,umne,uvmne,True
+TR06081,tunus nobelatde dogeyu modukutpu,4,muvdukuspo,mudukutpo,mudukutpov,False
+TR06081,misa nobelatde,2,noebaxetda,nebadetdo,nebaxetdo,False
+TR06081,renemi temukubi,2,tumukibe,tumukibe,tumukibe,True
+TR06119,nowegami ora nobelatde gegamosmi yalpepo,5,eadledo,qedhoza,qedzoza,False
+TR06119,gegamosmi mordeki sinus ora nipu wuriru nopoben nokumtu,8,toyuwpu,tucuwzo,tucuwlo,False
+TR06119,kuke,1,qeyu,qecu,qeyu,True
+TR06119,supame sorenti lopikmil elhuhes nudam,5,tavuw,xanuw,tavuw,True
+TR06119,worpa,1,cajlo,cajho,cajdo,False
+TR06154,wisima pishe,2,pashw,pbshw,pbshx,False
+TR06154,behokhal ora ora,3,hrt,hrt,hres,True
+TR06154,ora pishe teklore padulhu,4,psdllhl,psdmlhm,pwdmlhm,False
+TR06154,lasidi,1,letsbda,ltsbda,ltsbdb,False
+TR06154,teklore baboyu wiyunkot nokumtu titwi gehokil,6,gwhgkzl,gwhgkal,gwhgkbl,False
+TR06470,nokumtu nowegami kukuru ora pene,5,vnvpen,vnvpen,vnvpen,True
+TR06470,supame,1,cmypssen,cmypssen,vmypssen,True
+TR06470,turmo reno,2,fnvron,fnvron,fnvron,True
+TR06470,lalolubi ewisbir,2,rzbszwvin,rzbszwvin,rzbsfwvin,True
+TR06470,tunus dogeyu wiyunkot ewopum dogeyu nogi,6,sgynin,zgynin,zgfnin,False
+TR06785,nogi nowegami nerdita latlitpi,4,lmtlutpu,lmtlutpu,latlutpu,True
+TR06785,wisima titwi palwa,3,pmlwm,pmlwm,pmlwm,True
+TR06785,mordeki dogeyu sehupu,3,sqhgpg,sqhgpg,sqhgpm,True
+TR06785,modukutpu,1,madgkgtpg,madgkgtpg,madgkmtpg,True
+TR06785,padulhu misa weknilo soliso teklore ewisbir,6,mwusbur,qwusbur,ewusbur,False
+TR06825,nipu nowegami palwa dasbal ayil nowegami,6,ioagewonno,izagewozno,izagewonno,False
+TR06825,rupehi nowegami,2,fqxkbalrno,iqageworno,fqxgbwfrno,False
+TR06825,bokpe simos,2,wlqfwsi,sfmfssi,sfqfssi,False
+TR06825,itaweyi tiwuso retiga,3,agiterre,agiterre,agiterre,True
+TR06825,norumot amebu misa rupehi dusan loma bipayu,7,urapibbi,uyapibbi,uyapibbi,False
+TR06973,nobelatde mobagi,2,mopefi,mosaxi,mosaoi,False
+TR06973,lopikmil nobelatde supame dalkal hotkes,5,hodgez,hobaes,hokaes,False
+TR06973,dogeyu ora kanpi ora tagak supame,6,suoame,sugame,sugame,False
+TR06973,tule,1,kule,aule,gule,False
+TR06973,dogeyu,1,uoxeyu,aoxeyu,ooxeyu,False
+TR06982,ora dogeyu hokme padulhu ora,5,xaora,gaora,gaora,False
+TR06982,ora kuta tekla tobu itol,5,ioaita,ioaita,uoaita,True
+TR06982,hemik,1,tiipeha,oihjeha,siejeha,False
+TR06982,nogi reye umet,3,keruma,neuuma,benuma,False
+TR06982,teklore nokumtu nobelatde weknilo sinus dukol,6,iojbuda,zoasuda,zorsuda,False
+TR06985,wanehim nowegami,2,njwzgvmf,nbwrgnmv,nbwrgnmur,False
+TR06985,ora tunus retiga mordeki teklore,5,tbkllrb,txklhrx,txklbrr,False
+TR06985,nobelatde boyoru,2,bjyjrp,bbybrh,bbybrh,False
+TR06985,mukik ubi uma dogeyu egul,5,zgpl,bghl,bgnl,False
+TR06985,kumere yesiwam dasbal supame,4,snptmz,srpxmb,srpxmb,False
+TR07053,supame ayil biktobu modukutpu,4,mcdrkatpj,mldrkrtpr,mldrkatpa,False
+TR07053,itaweyi pishe nipu ora supame ewisbir,6,bwosbxr,kwtsbwr,kwosbwr,False
+TR07053,sesnuham tuyi,2,tjyw,tiyw,tiyf,False
+TR07053,kuta seko,2,skkd,sskc,sskl,False
+TR07053,ubutdi renemi hotkes seko gegamosmi retiga ayil teklore,8,ttklcrb,tsklcrs,tkklurk,False
+TR07094,nipu ayil tuyi irno gegamosmi dipobe ora elhuhes,8,eukureb,euquqeb,eukuqeb,False
+TR07094,mukik nipu,2,ytzf,yiyu,wiyu,False
+TR07094,amo kisponrin yokage sokgo dipobe nipu hepel nobelatde,8,yokeuabge,yokeuacge,yokeuacge,False
+TR07094,bipayu neger demti,3,oevwi,mevwi,oevwi,True
+TR07094,palwa dogeyu gegamosmi tunus nobelatde eskunla ora,7,oaa,oaa,oaa,True
+TR07174,retiga letsani lopikmil dalkal puwaso temukubi nobelatde,7,joxenavce,joxehapze,joxehapfe,False
+TR07174,ora,1,ota,ota,oto,True
+TR07174,ginan,1,iimam,iipaj,iijaj,False
+TR07174,supame hotkes ora soliso esede,5,euefe,eoefe,eoeze,False
+TR07174,supame renemi dogeyu tekla ora,5,ona,ona,ona,True
+TR07211,nokumtu,1,nonokumtu,nonokumtu,nokumtu,True
+TR07211,pindolgi ora ayil,3,aayil,aayil,ayil,True
+TR07211,supame biktobu muma,3,mumuma,mumuma,mumumaz,True
+TR07211,gehokil sesnuham owi aspulha,4,asaspulha,asaspulha,asaspulhaz,True
+TR07211,gegamosmi dumta,2,duduma,dumdumta,dumdumtaz,False
+TR07213,bipayu koltibe irno letsani,4,qeyqeyxasi,qeyqeyxasi,qeyqeyxasi,True
+TR07213,nobelatde,1,sogeqayie,sosogeqayie,sogeqayie,True
+TR07213,nowegami nudam nobelatde supame rugewe,5,mumubere,wuwubere,wuwubere,False
+TR07213,temukubi eskunla pinabo punusi,4,uuuusuxi,uuusuxi,uusuxi,False
+TR07213,bokpe,1,gopue,gopgopue,gopgopbe,False
+TR07224,gegamosmi hepel dipobe boyoru nowegami sinus,6,sonczsi,soncssi,sonassi,False
+TR07224,lisude,1,losctmli,loscdmli,liscdmli,False
+TR07224,tekla,1,tkklitek,tkklmtek,taklmtek,False
+TR07224,kelit,1,kklqtke,kklqtke,kklotke,True
+TR07224,nowegami mordeki nowegami mobagi ewadaro itdoni temukubi dogeyu,8,dugmycdo,dugkycdo,digmycdo,False
+TR07240,sinus ora,2,ora,ora,oqra,True
+TR07240,ora dasbal,2,dasbal,dasbal,daqsbal,True
+TR07240,nobelatde boyoru rebir nipu tukek ubi,6,uubii,ubi,ubii,False
+TR07240,punusi sokgo renemi aspulha nobelatde ega,6,ega,ega,ega,True
+TR07240,litepas goso litepas gikat demti ayil nobelatde,7,mobelatde,robelatde,fobelatde,False
+TR07325,nogi nobelatde supame nipu dusan wisima,6,wisinawa,wisinawa,wisidawa,True
+TR07325,simos nobelatde ombon kelit misa,5,disama,fisama,nisama,False
+TR07325,dipobe dalkal osoki retiga hademkon,5,hadedkogha,hadeokovha,hadenkovha,False
+TR07325,dogeyu,1,dogeyuda,dogeyuda,dogeyoda,True
+TR07325,sesokogi,1,sesokogisa,sesokogisa,sesokoghsa,True
+TR07342,nudam,1,nudam,nudam,vudam,True
+TR07342,teklore beno dipobe,3,dipobe,dipobe,dipobe,True
+TR07342,bokpe erok,2,ebok,ebok,eook,True
+TR07342,nowegami pindolgi gonupen tawengago towodusyu nipu banol,7,banov,banoj,banop,False
+TR07342,walo yopipu sinus,3,sinus,sinus,inus,True
+TR07396,padulhu,1,lgfmfgh,dflhgpm,dflhlpm,False
+TR07396,gegamosmi rakomiyo,2,ylmzklra,mayayara,mayayarm,False
+TR07396,demti ora ahorpepo ora wata,5,fdwd,tmwl,tmwm,False
+TR07396,nogi neger towodusyu,3,sxdzwztfy,wadgsygta,wadgsygta,False
+TR07396,padulhu,1,lgfmfgh,dflhgpm,dflhlpm,False
+TR07563,irno nipu nipu ora amo tunus ayil mordeki,8,xiqezoe,pipevow,piperow,False
+TR07563,wumasa hotkes nipu owi omo,5,voo,voo,roo,True
+TR07563,retiga ora,2,wao,wao,aao,True
+TR07563,amo padulhu,2,muiuqua,muiuqua,quiuqua,True
+TR07563,misa adi pindolgi yuboga danilwo palwa,6,naqaq,bauac,facay,False
+TR07625,nipu nobelatde ora tihubuk lalolubi,5,lhlomuci,mamomuci,mhmomuci,False
+TR07625,hotkes gurumde hotkes esede makrisno,5,nhkritno,nhlsitoo,nalsitoo,False
+TR07625,yayi itaweyi,2,iuhewoeyei,iuaxezi,iuhxezi,False
+TR07625,etak nogi misa nobelatde,4,oocemhtde,oocematde,oocemaude,False
+TR07625,dukgese sinus,2,seiouse,tiout,siout,False
+TR07638,lasidi nipu hotkes ora,4,ora,ora,ora,True
+TR07638,suye minetsa dusan teklore ora,5,ora,ora,ora,True
+TR07638,gikat dukho nipu dogeyu dogeyu towodusyu,6,oowoyusyu,bowolusyu,oowoyusyu,True
+TR07638,dipobe,1,yikowe,yikowe,oikowe,True
+TR07638,nowegami,1,nowebami,nowebami,nowekami,True
+TR07770,nowegami,1,omewacia,zitajeao,zitajeho,False
+TR07770,gegamosmi nipu ora nokumtu nogi nipu,6,lugi,buzi,buzi,False
+TR07770,supame nobelatde sayuke basel,4,leeup,fehna,feexa,False
+TR07770,suye nogi nobelatde,3,ueepmwedo,pezafpezo,pezahpezo,False
+TR07770,litepas,1,gecafyi,caffeyi,cafgeyi,False
+TR07892,gegamosmi nobelatde,2,uoiesaaee,uoiesaaee,uoiesaake,True
+TR07892,tekla nowegami,2,uodenati,uodenati,uodenati,True
+TR07892,tenine mogi nobelatde tekla boyoru,5,iofoyu,iofoyu,iofoyu,True
+TR07892,esede gegamosmi dogeyu lerolir,4,seyosiy,seyosiy,seyosiy,True
+TR07892,kuta,1,xuaa,xuaa,ruaa,True
+TR07963,pila mordeki,2,dekokor,dekimor,rekimor,False
+TR07963,tagak,1,tatagak,gakta,gaktag,False
+TR07963,palwa borumbisi nowegami nobelatde ora baboyu silegako,7,sisilegako,legakosi,legakosi,False
+TR07963,dukgese lisude misa ora,4,oora,oora,oora,True
+TR07963,ora nipu yanahu ora nowegami reye goso,7,gogoso,sogo,sogo,False
+TR07976,mobagi butabosu,2,bvtbbpsvba,bvtbbpsvba,bvtbbpsvba,True
+TR07976,kisponrin,1,kmspsnrmnka,kmspsnrmnka,wmspsnrmnka,True
+TR07976,ayil esede ora supame ora nowegami,6,nmwcgymgna,nmwcgymgna,nmwcgymgna,True
+TR07976,eskunla idi norumot nobelatde nokumtu nobelatde dukol,7,dykslda,dykslda,dykmlda,True
+TR07976,ida nowegami,2,npwfgbmjna,npwfgbmjna,npwfgbmjna,True
+TR08033,demti nelibi nudam supame nobelatde dogeyu supame koltibe,8,sijbejo,kijtebo,kiftebo,False
+TR08033,walo,1,wofa,wofa,woza,True
+TR08033,meskanen mordeki,2,mevdiko,mepdiko,mefdiko,False
+TR08033,pila,1,xafi,pafi,paji,False
+TR08033,osoki hotkes ayil dukho,4,dokhu,dokhu,lokhu,True
+TR08090,tule,1,tple,tple,tule,True
+TR08090,nipu,1,nppu,nppu,nppp,True
+TR08090,ora kanu,2,kpnu,kanu,kpnu,True
+TR08090,nobelatde ayil,2,aypl,aypl,ayil,True
+TR08090,dasbal yanahu nobelatde ora,4,orp,ora,ora,False
+TR08201,lisude,1,lzsuye,lzslye,lzslge,False
+TR08201,pedumi,1,keylmz,keylmz,ieylmz,True
+TR08201,palwa ora danilwo nowegami,4,nowebami,nowejami,nowejamz,False
+TR08201,lerolir yawuwo renemi adi kisponrin itaweyi,6,zeaweyi,iwaweyi,imaweyi,False
+TR08201,nipu hademkon,2,hagemnon,hagemnon,hagemdon,True
+TR08229,nipu teklore boyoru,3,kohoau,nokodu,noiobu,False
+TR08229,dogeyu nude,2,cuse,cuse,zuse,True
+TR08229,nelibi yokage wisima,3,iieiya,iieiba,gieiba,False
+TR08229,gehokil nobelatde dumta pila,4,yiua,biaa,biaa,False
+TR08229,kelit basel ewisbir itaweyi koltibe pishe hena ayil,8,ania,ania,akia,True
+TR08316,nobelatde magogi tiwuso kelit simos nobelatde logumen,7,menpulo,mengulo,menjulo,False
+TR08316,itdoni palwa pindolgi soliso nipu,5,uponi,puni,unin,False
+TR08316,ora ora itaweyi puwaso gonupen,5,sennuogo,pennugo,sennugo,False
+TR08316,ewadaro ora,2,rao,rao,rao,True
+TR08316,sinus,1,nussi,nussi,sinus,True
+TR08338,sesokogi ora,2,ora,ora,ira,True
+TR08338,teklore dogeyu nogi kelit,4,yilih,yelih,yglih,False
+TR08338,teklore gegamosmi sesnuham padulhu,4,targlhg,darulhu,darulhu,False
+TR08338,gurumde nobelatde mukik reruda demti,5,rimxi,remhi,rgmhi,False
+TR08338,amo tuyi muma logumen sipik,5,sidiy,sidiy,sidiy,True
+TR08346,nipu,1,upin,upin,upiq,True
+TR08346,neger gegamosmi nudam wisima dipobe nokumtu,6,utmukbn,utmukon,utmukon,False
+TR08346,nowegami hepel,2,pepeh,pepeh,qepeh,True
+TR08346,linseme,1,emesnir,emesniv,emesnip,False
+TR08346,tihubuk,1,kubuhit,kubuhit,kubukit,True
+TR08355,nogi adi dogunti,3,luouiigodo,lusyiiodo,lusyidodo,False
+TR08355,tobu rehor nobelatde tuyi,4,ziyutu,biyutu,biwutu,False
+TR08355,goso ora ora padulhu,4,duqmuqadpa,guqmuuapa,guqkusapa,False
+TR08355,pila tukek pindolgi alpa nogi,5,ojiono,oisono,oiqono,False
+TR08355,ora donade nokumtu,3,luupwusono,puppupono,opuryuqno,False
+TR08363,supame nakuyot,2,tyyekkr,twyikqn,twyikon,False
+TR08363,nude,1,oder,odin,oden,False
+TR08363,kisponrin ora boyoru hotkes palwa supame,6,omkpes,omopis,omupis,False
+TR08363,hotkes,1,soktyh,soktyh,ssktyh,True
+TR08363,nogi oli,2,slw,wlk,slk,False
+TR08486,ora nogi ewisbir didikti,4,diniunida,tidikdida,tidiktida,False
+TR08486,misa,1,samima,samima,samuma,True
+TR08486,gegamosmi botit supame ledano,4,nodalela,nodalela,nidalela,True
+TR08486,neger dusan ora yawuwo lisude towodusyu,6,yuduswotota,yuduswotota,yuduswotota,True
+TR08486,nerdita ora letlokar munsowe lasidi nowegami ora,7,raora,raora,ravora,True
+TR08496,mordeki loma,2,joma,poma,joma,True
+TR08496,pirnu,1,pivnu,pivnu,pipnu,True
+TR08496,walo ewopum munsowe lisude nipu,5,nipu,nipu,nipu,True
+TR08496,ora hotkes puwaso,3,pkwaso,puwaso,pkwaso,True
+TR08496,beno lisude norumot goso lisude nobelatde,6,nobepatde,nobehatde,nobepatde,True
+TR08527,nipu dukho,2,tuaho,tuaho,tumho,True
+TR08527,hepel,1,leth,herel,hefel,False
+TR08527,tunus retiga wisima mobagi,4,mopaui,modaii,modaui,False
+TR08527,nipu agupo amo lisude nuder,5,rehun,nuter,nuter,False
+TR08527,kikyul ewisbir,2,mirsiwe,ewisrir,ewisdir,False
+TR08529,nowegami nowegami nobelatde,3,edtalebob,edtalebox,edtalebox,False
+TR08529,pirnu ida tenrubemo imo,4,iao,oai,iao,True
+TR08529,siye letsani,2,ibastel,ixastel,ibastel,True
+TR08529,yokage suktar,2,ratkuas,ratkus,aratkus,False
+TR08529,tukek,1,kekut,kekut,keket,True
+TR08624,lalolubi,1,lalalolubi,lalolubi,lalalolubi,True
+TR08624,palwa misa pinabo,3,pipizubz,pipivabo,pipinabo,False
+TR08624,titwi sipik misa pindolgi lisude,5,giguge,lilisude,liligude,False
+TR08624,nobelatde kelit itaweyi,3,ituwpyi,iitaweyi,iitawpyi,False
+TR08624,wumo teklore,2,geugoge,geggegloge,geggeggoge,False
+TR08632,nobelatde hepel dusan misa amebu ora tenrubemo ora,8,aro,aro,aro,True
+TR08632,gegamosmi mobagi pishe koltibe,4,ebitlok,ebitlok,ebitlok,True
+TR08632,nipu punusi mobagi marbe,4,ebram,ebram,ebrar,True
+TR08632,hune,1,enuh,enuh,eruh,True
+TR08632,nowegami amo,2,oma,oma,oma,True
+TR08679,supame,1,lqpvnzlqpvnz,lqpvmzsu,lqpqmusu,False
+TR08679,nipu palwa wisima,3,wcsenvwcsenv,wysymqwysymq,wysymuwysymq,False
+TR08679,punusi misa,2,mesvmesv,mdsvmdsv,mysqmysq,False
+TR08679,ora rupehi logumen palwa hurnumpe lopikmil,6,lipcklipckmel,ljpdkmyllykkmyl,ljpdkmyllykkmcl,False
+TR08679,dalkal eskunla worpa nobelatde,4,ojbzlvtdzojbzlvtdz,njbzlvtdznjbzlvtdz,njbzlvtdznzbzlvtdz,False
+TR08695,mobagi sipik ute loma hotkes mukam,6,eammu,kammu,kammj,False
+TR08695,nogi,1,nogj,gino,ginj,False
+TR08695,ora,1,rao,rao,tao,True
+TR08695,itaweyi puwaso nobelatde ayil,4,ayjl,yila,yiza,False
+TR08695,dogeyu hokme nakuyot norumot petuklat,5,tuklatje,tuklatpe,tukljtpe,False
+TR08724,hotkes hemik ewisbir esede goso lisude ubi,7,uvi,uri,uri,False
+TR08724,emnu,1,eefu,egfu,egvu,False
+TR08724,sinus,1,mihum,mifui,mihum,True
+TR08724,nudam,1,huxag,huxag,huvag,True
+TR08724,walo,1,qafo,qayo,qado,False
+TR08778,itaweyi nokumtu nokumtu dogeyu modukutpu rebir danilwo,7,feponyoon,fapinyoon,fapinyion,False
+TR08778,aspulha ora petuklat,3,revumnevan,ruvamnevan,revumnavan,False
+TR08778,umet,1,qeouen,eouven,uoeven,False
+TR08778,nogi odisa supame padulhu gegamosmi ayil owi,7,iyuin,iyoin,oyiin,False
+TR08778,teklore osoki nobelatde gegamosmi lawut worpa,6,yotraan,yotraan,yotraan,True
+TR08828,goso petuklat ewisbir lerolir,4,aogaauj,deiocij,deiocii,False
+TR08828,kikyul ora amo gegamosmi munsowe nobelatde gikat worpa,8,noiga,oojha,moiha,False
+TR08828,nudam nipu pindolgi asibo teklore makyo,6,caaoo,cazqo,cazoo,False
+TR08828,pila wuke,2,nuae,muze,nuze,False
+TR08828,wumo,1,oudo,oueo,oueu,False
+TR08840,goso nobelatde nobelatde,3,aobelatede,aobelatde,mobelatde,False
+TR08840,teklore nobelatde lalolubi hepel lasidi,5,lasidi,lasidi,lasidi,True
+TR08840,itaweyi nobelatde supame ewopum ora ora,6,ora,ora,ora,True
+TR08840,ora nobelatde towodusyu soliso,4,seoleiseo,soliso,suliso,False
+TR08840,garkuka supame lisude nobelatde pindolgi koltibe ora,7,ora,ora,ora,True
+TR08853,goso rupehi ewopum dogeyu ora,5,oma,oxa,oxa,False
+TR08853,nowegami ora pindolgi goso sinus,5,jipuu,yituy,yituy,False
+TR08853,dilumutor gikat sayuke emnu siye palwa nogi ayil,8,aeit,aeir,aeir,False
+TR08853,nobelatde retiga aspulha,3,anvurna,ayvurna,ayvurva,False
+TR08853,tawengago yayi hotkes kiwipar,4,qicigai,qicivax,qicivax,False
+TR08923,itdoni,1,ztdoji,itdoni,itdoji,False
+TR08923,padulhu tuyi retiga sinus supame kikyul reruda,7,reruda,reruda,reruda,True
+TR08923,kiwipar emnu,2,twxu,ewxu,twxu,True
+TR08923,itaweyi pirnu supame yayi hotkes punusi nobelatde amo,8,awo,aio,ako,False
+TR08923,hepel emnu tekla,3,tekla,tekla,tekla,True
+TR09021,imo umet dusan gegamosmi,4,gbgxmlsmega,gegamosmiga,geglmosmiga,False
+TR09021,kisponrin,1,knsiptnrnnka,knsptnrnnka,knsptnrtnka,False
+TR09021,owewum hemik,2,hpmtkha,hexmzkha,hexmtkha,False
+TR09021,dulmi,1,dzlmnda,dzlmtda,dzlmnda,True
+TR09021,nobelatde yanahu misa,3,misrma,mzsrma,mzsrma,False
+TR09071,nudam,1,gupaknu,guwaknu,guwarnu,False
+TR09071,ayil itol ora eskunla ayil oli hune,7,auzehu,augehu,aulehu,False
+TR09071,teklore simos,2,limooxsi,limoossi,limoosi,False
+TR09071,nopu ora ora simos wuriru,5,pudiduwu,puwikuwu,puwiwuwu,False
+TR09071,tihubuk amo alpa,3,ajgaal,aeiaal,aqnaal,False
+TR09080,retiga,1,ritigy,rytigy,rutigy,False
+TR09080,dogeyu,1,dugiyu,dugyyu,digyyu,False
+TR09080,rupehi mobagi mumto,3,mumtao,mumto,mumty,False
+TR09080,ayil meskanen,2,meskaynen,meskynen,meskanen,False
+TR09080,nobelatde,1,nubilytdae,nubylytda,nubylytdy,False
+TR09104,nokumtu renemi wanehim nipu kukuru ayil,6,axik,arie,asim,False
+TR09104,kisponrin nokumtu retiga lasidi nobelatde,5,guouenavce,moaekasce,moaekamme,False
+TR09104,ora dadomral nowegami ora retiga,5,memlgga,kesifa,pemiza,False
+TR09104,nobelatde lalolubi supame goso bonkam ewisbir teklore,7,segeoke,tuemmose,tuekmoke,False
+TR09104,nudam hotkes nipu teklore nipu,5,mimu,miou,miou,False
+TR09160,egul nipu,2,niipuu,niipuu,niipu,True
+TR09160,demti,1,ddmth,ddmth,ddmti,True
+TR09160,hepel lopikmil nobelatde lorha tuyi,5,tuuyii,tuuyii,tuuyii,True
+TR09160,supame suhum tehusu,3,nhhxfx,thhxsx,tdhxsx,False
+TR09160,dumta dogunti mobagi nobelatde nobelatde nobelatde goso,7,gnsn,gnsn,gnsn,True
+TR09162,reno,1,jeno,jeno,peno,True
+TR09162,supame tehusu ute mobagi,4,mobagi,mobagi,mobagi,True
+TR09162,litepas,1,ditepass,ditepas,jitepas,False
+TR09162,teklore,1,tekdoue,tekdoje,tekjoje,False
+TR09162,nudam botit ora towodusyu elhuhes nokumtu,6,nokumtu,nokumtu,nokumtu,True
+TR09164,wisima,1,wijsijma,wisima,wisijma,False
+TR09164,teklore itol lisude,3,lisube,lisube,lisubej,True
+TR09164,sinus ulne,2,ujlnh,ulne,ulnej,False
+TR09164,nobelatde nipu nobelatde supame hepel dogeyu,6,yoeeyuj,boeeyu,boeeyu,False
+TR09164,donade,1,conabe,conabe,yonabe,True
+TR09249,hepel nogi lopikmil ewisbir mordeki,5,cehtieoin,dejtiboin,dehtiboin,False
+TR09249,supame,1,iafeeuen,eafecuen,iafecuen,False
+TR09249,teklore nobelatde yopipu eyo pindolgi ahorpepo pishe turmo,8,mrkfuon,kojduon,kojuuon,False
+TR09249,nobelatde nipu mobagi,3,eatiyoin,eatiyoin,oatiyoin,True
+TR09249,nowegami retiga odisa nobelatde nipu,5,dufiun,eugiun,eubiun,False
+TR09336,nobelatde dogeyu kumere tiwuso,4,tiwaso,tiwuso,tiwuso,False
+TR09336,nobelatde,1,neobelatde,neobeeleatde,neobeelatde,False
+TR09336,mogi,1,meogi,meogei,meogi,True
+TR09336,ombon boyoru magogi teklore,4,tklr,teklore,teklore,False
+TR09336,palwa makyo,2,meakyu,makyo,meakyo,False
+TR09400,sesnuham,1,sessesnuhzm,sessesnuham,sessesnucham,False
+TR09400,nobelatde aruyimok nobelatde suye palwa leloda ute megober,8,memegocber,memegober,memegober,False
+TR09400,oli,1,ooli,ooli,oolic,True
+TR09400,ora nokumtu suye ayil,4,zyilzyil,aayil,zyila,False
+TR09400,ayil moli amo sesokogi,4,sesesokogi,sesesokogi,sesesokocgi,True
+TR09404,owewum,1,aeauoq,uaeaoq,eauaoq,False
+TR09404,tuyi padulhu alpa,3,apha,apta,apla,False
+TR09404,owi padulhu nipu ora teklore supame,6,wutaqe,wutaqe,wutaqe,True
+TR09404,boyoru munsowe aspulha muma,4,quqa,quqa,quqa,True
+TR09404,ora mordeki teklore ora pebohum palwa ayil,7,icap,icap,acip,True
+TR09436,padulhu leloda lasidi kelit nobelatde nokumtu kisponrin,7,riniondis,rinfonais,rinjonais,False
+TR09436,pindolgi ora yalpepo nipu,4,huni,funi,funi,False
+TR09436,mordeki kuke nogi,3,iino,wino,iino,True
+TR09436,wanoyenim tekla nobelatde nipu loma,5,malo,malo,malo,True
+TR09436,nudam ora ega,3,wae,wae,yae,True
+TR09475,tini ora ora linseme ora miyimas,6,mxyxmpsan,mayumssan,mayummsan,False
+TR09475,lawut ayil,2,pyxlin,syalin,pyxlin,True
+TR09475,ora reyupi,2,rqygpxin,rtympain,rtyjpxin,False
+TR09475,supame,1,sgppmten,sjppmten,sjpjmten,False
+TR09475,ayil,1,myulin,myxlin,myulin,True
+TR09555,meskanen,1,leleejtaoeem,lerlerjamem,lerlerjakem,False
+TR09555,ora kanu mobagi nogi demti,5,ceceedci,cecemoi,cecemoii,False
+TR09555,sayuke atiliye rupehi nerdita,4,eeeeaeisa,mecmecciia,memecoisa,False
+TR09555,ora nobelatde kiwipar hepel yilmikli,5,pipiunijci,jijikxibci,jijjijxibvi,False
+TR09555,ora aspulha ora reyupi nowegami punusi,6,guguwuti,pupunusi,pupuunusi,False
+TR09570,ora dukol,2,vucol,vucol,vucdl,True
+TR09570,gegamosmi kiwipar tenmo,3,jenmo,lenmo,lenmo,False
+TR09570,elhuhes ubutdi nobelatde gegamosmi padulhu,5,havulhu,havulhu,havulhu,True
+TR09570,nopoben,1,nohoten,nohoten,ndhoten,True
+TR09570,tekla minetsa nakuyot,3,npeuuol,nacuyol,nacuydl,False
+TR09596,nobelatde,1,nibylaztdy,nibylaztdt,nibelaztdt,False
+TR09596,padulhu,1,pazdolho,pudolho,pudolhe,False
+TR09596,ora sesokogi nowegami elhuhes wiyunkot,5,wxyjnkdt,wxyjnkdt,wxyjnkdt,True
+TR09596,wanoyenim ute ora,3,yrk,iru,drp,False
+TR09596,retiga hena supame norumot retiga ayil,6,kysl,pyxl,pyxl,False
+TR09623,medoru nobelatde magogi,3,iioiaoma,iioiaama,iioiaoma,True
+TR09623,nudam,1,oafuana,oafupna,aafupna,False
+TR09623,nokumtu ora,2,atora,atora,atora,True
+TR09623,teklore ewisbir towodusyu nimeso gegamosmi,5,iwuooaieiga,iouooaieiga,iouooaiekga,False
+TR09623,towodusyu dolini nowegami kikyul letsani nobelatde yayi,7,iyqaya,iaaayya,iaamya,False
+TR09691,gurumde gehokil,2,neooris,relooip,reloois,False
+TR09691,nogi nobelatde dogeyu titwi,4,xaxii,xixai,lixai,False
+TR09691,supame osoki,2,ozori,owooi,owioo,False
+TR09691,behokhal sibadat letlokar,3,eiioiaii,pexhooav,hexhooav,False
+TR09691,magogi wanehim tekla,3,eiiai,xeopa,xeola,False
+TR09718,lisude goso eskunla mordeki sayuke,5,vejjuia,qeeuya,qejqujya,False
+TR09718,notalege sokgo dumta ora oli,5,mio,mio,wio,True
+TR09718,lalolubi dogeyu supame yayi nowegami,5,ciwamejo,nicaeejyoj,nihaeejyoj,False
+TR09718,nokumtu,1,puguijo,uuguujo,puguujo,False
+TR09718,tihubuk medoru,2,sueone,sujjoxe,sujjojsej,False
+TR09725,hepel tehusu gegamosmi kuke wisima behokhal teklore mobagi,8,oodaii,oodaci,ooxaci,False
+TR09725,kuta,1,muda,muva,muda,True
+TR09725,supame dogeyu yopipu nipu,4,gidu,piru,piru,False
+TR09725,dusan dogeyu ora towodusyu nowegami,5,movecaii,posecaii,posecaii,False
+TR09725,ubutdi bipayu,2,didaau,diraau,dirauu,False
+TR09731,nokumtu amo lasidi ora teklore nogi padulhu,7,padoihopa,paduuhupa,paduuhupa,False
+TR09731,nowegami oli nerdita hepel,4,hepeohe,hepeuhe,hepeehe,False
+TR09731,nobelatde,1,nobeuatdeno,nobeuatdeno,nobeeatdeno,True
+TR09731,solum behokhal ora oli,4,ooio,ouio,oeio,False
+TR09731,teklore dalkal towodusyu puma,4,pumapu,pumapu,pumapu,True
+TR09743,supame nobelatde uma sipik miyimas teklore tehusu padulhu,8,dulehupaun,dulhupaun,dulhupaun,False
+TR09743,miyimas kiwipar itol,3,toleon,tolion,tolion,False
+TR09743,nowegami yayi kukuru medoru rakomiyo mordeki kuta nobelatde,8,belatdetien,belatdetoen,belatdetoen,False
+TR09743,osoki nobelatde,2,belatdetien,belatdetoen,belatdefoen,False
+TR09743,nowegami nipu,2,pumiun,putiun,pumiun,True
+TR09797,ayil nobelatde nudam pedumi,4,pudihe,pudime,pudire,False
+TR09797,tenine magogi nipu suhum nogi,5,sigo,sigo,xigo,True
+TR09797,amo nipu yilmikli ora linseme ahorpepo,6,ohqrpopa,oherpopa,oherpopa,False
+TR09797,butabosu supame supame ora tobu amebu ulne letsani,8,latsixe,latsise,latsixe,True
+TR09797,hotkes kelit wutu tukek,4,tekuk,tekuk,tekuk,True
+TR09813,wutu teklore,2,teohleri,goxlere,qoxlere,False
+TR09813,teklore loma hotkes amo piwedum padulhu baboyu,7,cocuxa,coouya,coouya,False
+TR09813,nobelatde nudam muma owewum nobelatde nuder yopipu,7,yigugo,yicuco,yicuco,False
+TR09813,itol,1,ogil,ogil,ogi,True
+TR09813,ayil retiga ilunot tuyi,4,tuixi,qiyu,giyu,False
+TR09931,osoki reruda elhuhes,3,ilhuhes,elhuhes,ehuhes,False
+TR09931,nobelatde tunus hepel kikyul boris letlokar,6,uetlokar,letlokar,lelokar,False
+TR09931,nobelatde,1,tdtpleboin,edtalebon,xedtalebon,False
+TR09931,ora,1,ora,ora,aro,True
+TR09931,letlokar miyimas,2,samiyim,miyimas,samiyim,True
+TR09980,gilu,1,gtfun,giuun,giluun,False
+TR09980,eskunla nipu nowegami nokumtu ayil gobulsi kanu,7,kacuun,kanuun,kanuun,False
+TR09980,ora kelit ora ora,4,oaan,oaaan,oaan,True
+TR09980,kutlosito lasidi nogi nobelatde supame ninalu owi,7,oeiin,owiin,owiin,False
+TR09980,kiwipar nipu,2,nipuun,nipuun,nppuun,True
+TR10045,ayil nowegami nobelatde,3,aobejlatde,nobelatde,nobejatde,False
+TR10045,hademkon goso,2,gosoj,goso,gosoj,True
+TR10045,uhu,1,uhu,uhu,uyu,True
+TR10045,modukutpu,1,moodukutpu,moodukutpu,modukutpu,True
+TR10045,teklore,1,teklojre,teklore,tekloje,False
+TR10086,ora,1,ora,ora,ola,True
+TR10086,ubutdi moyuyekam nobelatde,3,nobelatle,nobelatde,nobelalle,False
+TR10086,ayil,1,ayill,ayil,alil,False
+TR10086,lisude lisude lopikmil dogeyu nobelatde lasidi,6,lasidi,lasidi,lasili,True
+TR10086,rakwubi,1,sakewubi,rakwubi,ralwubi,False
+TR10191,ora nudam munsowe letsani dogeyu danilwo,6,danixswo,daxnilwox,daxnixlwox,False
+TR10191,dalkal kumere,2,kuxmere,kuxmexrex,kumexrex,False
+TR10191,nokumtu didikti nipu nogi,4,nogix,noxgix,noxgi,False
+TR10191,pindolgi dumta nudam supame ora,5,ora,ora,ora,True
+TR10191,kuta lisude modukutpu,3,motuxguxdpux,moxduxkuxtpux,moxduxkuxtpux,False
+TR10193,loma,1,loaa,lola,lora,False
+TR10193,nogi nipu emnu ora,4,ora,ora,ora,True
+TR10193,dogeyu yawuwo nobelatde,3,bobelatde,mobelatde,aobelatde,False
+TR10193,ora tihubuk padulhu linseme nowegami lasidi,6,laaidi,lasidi,lasidi,False
+TR10193,tini petuklat,2,petuklat,petuklat,petuklat,True
+TR10236,nobelatde,1,kobiecahoe,kobiecajhe,kobiecajxe,False
+TR10236,solum,1,pocug,pocui,pozui,False
+TR10236,nudam ekiru nowegami nobelatde wisima nobelatde natuno ora,8,oit,oia,oia,False
+TR10236,marbe towodusyu,2,tionodiumxu,tiowiodiusiyiu,tiowiodiuju,False
+TR10236,nobelatde pinabo nobelatde,3,eobiecahxe,hobiecajhe,niobiecajhe,False
+TR10345,padulhu,1,gauuqcyuqpa,gauucyupa,gauucuupa,False
+TR10345,nowegami itaweyi oli ahorpepo,4,eyoigegoa,ayoececoa,ayoececoqa,False
+TR10345,demti teklore gegamosmi tunus teklore teklore,6,toekolooroetek,toekolooroetek,toekolooroeqtek,True
+TR10345,wiyunkot misa ora nobelatde yikge,5,liqxteyik,pixteqyik,lixteqyik,False
+TR10345,tini kanu tunus nowegami nuhe,5,auquenu,auqueqnu,auqueqnu,False
+TR10473,litepas,1,hehahhi,hihehah,hihehag,False
+TR10473,towodusyu punusi nowegami ledano,4,hehaho,hehaho,heraho,True
+TR10473,aruyimok suye misa,3,kiqa,kiqa,kiqa,True
+TR10473,supame,1,huhahe,huhahe,huhaae,True
+TR10473,honelo,1,hoheho,hoheho,hhheho,True
+TR10499,ayil wumo,2,puzowu,pufowu,puvowu,False
+TR10499,ora nobelatde lopikmil,3,eviidtielo,eoiidfielo,eoiidvielo,False
+TR10499,irno retiga hepel gurumde,4,zukutwegu,zukufwegu,zukuvwegu,False
+TR10499,retiga padulhu ora bokpe irno,5,iktoir,ikgoir,ikgvir,False
+TR10499,ombon,1,otuotom,ofuogom,ofuouom,False
+TR10652,hepel gimri,2,bivay,pivai,pivgi,False
+TR10652,lalolubi nipu tekla tenmo,4,oewvo,iecbo,cecbo,False
+TR10652,wonityu megober boswo moyuyekam ewisbir dasbal,6,mahqag,sahqaa,mabqau,False
+TR10652,logumen itol,2,idog,icoa,icou,False
+TR10652,temukubi ahorpepo lemile,3,gevyae,aebiae,aebiae,False
+TR10922,retiga nuhe misa,3,cisami,bisami,bisajmi,False
+TR10922,kanpi,1,khcuikan,kacpikan,kanpikan,False
+TR10922,tihubuk towodusyu hepel hepel ripewabu,5,sepawubiri,ripewaburi,ripejwaburi,False
+TR10922,dusan retiga itaweyi tagak,4,thgakta,tagakta,gagakta,False
+TR10922,gikat,1,ghkijtgi,gikatgi,gigikatgi,False
+TR10924,nedeyagu,1,nedegagu,nedeyagu,nededagu,False
+TR10924,itol nogi,2,gozi,gozi,goli,True
+TR10924,nipu ewadaro nudam nobelatde hademkon tawengago ora,7,oda,oda,owa,True
+TR10924,moyuyekam,1,moguyekam,moyuyekam,moyusekam,False
+TR10924,misa,1,misa,misa,mila,True
+TR10935,nobelatde kumere dogunti ewadaro nokumtu,5,nzkumtu,nokumtu,nokumtu,False
+TR10935,ora puwaso nobelatde gikat ora pebohum,6,pebohum,pebohum,bohumpe,True
+TR10935,ayil nobelatde letsani,3,fetstni,letsani,tanilet,False
+TR10935,oli teklore ora,3,lao,lao,rao,True
+TR10935,mordeki nobelatde nowegami owi,4,wio,wio,wio,True
+TR11019,padulhu yutmipuga ayil,3,ayiz,ayil,afyil,False
+TR11019,ora titwi logumen,3,oufgemun,logumen,lofgumen,False
+TR11019,sehupu,1,sefhupu,sehupu,sefhupu,True
+TR11019,goso,1,gofsof,goso,gofsof,True
+TR11019,lalolubi goso itaweyi hademkon supame,5,sapemu,sufpame,sufpafme,False
+TR11021,nowegami nipu,2,ninipuni,ninipuni,ninipeuni,True
+TR11021,sesnuham,1,sessesnuhamses,sessesnuhamses,sesnuhamses,True
+TR11021,nobelatde hune pindolgi lopikmil yutmipuga towodusyu tunus,7,sudunurtu,tutunustu,tunustu,False
+TR11021,nobelatde reye towodusyu,3,towodusyuto,totowodusyuto,towodusyuto,True
+TR11021,teklore nokumtu hepel,3,hepelhe,hepelhe,hehepelhe,True
+TR11060,ora nobelatde tenrubemo ewadaro beno owi,6,wio,wio,wio,True
+TR11060,ora nogi eyo dumta,4,opteude,tadum,taducm,False
+TR11060,ora tenmo ora,3,rao,rao,raoc,True
+TR11060,beno,1,nobe,nobe,yobe,True
+TR11060,supame towodusyu,2,wodusyuto,wodusyuto,owodusyuto,True
+TR11131,walo towodusyu osoki hotkes pishe sesokogi nudam,7,damnu,damnu,damnu,True
+TR11131,puba,1,bupa,bapu,bape,False
+TR11131,kukuru magogi nowegami ekiru nowegami nobelatde,6,beluatudenuo,belatdeno,belatdeno,False
+TR11131,ega dukol danilwo,3,nilwlda,nilwoda,nilwodua,False
+TR11131,suye retiga,2,tugaurei,tigare,tigarue,False
+TR11138,pindolgi palwa dogeyu,3,dogeyu,dogeyu,dogeyu,True
+TR11138,pindolgi goso yayi,3,yayi,yayi,yayi,True
+TR11138,nopoben bokpe dolini kikyul lasidi,5,iasidy,lasidi,lasydi,False
+TR11138,nokumtu,1,naokymty,nokumtu,nokymtu,False
+TR11138,pila,1,pyza,pyla,pyza,True
+TR11160,palwa aspulha nobelatde,3,nobelatdeen,nobelatdeen,nobelitdeen,True
+TR11160,reno ora nowegami ora ora,5,oraan,oraan,orian,True
+TR11160,titwi,1,titwiin,titwiin,titwoin,True
+TR11160,ora towodusyu supame,3,sapameen,supameen,sapameen,True
+TR11160,nobelatde ora misa,3,misaan,misaan,misian,True
+TR11250,hotkes nudam nobelatde turmo nobelatde nipu,6,tinu,tivu,tiru,False
+TR11250,rebir ayil ahorpepo kelit ora,5,opa,oxa,oxa,False
+TR11250,hotkes ahorpepo nowegami yuti,4,euxi,euvi,euxi,True
+TR11250,gegamosmi lalolubi nudam nipu lisude dalkal,6,jarqar,jariar,jarqar,True
+TR11250,tobu,1,rozu,vudo,vodu,False
+TR11350,yopipu,1,yoiiiu,yodipu,yoiipu,False
+TR11350,ninalu mamo nipu,3,jipu,jipu,jipu,True
+TR11350,nowegami tekla,2,teklav,tekla,tekla,False
+TR11350,nobelatde padulhu,2,pavdqlhq,padulhu,padulhu,False
+TR11350,nipu nowegami logumen ute dipobe palwa,6,pavlwa,palwa,palwa,False
+TR11413,teklore gegamosmi,2,geganonniga,gegaoosoiga,gegaaosaiga,False
+TR11413,hotkes nobelatde pirnu amo,4,aaoma,aaoma,aaoma,True
+TR11413,nobelatde kukuru nowegami dogeyu nobelatde tunus ora dogeyu,8,dogeyuda,dogeyuda,dogeyuda,True
+TR11413,oli lisude reye,3,reyera,reyera,reyera,True
+TR11413,amo tuyi sesnuham dukol koltibe elhuhes norumot ayil,8,ayalya,ayilya,ayilya,False
+TR11425,nobelatde,1,dovselahdev,cobelatde,covbelatde,False
+TR11425,hepel,1,hevgel,hevpel,hepel,False
+TR11425,loma ayil nobelatde,3,zoseflatde,zobelatde,zobelatde,False
+TR11425,luba,1,luvsa,luvba,lubav,False
+TR11425,rehor,1,revhor,revhor,rehor,True
+TR11503,nokumtu mordeki dukho hademkon nobelatde temukubi misa,7,tikapi,titiza,titiaa,False
+TR11503,magogi supame,2,zuhapezu,zuzuwate,zuzuwaee,False
+TR11503,eskunla ayil sesnuham lalolubi,4,sadoouiida,sasasosuii,sasasoouii,False
+TR11503,ubi,1,ubuiu,iitu,iiku,False
+TR11503,teklore wiyunkot meskanen baboyu hemik oli mobagi,7,totajito,tototani,tototani,False
+TR11544,nobelatde ayil yanahu,3,yayanahu,yayanahu,yayanahu,True
+TR11544,kuta,1,vunuoa,vuvuea,bubuea,False
+TR11544,gegamosmi gegamosmi goso ora ayil nowegami nowegami,7,nonowelami,nonowebami,nonowetami,False
+TR11544,pindolgi turmo nobelatde amo ora ayil gimri wisima,8,wiwisima,wiwisima,wiwisima,True
+TR11544,goso ewisbir teklore teklore gegamosmi mordeki,6,mormorievi,mormoryefi,mormoryeti,False
+TR11661,natuno,1,gamugo,gamugo,gamumo,True
+TR11661,teklore logumen,2,eozufeg,eozuwex,liozuwex,False
+TR11661,tuyi pebohum moyuyekam nobelatde ora tihubuk,6,miaurua,diruluu,diruluu,False
+TR11661,lerolir supame amo moli lisude teklore hademkon ora,8,oba,oka,oea,False
+TR11661,suhum munsowe sesnuham,3,leiauuaw,cecduxaw,ceiduxaw,False
+TR12031,tekla imo nowegami mobagi mobagi basel yalpepo tenine,8,tenine,zetite,eetite,False
+TR12031,amo sesokogi nowegami nowegami ora walo baboyu,7,eaboyu,baboeu,baboyu,False
+TR12031,yilmikli irno,2,ixto,ixno,ixno,False
+TR12031,nogi teklore yilmikli ayil,4,abio,aeil,aeir,False
+TR12031,teklore,1,zeqroxe,zeqroxe,zeqloxe,True
+TR12086,nipu,1,ntntpfna,ntntpfna,ntntplna,True
+TR12086,reyupi,1,rprpyfptra,rprpyfptra,rprpypptra,True
+TR12086,pila,1,ptptllpa,ptptllpa,ptpzllpa,True
+TR12086,ida nipu dipobe dumta gikat reruda,6,rjrjrzdazra,rzrzrpdlra,rzrzrzdlra,False
+TR12086,goso nipu gurumde dasbal tekla duya,6,dzdzyazda,dpdpyvda,dpdpylda,False
+TR12106,tiwuso,1,towasuon,towasuon,towosuon,True
+TR12106,emnu ayil dogeyu ewisbir,4,iwosbkrin,kwosborin,kwosborin,False
+TR12106,nobelatde uma,2,gmgan,amgan,gmgan,True
+TR12106,ora,1,mruan,mrgan,mruan,True
+TR12106,ora,1,mruan,mrgan,mruan,True
+TR12262,ombon,1,orbos,orbos,osbos,True
+TR12262,behokhal tunus rupehi,3,rupehi,rupehi,rupexhi,True
+TR12262,nobelatde,1,sobexlatde,sobelatde,sobelxtde,False
+TR12262,ora teklore kisponrin tuyi lisude teklore piwedum,7,pjwedvb,pjwedvv,piwedvv,False
+TR12262,ewisbir logumen mobagi donade hotkes,5,hotkes,hotkes,hotkes,True
+TR12318,tule ora,2,oao,oao,orao,True
+TR12318,nipu teklore dimi,3,wohodi,imodi,imodo,False
+TR12318,towodusyu nerdita nudam lalolubi teklore nobelatde medoru,7,hedorume,hedorume,hedoroume,True
+TR12318,lisude nudam sayuke dukol basel tekla muma oli,8,oio,olio,olio,False
+TR12318,pirnu,1,piroupir,pirnupir,pirupir,False
+TR12345,nipu dusan lawut,3,lazucz,lawht,lawut,False
+TR12345,padulhu nobelatde ora,3,bra,ora,bra,True
+TR12345,dukho nipu dusan,3,dusan,zhsacn,zusacn,False
+TR12345,rakwubi,1,razzuczic,rakwubi,rakwuzi,False
+TR12345,padulhu,1,padulzuc,padulhu,padulhh,False
+TR12355,dukol yalpepo palwa teklore nogi nobelatde yokage nunan,8,nunannu,nunannu,nunannu,True
+TR12355,misa nowegami mogi nowegami yayi owi,6,owio,owio,owio,True
+TR12355,sibadat sipik amo gegamosmi ida,5,iqai,icai,iqai,True
+TR12355,teklore wuriru nobelatde suktar ledano nowegami,6,nowotamino,nowetamino,nowetamino,False
+TR12355,mordeki teklore,2,sejkeqetek,sejloretek,gexloretek,False
+TR12364,ora tunus dumta nowegami,4,miraweno,miraweno,miiaweno,True
+TR12364,ora,1,rao,rao,aro,True
+TR12364,ora suye rebir kekutem,4,semvute,mecucem,emucemu,False
+TR12364,dilumutor teklore,2,reloevte,relovem,reloeve,False
+TR12364,dadomral hepel teklore hotkes dipobe tekla retiga makrisno,8,norismah,norismam,norismat,False
+TR12464,rupehi ora gegamosmi hademkon,4,haiemfon,hayemfon,hayemfon,False
+TR12464,tiwato gikat nedeyagu nowegami,4,nowevami,nowevami,nowevami,True
+TR12464,pene,1,yene,yene,yenr,True
+TR12464,teklore,1,cezlore,cezlore,cezlorr,True
+TR12464,yayi,1,yayr,yayi,yayr,True
+TR12580,nudam,1,nutam,nutam,nucam,True
+TR12580,goso tihubuk lisude lalolubi wiyunkot baboyu,6,jajoyu,jajoyu,jaroyu,True
+TR12580,lalolubi yawuwo pinabo nobelatde gegamosmi,5,yeyzmosmi,wewamosmi,wewamosmi,False
+TR12580,nogi,1,nowi,nowi,nori,True
+TR12580,neger ewadaro,2,ewalaro,ewalaro,ewataro,True
+TR12585,amo wumo misa ewisbir hotkes,5,hotumesen,hotukuesuen,hotukuesuen,False
+TR12585,surye lawut ruyeyi,3,runmniin,ruyeyiin,ruyueyiin,False
+TR12585,ewadaro goso,2,gosoon,gosuoon,gosoon,True
+TR12585,ewisbir ora wumo nipu,4,nipuuun,nipuuun,nipuuun,True
+TR12585,rakwubi ora nobelatde ora dipobe pindolgi worpa,7,nmrraan,worpaan,wmrpaan,False
+TR12611,tenine tunus idi,3,eii,ibi,izi,False
+TR12611,amo amo nobelatde supame ruyeyi magogi leloda,7,aouadae,aoaase,aoaase,False
+TR12611,mukik,1,bikuuku,bizuu,bizuz,False
+TR12611,nobelatde lisude kelit nopoben hotkes aspulha minpi,7,becii,bicei,iicei,False
+TR12611,gegamosmi,1,vovibehba,vevauoaui,vavobihbe,False
+TR12662,dogunti dogeyu koltibe nowegami nobelatde linseme,6,jilqeke,lilee,eile,False
+TR12662,ora palwa reye nobelatde,4,zoneloape,zoneae,zoneape,False
+TR12662,gegamosmi supame,2,qunae,qunae,qunake,True
+TR12662,rupehi gegamosmi nowegami towodusyu dumta ayil tagak,7,yaap,yala,rala,False
+TR12662,ekiru,1,ebiu,ebiu,eiu,True
+TR12692,mordeki nobelatde loma tekla gikat ora loma,7,loma,loma,loma,True
+TR12692,mobagi ora dasbal,3,kasial,kasial,kasial,True
+TR12692,muma,1,mumu,mumu,muma,True
+TR12692,dogeyu walo,2,wulo,walo,walz,False
+TR12692,dogeyu teklore pindolgi modukutpu,4,movuruplu,mokuruawu,mokuruawu,False
+TR12730,lerolir,1,keqokiq,keqokiq,keqofiq,True
+TR12730,nerdita,1,meqcisa,meqcisa,meqsisa,True
+TR12730,owewum hotkes ninalu irno,4,idzo,iqlo,iqmo,False
+TR12730,misa supame ewadaro ora demti eskunla,6,eewuzxa,eewuzxa,eewulea,True
+TR12730,ora nogi solum nowegami banol,5,aamok,zazoj,nalox,False
+TR12772,behokhal,1,bvhckhpl,bvhfkhrl,bvhfkhll,False
+TR12772,puwaso bipayu,2,bzpryv,bzpryl,bypryl,False
+TR12772,misa ora soliso ora dalkal teklore uma oli,8,glx,wlz,ely,False
+TR12772,nobelatde sipik gegamosmi worpa,4,wcrpr,wfrpr,werpr,False
+TR12772,borumbisi,1,bfrjmbzsw,berlmbzsz,berlmbzsy,False
+TR12992,lisude ayil yutmipuga ruyeyi latlitpi yumapi boris,7,blblrfsbo,btbtrnsbo,btbtrnsbo,False
+TR12992,umet,1,hhmrtu,hhmrtu,nhmrtu,True
+TR12992,koltibe,1,kblkbltvbrkol,kblkbltvbrkol,ktlktltnbjkol,True
+TR12992,nogi teklore towodusyu,3,tbtbwbdhsyhto,ttttwtdzsyzto,ttttwtdzsynto,False
+TR12992,lisude piwedum tule,3,ththlrtu,tztzljtu,tztzljtu,False
+TR12994,supame dipobe ayil ayil wumo,5,zewy,zepy,zeyy,False
+TR12994,ombon tihubuk pishe ora yayi teklore honelo padulhu,8,rkfenje,skoewsk,skoewse,False
+TR12994,padulhu,1,skgeoke,skgeoke,skgewke,True
+TR12994,pindolgi,1,sswgyojs,ssqgyojs,ssqgyoss,False
+TR12994,nobelatde ora misa,3,wsdk,psdk,xsdk,False
+TR13067,nobelatde nogi tekla tekla,4,oella,uella,oefla,False
+TR13067,yuboga,1,yucoea,yucoea,yucoha,True
+TR13067,beno,1,ceno,ceno,ceco,True
+TR13067,hogohabi misa nobelatde kiwipar wuke suhum tekla,7,ueila,uella,oefla,False
+TR13067,mogi,1,moei,mohi,moei,True
+TR13097,tagak hepel bokpe sayuke,4,kaqukae,eakauwae,eakauwe,False
+TR13097,nudam,1,fbdaae,fbvae,fbvaz,False
+TR13097,solum dogeyu sinus tenrubemo retiga nipu,6,zibu,zibu,zibu,True
+TR13097,sinus nobelatde supame palwa,4,paaioa,baxia,paaxia,False
+TR13097,nowegami,1,fvoegaaei,fooeyaei,foiesayi,False
+TR13098,supame lisude,2,lisuke,lisuye,lisuqe,False
+TR13098,owi nunan owi dira suye yegebos yuti,7,luui,yugi,yuai,False
+TR13098,goso nowegami retiga misa ora,5,ora,ora,ora,True
+TR13098,walo teklore teklore imo nobelatde,5,noielauee,nowelaoye,nowelaoye,False
+TR13098,titwi itaweyi ewisbir,3,ewiscir,ewiswir,ewisqir,False
+TR13115,nipu nuder hurnumpe,3,nuvmcehuvr,numcehur,numqehur,False
+TR13115,nobelatde,1,cetaueeno,celaueeno,kelaueeno,False
+TR13115,ora dasbal nobelatde,3,oetagqeno,kelacmeno,celacmeno,False
+TR13115,lopikmil nipu wonityu,3,nivgyuvwo,nicyuwo,nilyuwo,False
+TR13115,ulne,1,neut,neul,leul,False
+TR13152,retiga hena poras retiga hotkes,5,hotkes,hotkes,hoxtkes,True
+TR13152,teklore,1,teklore,texklore,teklore,True
+TR13152,oyuni nowegami wuke,3,wuxke,wuke,wyke,False
+TR13152,ayil koltibe,2,koltibe,koltibe,koxltibe,True
+TR13152,nobelatde nobelatde ora goso kutlosito dadomral,6,dadoaral,dadoaral,dadoxral,True
+TR13165,nobelatde pindolgi supame,3,shplmb,sbphml,sbphml,False
+TR13165,kelit,1,kdlzt,kzldt,kzljt,False
+TR13165,nipu megober nowegami nudam nudam hotkes,6,hltkvs,hvtkls,hptkls,False
+TR13165,itol nakuyot nobelatde nogi bonkam,5,bbnkpm,bpnkbm,bpnkbm,False
+TR13165,nimeso,1,nzmjsd,ndmzsj,njmzsj,False
+TR13169,tekla bipayu supame,3,sdpjmwsa,sdpjmnsa,sdpjmnsa,False
+TR13169,tekla,1,tnkljta,tnkljta,tnklajta,True
+TR13169,nudam ayil nobelatde pinabo dogeyu towodusyu hogohabi,7,hxgxhjbbaha,hxgxhjbrha,hxgxhjbrha,False
+TR13169,dogeyu gegamosmi nokumtu,3,nxkdmtdna,nxkdmtdna,nxkdmtdna,True
+TR13169,nobelatde lisude nowegami ora amo wumo gikat,7,grkjttga,grkjtga,grkjtga,False
+TR13170,gegamosmi,1,gigemssvi,gigemssmm,gigemsemm,False
+TR13170,kiwo yutmipuga supame dalkal,4,dalikali,dalkal,delkal,False
+TR13170,owi,1,swi,swm,swi,True
+TR13170,ora lisude butabosu hepel itaweyi ewopum,6,ewoyum,iwopum,ewopum,False
+TR13170,pebohum,1,pibshuv,pibshum,pibshym,False
+TR13190,yegebos tehusu lopikmil ahorpepo supame kiwipar temukubi ora,8,ola,oqa,oaa,False
+TR13190,retiga dipobe,2,hitofe,hitofe,hitoke,True
+TR13190,ubutdi supame nudam tehusu nobelatde ora,6,ova,oqa,oqa,False
+TR13190,hepel,1,qeses,qeyes,qeses,True
+TR13190,renemi supame muma lisude teklore,5,sesuose,cetuoae,setuoae,False
+TR13206,rupehi muma yayi dipobe reye,5,zeke,zeke,deke,True
+TR13206,hokme ora lasidi ora esede nogi yopipu,7,gobifu,gobibu,kobibu,False
+TR13206,nipu,1,vibu,vibu,vibuf,True
+TR13206,ora,1,oda,oda,odaf,True
+TR13206,nobelatde kikyul ubi,3,ujnij,uni,uni,False
+TR13209,kiwipar nobelatde yalpepo sesnuham itol solum sesnuham,7,terqugalsa,rermugalsa,rermkgalsa,False
+TR13209,pindolgi gegamosmi nobelatde medoru lisude ayil pindolgi ora,8,oqara,oqara,oqara,True
+TR13209,itol petuklat misa oli uhu,5,ugkha,uguha,ugkha,True
+TR13209,goso,1,roroga,roroga,rorkga,True
+TR13209,padulhu nogi,2,mofina,mofina,mofkna,True
+TR13243,tuyi,1,lugi,lusi,lumi,False
+TR13243,emnu kanpi dogeyu meskanen nobelatde lisude agupo,7,fufxf,auuxo,auujo,False
+TR13243,nipu,1,fixu,fijjuj,fijju,False
+TR13243,ora nowegami teklore nogi puwaso,5,xujeajgoj,tujaaaoj,tujaaao,False
+TR13243,yegebos ida ora towodusyu misa modukutpu,6,meobujsujbtuj,kobuiurnu,kobuiurtu,False
+TR13300,ora yikge,2,wiiee,wisoe,wiiee,True
+TR13300,ayil ora,2,opa,oha,oxa,False
+TR13300,titwi,1,zizci,bibgi,libgi,False
+TR13300,ora padulhu amo nudam,4,dutrc,vulau,vulau,False
+TR13300,rebe,1,xeze,zehe,tehe,False
+TR13317,nipu yegebos,2,beosgeye,bosgeye,bosegeye,False
+TR13317,osoki nobelatde gegamosmi ora goso nowegami,6,migaweno,migaweno,migiweno,True
+TR13317,tuyi nopoben nowegami lisude kelit,5,liteke,litke,litike,False
+TR13317,dogeyu nobelatde ewisbir palwa,4,wapal,wapal,wapal,True
+TR13317,gegamosmi nobelatde padulhu towodusyu uma,5,mau,mau,mau,True
+TR13363,meskanen,1,mzskhnznma,mlskhnlnma,mlskhnfnma,False
+TR13363,kiwipar nobelatde sesnuham mordeki teklore nipu letsani,7,lftsxndla,lltshnjla,lltshnpla,False
+TR13363,yegebos misa lopikmil tunus teklore ora,6,hrijra,vrbra,vrhra,False
+TR13363,nobelatde dasbal ora ora dogeyu,5,dvglyrda,dvglybda,dvglybda,False
+TR13363,padulhu ora miyimas,3,mdyfmvsma,mjyjmbsma,mjyjmifsma,False
+TR13393,nowegami nipu,2,bipu,aipu,aipu,False
+TR13393,teklore,1,teklore,teklore,teklfre,True
+TR13393,nowegami lasidi tobu,3,tobu,tobu,tobu,True
+TR13393,pindolgi tobu padulhu supame ora,5,ors,ora,ora,False
+TR13393,dogeyu,1,dogeyu,dogeyu,dogeyf,True
+TR13469,teklore meskanen misa dogeyu bipayu,5,ibbapuy,uyapib,uyapib,False
+TR13469,reye,1,erey,eyer,eyyer,False
+TR13469,reye,1,erey,eyer,eyyer,False
+TR13469,goso tenine logumen mukik owi nokumtu kuke,7,ukek,ekuk,ekuk,False
+TR13469,yutmipuga,1,agupixtuyttuy,agupidtuy,agupictuy,False
+TR13510,pindolgi dogeyu dukgese,3,shghduk,segeduk,szgzduk,False
+TR13510,ora,1,rao,raz,rao,True
+TR13510,nogi,1,ginz,ginz,gino,True
+TR13510,owi amo nobelatde,3,dplatbpnz,delatbeno,dzlatbznj,False
+TR13510,nipu palwa tenine ora ayil,5,yila,yila,yila,True
+TR13522,turmo teklore lasidi tekla dipobe eskunla,6,leukseea,eskuela,eskudla,False
+TR13522,pindolgi eskunla gegamosmi wiyunkot supame amo,6,ado,ado,ado,True
+TR13522,nobelatde,1,csbelatdh,cobelatde,dobelatde,False
+TR13522,rebe mamo medoru tobu goso,5,goso,sogo,goso,True
+TR13522,ayil,1,ayil,ayil,yila,True
+TR13529,teklore hemik,2,yedibin,hemiein,hemibin,False
+TR13529,nudam matnetsi yilmikli hotkes,4,hoibesen,hofwesen,hofnesen,False
+TR13529,tenrubemo nudam,2,euuaman,nuuaman,nuqaman,False
+TR13529,hotkes nowegami ayil,3,ayilin,ayilin,ayilin,True
+TR13529,rebir alpa ora dogeyu rupehi teklore,6,kewloreen,kebloreen,kebloieen,False
+TR13532,nobelatde pindolgi nogi itol lalolubi amo linseme itol,8,igoy,icou,icou,False
+TR13532,gikat towodusyu nobelatde nobelatde dogeyu lasidi letlokar,7,qeyqopaw,uecyotaa,uecyopaa,False
+TR13532,teklore dukol ora dogeyu ora,5,oea,oaa,owa,False
+TR13532,dogeyu,1,qotelu,qopehu,qolehu,False
+TR13532,beno,1,oeag,oewo,oewg,False
+TR13579,meskanen,1,nenaksom,meskanen,mesxanen,False
+TR13579,odisa,1,oqifsa,oqisa,odisa,False
+TR13579,ora puwaso misa goso irno dulmi,6,duflmi,dulmi,fulmi,False
+TR13579,suye nowegami nobelatde dukol magogi reyupi,6,reyupif,reyupi,feyupi,False
+TR13579,nowegami,1,nowetami,nowegami,nowogami,False
+TR13779,nowegami kikyul nowegami yikge,4,yikge,yikge,yikge,True
+TR13779,ewadaro,1,ewadiano,ewadiano,ewadano,True
+TR13779,ahorpepo,1,ahonpiepo,ahonpepo,ahonpepio,False
+TR13779,hepel ombon nowegami nobelatde teklore puwaso teklore nobelatde,8,nobeyatde,nobehatde,nobeyatde,True
+TR13779,magogi nowegami nipu,3,nipu,nipu,nipu,True
+TR13820,nobelatde ora demti tunus,4,tuxnustu,tunustu,tuxnustu,True
+TR13820,litepas mordeki supame ora pishe ora ora,7,raoo,raoo,orao,True
+TR13820,nowegami dusan nobelatde teklore bokpe pindolgi dipobe rupehi,8,riuphhiru,rupehiru,ruphhiru,False
+TR13820,lalolubi nobelatde yalpepo,3,yaalpepoyal,yalpepoyal,yalpepoyal,False
+TR13820,ruyeyi lerolir nobelatde,3,nobelatdeno,nobelatdeno,nobelatdeno,True
+TR13823,ora,1,ora,ora,oza,True
+TR13823,owi lisude nokumtu,3,nowimlu,noqumzu,noqumpu,False
+TR13823,punusi retiga gehokil moyuyekam magogi,5,mamomi,mamomi,masomi,True
+TR13823,oli nobelatde gegamosmi,3,sesamosmi,memamosmi,eemamosmi,False
+TR13823,dogeyu towodusyu wanoyenim wutu kewen,5,iewen,qewen,qewen,False
+TR13851,itaweyi loma nokumtu makyo dipobe,5,emopioen,ebopiden,ebopiden,False
+TR13851,hepel nobelatde ewopum,3,euaoweun,lupoweun,eupoweun,False
+TR13851,notalege,1,erelaeouen,egelatouen,egelatonen,False
+TR13851,gegamosmi nudam,2,aaduqan,laduwan,laduran,False
+TR13851,tunus gegamosmi basel towodusyu nobelatde rupehi,6,ihepurin,ihepurin,ihepurin,True
+TR13919,nipu supame ora,3,pra,pra,ora,True
+TR13919,pindolgi nowegami nipu pishe yuboga ayil yalpepo,7,yalpepp,yylpcpm,yylpcpm,False
+TR13919,ora,1,pxe,pxe,pxi,True
+TR13919,nobelatde gegamosmi nipu,3,nipu,nipu,nipu,True
+TR13919,retiga,1,xitmge,ritmge,xitmge,True
+TR13925,yesiwam tunus,2,tenes,tenes,tknes,True
+TR13925,uma dalkal yanahu,3,yanuha,yanuha,yanuhu,True
+TR13925,wure weknilo tekla dogeyu tekla teklore,6,tokleme,toklere,toklere,False
+TR13925,ora nipu butabosu behokhal ute,5,ote,etu,etu,False
+TR13925,suktar,1,saktur,saktur,saktum,True
+TR13941,nowegami,1,lkueeak,lkuaeake,lkuaewke,False
+TR13941,supame nobelatde suye padulhu tekla,5,raijw,yepqa,yepea,False
+TR13941,wumo boyoru rupehi wiyunkot,4,ueduzwof,pikulwom,pikusioy,False
+TR13941,pindolgi supame wumo nipu boyoru goso,6,zolk,zoxo,zoeo,False
+TR13941,gegamosmi boris rupehi rupehi nudam kuta lopikmil,7,jkneprex,eobipkix,eobiprix,False
+TR13959,goso itaweyi,2,jtxwnyn,ftxwbyf,ftxwnyr,False
+TR13959,ora gehokil didikti dukol mamo,5,mfmp,mxml,mxmt,False
+TR13959,ora nobelatde supame,3,srpjmj,srpxmb,srpjmb,False
+TR13959,muma pindolgi,2,pfnatlgf,pfndllgr,pfndllgf,False
+TR13959,dogeyu teklore sesokogi,3,snetkpgf,sbslklgf,sbslklgf,False
+TR14006,goso amo pirnu aruyimok ora nogi,6,ginoin,ginoin,ginoin,True
+TR14006,nokumtu goso ora hepel,4,hepelen,pelheen,hepelen,True
+TR14006,hogohabi dogunti mukam dasbal weknilo lorha,6,lorhazan,haloran,haloran,False
+TR14006,ora sipik,2,sicpickin,piksiin,sipikin,False
+TR14006,gegamosmi gehokil ubutdi dogeyu notalege,5,goletanoen,geletanoen,geletaznoen,False
+TR14030,nokumtu,1,nokumuu,nojumsu,nokumsu,False
+TR14030,teklore nobelatde magogi,3,mafogi,mafofi,masofi,False
+TR14030,ora dilumutor gurumde nipu sokgo,5,sojfo,sojfo,sojfo,True
+TR14030,weknilo dukho lalolubi teklore dogeyu magogi,6,mafogi,mafofi,mafofi,False
+TR14030,walo,1,walo,walo,salo,True
+TR14119,baboyu,1,bqyfbcba,biycbiba,biycbzba,False
+TR14119,lisude simos hotkes tekla nowegami supame,6,pcmjsfsu,plmpsfsu,pzmpsfsu,False
+TR14119,lopikmil,1,pkkmnllwlo,ptkmhllnlo,ptkmnlnllo,False
+TR14119,sesokogi nipu modukutpu sesokogi,4,szkqgkspse,sgkzghsese,sgktghsmse,False
+TR14119,boyoru nowegami teklore gegamosmi pindolgi,5,dqlgkpknpin,dilgtphnpin,dilgtphnpin,False
+TR14123,ora ruyeyi amo,3,aloon,aloon,afoon,True
+TR14123,nipu dogeyu rehor ayil supame kelit,6,kelitin,kelitin,kelitin,True
+TR14123,pindolgi nokumtu,2,wfkuvtuun,wfkuftuun,wfkultuun,False
+TR14123,nobelatde sorenti,2,sbrrwtiin,sfrvwtiin,sfrvmtiin,False
+TR14123,puba ora demti,3,deltiin,deltiin,deftiin,True
+TR14146,ora,1,rara,rara,raora,True
+TR14146,ora medoru ute nipu itol,5,itolta,itolta,iholta,True
+TR14146,mukik seyoti ahorpepo retiga gurumde reye gegamosmi,7,gegmosmiga,gegamosmiga,gegamosmiga,False
+TR14146,yayi ruyeyi lalolubi,3,lalolubila,lalolubila,lilolubila,True
+TR14146,odisa,1,hisada,disada,tisada,False
+TR14194,ora aspulha lisude nowegami soliso misa nowegami,7,wegamaino,wegamino,wegamino,False
+TR14194,padulhu dusan,2,sandu,sandu,sandu,True
+TR14194,kanu norumot itaweyi supame ripewabu lasidi,6,sidiba,sidiba,sidija,True
+TR14194,reye,1,yele,yere,yele,True
+TR14194,itaweyi nogi,2,gino,gino,gino,True
+TR14201,gegamosmi ora honelo towodusyu,4,ujduqohog,umxuoojog,udxuoojog,False
+TR14201,ayil retiga,2,aliyew,aliyew,aliyeq,True
+TR14201,nobelatde itol reno,3,osew,omek,oseq,False
+TR14201,teklore nogi dogeyu ora bipayu hotkes nedeyagu tunus,8,pukuq,xusuy,xumuy,False
+TR14201,dogeyu titwi,2,itqiq,ibyiy,ibyiy,False
+TR14247,wuriru,1,buwiwu,buwibu,bubibu,False
+TR14247,nogi,1,soli,soli,xoli,True
+TR14247,beno hotkes supame gegamosmi owi nipu tunus,7,dusux,duxuc,kuluc,False
+TR14247,kelit,1,pejir,peqiy,peqid,False
+TR14247,yuboga walo ora teklore banol dalkal pindolgi retiga,8,iekiqa,bekixa,wedixa,False
+TR14263,linseme lerolir ewisbir hepel ora,5,orf,ora,orf,True
+TR14263,nobelatde surye hogohabi sibadat,4,sisfuak,sihajaz,sihfjao,False
+TR14263,itaweyi nobelatde,2,nosflakue,nowelaoye,nohelazje,False
+TR14263,nipu elhuhes ora padulhu gegamosmi dogeyu ulne biktobu,8,wifofwu,hifzowu,wifzowu,False
+TR14263,ninalu,1,ninflu,ninflu,ninalu,True
+TR14310,lasidi uma wiyunkot dusan,4,fuxav,curam,curam,False
+TR14310,dadomral hotkes lerolir,3,newotiq,keuooiu,keuooiq,False
+TR14310,lisude tekla pindolgi dalkal ora,5,ooa,oqa,ota,False
+TR14310,supame supame suhum puma dogeyu nobelatde,6,sojekavie,moaekasce,moaekasue,False
+TR14310,wuke nobelatde padulhu hotkes,4,posmex,gosjer,gosper,False
+TR14345,ora elhuhes nowegami rupehi nogi gegamosmi,6,gdgzmqsmj,gfgfmtsmj,gfgfmtsmn,False
+TR14345,hotkes nipu yalpepo,3,yblipfpp,yclpgpq,yclpzpj,False
+TR14345,kuta,1,kwtc,kwtc,kqtc,True
+TR14345,teklore teklore owi odisa,4,qdeksc,qdjsf,qdjsc,False
+TR14345,nobelatde nowegami lalolubi sayuke aruyimok,5,zrtyhmqk,crqykmok,crwykmok,False
+TR14513,itol nowegami,2,rowegaiino,jowegaiino,jowegaqino,False
+TR14513,ewisbir,1,ewisbire,ewisbire,ewisbiie,True
+TR14513,pindolgi titwi wanehim,3,warehiywa,wajehiiwa,wajehiqwa,False
+TR14513,supame nobelatde ida temukubi,4,teyukubite,teiukubite,tesukubite,False
+TR14513,rabok nobelatde,2,robelatdeno,jobelatdeno,robelatdeno,True
+TR14604,towodusyu hune,2,nehuha,nehuha,nehuha,True
+TR14604,nipu tenine dusan,3,zaxnnuxda,sannuda,sannuda,False
+TR14604,sinus itaweyi botit misa,4,samima,samima,samima,True
+TR14604,ayil,1,yilaya,yilaya,yelaya,True
+TR14604,ora irno nobelatde,3,selaiqenona,neladlenona,neladtenona,False
+TR14738,ora yawuwo retiga padulhu,4,easukeupa,wakusoupa,wakusoupa,False
+TR14738,tekla honelo,2,fouesoha,oouesoha,oomemoha,False
+TR14738,ora biktobu hotkes kelit kelit,5,hesiuka,resiaka,resiaka,False
+TR14738,lerolir ayil teklore nowegami seko nobelatde,6,uoiesaiaena,moaekascena,uoiesaakena,False
+TR14738,boris,1,soyirba,soyizba,soyiqba,False
+TR14861,pishe tunus,2,tlttunus,tutunus,tunus,False
+TR14861,ayil butabosu teklore rakomiyo nowegami,5,nonowfgami,nonowegami,nonfwegami,False
+TR14861,gegamosmi hurnumpe nobelatde amo linseme boswo nobelatde supame,8,suslppame,susupame,supame,False
+TR14861,misa goso,2,gfgoso,gogoso,gogoso,False
+TR14861,nobelatde emnu,2,ememnu,ememnu,ememnf,True
+TR14876,elhuhes teklore,2,teklart,teklore,tekldrt,False
+TR14876,ewisbir ora ora,3,arp,ora,dra,False
+TR14876,oli tuyi soliso,3,solisa,sdlxsd,sdlisd,False
+TR14876,lopikmil,1,lopiknil,ldpikpil,ldpikoil,False
+TR14876,nerdita nobelatde nipu,3,qipu,pipu,oipu,False
+TR14899,pindolgi supame,2,snptmxen,sbphbxen,sbptbxen,False
+TR14899,siye dilumutor tenrubemo nipu neger pila,6,pbltan,pblhan,pblfan,False
+TR14899,rupehi,1,rzpjhbin,rzpxhbin,rnpxhbin,False
+TR14899,kiwipar solum nimeso nobelatde hotkes palwa,6,ehalhan,phlwhan,pflwfan,False
+TR14899,matnetsi nowegami suktar ora ewopum,5,xlvpzmun,xwhpnbun,xwhpbbun,False
+TR14946,nipu hepel nipu,3,nijjujna,nijpujna,nijpujna,False
+TR14946,gegamosmi rupehi supame oyuni lopikmil goso sokgo,7,sokgosa,sokgosa,sojkgosa,True
+TR14946,gegamosmi surye,2,mulsesa,suryesa,yuryesa,False
+TR14946,dogeyu supame supame nobelatde pishe gurumde lopikmil yalpepo,8,yalpepoya,yalpepoya,yazpepoya,True
+TR14946,suye,1,yueesa,yuyesa,yueesa,True
+TR14954,ora aspulha suhum,3,wuluq,uuuuz,wuluq,True
+TR14954,ora,1,avo,avo,ovo,True
+TR14954,retiga wumasa lisude teklore omo,5,ozo,oqo,ooo,False
+TR14954,hepel kuke supame teklore rehor oli meskanen yilmikli,8,mazioipi,cipqioii,cipqiopi,False
+TR14954,nobelatde aspulha nobelatde dogeyu lalolubi ayil,6,uiah,icap,icap,False
+TR14962,omo letlokar wanehim,3,wbnvhjm,wmnfhum,wmnqhum,False
+TR14962,nowegami teklore hotkes,3,hptkqs,hftkqs,hftkfs,False
+TR14962,nipu kewen,2,kqwfn,kfwqn,kqwqn,False
+TR14962,dilumutor kikyul,2,kukyvl,kukygl,kjkygl,False
+TR14962,renemi nowegami lisude,3,lesvdq,ljsgdq,ljsgdf,False
+TR15012,tenrubemo tihubuk,2,tieubukta,tihubukta,tihubeukta,False
+TR15012,ledano,1,ledanola,ledanola,ledfnola,True
+TR15012,teklore ora pila,3,pilapa,pilapa,pifapa,True
+TR15012,nipu basel ora gonupen ahorpepo wanehim,6,wanehimwa,wanehimwa,waneheimwa,True
+TR15012,tini hepel letsani nowegami hemik nowegami megober,7,megeobeerma,megoberma,megobefma,False
+TR15022,dukol,1,dutou,duukol,duukolu,False
+TR15022,moli,1,muoui,molui,muolui,False
+TR15022,kuke tuyi palwa tunus oli garkuka,6,karkuga,garkuka,garkuua,False
+TR15022,ora ora,2,ora,ora,ora,True
+TR15022,nobelatde dumta nobelatde,3,nobelatde,nobelatde,nobelatde,True
+TR15072,hune mukik supame tunus nipu nobelatde,6,nqbslotdqno,nqbslctdsno,nqbslctdgno,False
+TR15072,mordeki goso nipu wisima hune teklore nokumtu garkuka,8,kekugergar,gcrkikcgar,gcrkikogar,False
+TR15072,tenine,1,tsniinste,tsnwnste,osnwnste,False
+TR15072,rega itol dasbal mamo gehokil,5,gshckilge,gghqkwlge,gghqkklge,False
+TR15072,donade,1,dcnodedo,kcnodsdo,kqnodsdo,False
+TR15123,tagak goso gehokil magogi tunus,5,junus,punus,punus,False
+TR15123,nakuyot,1,naauyoe,naquyoz,naquyop,False
+TR15123,misa lalolubi leloda ora suye hepel nokumtu,7,nclumuu,nogumpu,noqumgu,False
+TR15123,botit nobelatde nobelatde,3,norelaeoe,nohelapze,noxelapze,False
+TR15123,nipu meskanen goso supame rupehi,5,raufehi,ruvehi,rulehi,False
+TR15183,retiga,1,rgtoggra,rgtogcra,rktogcra,False
+TR15183,dalkal towodusyu,2,buwbdasyhta,tvwvdlsylta,tuwudasyata,False
+TR15183,reye,1,rgyrra,rgykra,rkykra,False
+TR15183,loma goso osoki nogi,4,nfgona,nugona,nagona,False
+TR15183,supame ginan nudam puwaso lopikmil seko,6,srkusa,skkusa,skkusa,False
+TR15204,nokumtu lasidi lasidi moli nudam,5,nudam,nudam,nudam,True
+TR15204,dogeyu dusan,2,duwan,dusan,dusan,False
+TR15204,hepel supame,2,wupamf,supame,lupame,False
+TR15204,hotkes nogi dogeyu nobelatde magogi nowegami titwi,7,titav,titwi,titwi,False
+TR15204,nipu mobagi nobelatde ora teklore lasidi teklore,7,teklpre,teklore,tfklore,False
+TR15228,nowegami irno esede kutlosito,4,kutlsitokut,kutlositokut,kutjositokut,False
+TR15228,honelo nipu nipu,3,nipuni,nipuni,nlpuni,True
+TR15228,lalolubi ayil dogeyu,3,dogeyudo,dogeyudo,dogeyudo,True
+TR15228,yanahu,1,yanahuya,yanahuya,yanahuuya,True
+TR15228,lopikmil retiga supame moyuyekam,4,moyuyekammo,moyuyekammo,moyuyekammo,True
+TR15233,nobelatde padulhu yuboga nobelatde nipu ida retiga nelibi,8,nglgvg,nplibi,nelibi,False
+TR15233,itaweyi nipu dogunti,3,dogunti,dogunti,aoaunti,True
+TR15233,sibadat tihubuk puma titwi palwa tihubuk dukol,7,xuezl,dukzl,dukol,False
+TR15233,nowegami punusi nobelatde wisima teklore amo,6,amo,amo,amo,True
+TR15233,dogeyu mogi egul,3,egul,xaul,eaul,False
+TR15406,teklore,1,relolesta,relobesta,relobebta,False
+TR15406,solum yikge kekutem mordeki ora nipu,6,xunina,xunina,gunina,True
+TR15406,ora teklore,2,relobesta,relobesta,relobebta,True
+TR15406,teklore dulmi,2,milulda,milulda,mibulda,True
+TR15406,titwi logumen tunus pebohum gikat,5,sabiega,saboiga,saboiga,False
+TR15408,dusan ayil hotkes amebu,4,aielu,akebu,aiebu,False
+TR15408,duya eskunla solum natuno nipu ora ora,7,ora,ora,ora,True
+TR15408,koltibe imo,2,iio,iko,iio,True
+TR15408,petuklat puwaso dukol dogeyu ripewabu ledano teklore,7,teklore,teklore,teklore,True
+TR15408,hune reyupi nopoben lasidi,4,lasidi,lasidi,lasidi,True
+TR15420,sinus owi,2,odiin,obiin,oziin,False
+TR15420,ora nowegami goso,3,moyoon,loxoon,moxoon,False
+TR15420,nowegami nokumtu hepel lalolubi ora ora,6,oxaan,owaan,owaan,False
+TR15420,nobelatde reruda nobelatde nobelatde supame munsowe ahorpepo teklore,8,yepqoveen,yepqoween,yepqoween,False
+TR15420,lalolubi dukol,2,huooluon,iupoqon,juqoqon,False
+TR15481,nobelatde kelit nogi hokme,4,hoshosmeha,hohoemeha,hohovmeha,False
+TR15481,nipu nowegami towodusyu towodusyu,4,bobowolusyuta,nonowotusyuta,sosowocusyuta,False
+TR15481,nobelatde eskunla teklore nowegami,4,nonowelamina,nonowewamina,nonoweiamina,False
+TR15481,tenrubemo,1,eeneencumemota,eeneenrudemota,eeenrumemota,False
+TR15481,ora ora goso osoki,4,oosopisa,oosovisa,oosoeisa,False
+TR15632,gegamosmi uma supame mukam nokumtu adi wumo supame,8,ezadus,emapus,ezapus,False
+TR15632,ora kewen nipu petuklat ilunot,5,utozuuli,tonuli,tounuli,False
+TR15632,nobelatde kukuru rakomiyo,3,ouyiumokar,oyimokar,oyimokar,False
+TR15632,goso,1,ousog,osog,osuog,False
+TR15632,teklore hotkes,2,sekdoh,sektoh,suktoh,False
+TR15758,nipu,1,oiqu,oiqu,qiqu,True
+TR15758,oli nobelatde donade padulhu sinus,5,sinus,tiout,tinus,False
+TR15758,yanahu ubutdi ora nogi babuke gikat,6,yical,hilal,hical,False
+TR15758,sinus,1,tiout,tiout,tiouk,True
+TR15758,muma,1,nuna,nuna,nunc,True
+TR15766,supame tenrubemo titwi punusi wumasa ora teklore,7,ueluelmose,aeraersoye,aaersoye,False
+TR15766,ora nobelatde padulhu kanpi hotkes goso demti,7,eeneenui,ketketxi,ketketai,False
+TR15766,rupehi ewadaro mordeki mobagi mobagi misa nobelatde lalolubi,8,papapoxufi,papapopufi,papapopufi,False
+TR15766,padulhu hotkes wumo mogi nudam turmo,6,auyalyto,xuxuvo,xuxuvoo,False
+TR15766,pila sesokogi nopoben padulhu ayil,5,aacip,aacip,aacim,True
+TR15777,towodusyu,1,towudusyota,towudusyota,tkwudusyota,True
+TR15777,nowegami gegamosmi norumot nobelatde bipayu dogeyu lasidi ewisbir,8,iwisberwa,iwisberwa,iwisberwa,True
+TR15777,meskanen lisude teklore ora,4,uraora,arora,arora,False
+TR15777,honelo,1,heloloha,heloloha,hekoloha,True
+TR15777,logumen ayil nipu muma goso,5,gbsbga,gosoga,gosoga,False
+TR15802,nunan eyo,2,exo,eyo,eyo,False
+TR15802,dogeyu sayuke demti lalolubi bipayu misa,6,oisa,misa,misa,False
+TR15802,muma,1,meuxeu,meuxa,meuxax,False
+TR15802,yuti nudam lisude dipobe,4,deixeixei,deixoxe,deixoxeex,False
+TR15802,nipu ora dogeyu rupehi,4,reuxeuxeu,reuxexi,reuxexeix,False
+TR15867,puma ayil,2,ijaw,ajiw,ajizw,False
+TR15867,punusi,1,aufusai,auyudi,auyudiz,False
+TR15867,amo nowegami hemik,3,sixev,sexiv,sexix,False
+TR15867,nobelatde,1,yozmelaalcez,yozmeaalcez,yozmelaaccez,False
+TR15867,kelit yanahu yesiwam,3,jidahex,jedihax,jedihax,False
+TR16017,ora dogeyu wisima boyoru tekla,5,wenoatek,heylatek,medeatek,False
+TR16017,wanehim,1,kabekipwa,kabevipwa,kabevivwa,False
+TR16017,alpa,1,azdaal,azdaal,aodaal,True
+TR16017,nedeyagu nimeso nogi nobelatde nobelatde,5,qotedawgeno,goueeamweno,goueeawgeno,False
+TR16017,ora,1,ofao,ofao,ouao,True
+TR16182,dogeyu,1,dogeyuda,dogeyuda,dogeyoda,True
+TR16182,teklore nipu ida,3,idada,idada,itada,True
+TR16182,nobelatde logumen sinus,3,sinussa,sinussa,sonussa,True
+TR16182,nipu teklore ayil nobelatde,4,nobelabbena,nobelatdena,nobelatbena,False
+TR16182,nogi,1,nogina,nogina,nogona,True
+TR16183,nowegami reno nobelatde,3,ededlaletom,edtalebox,edtaleboi,False
+TR16183,lalolubi retiga nowegami,3,iilayewom,iilagewoi,iiragewoi,False
+TR16183,ora dogeyu duya beno suye,5,eeyus,eeyus,susuye,True
+TR16183,gegamosmi yumapi,2,iipaauy,iipamuy,iipaxuy,False
+TR16183,tenine dogeyu nobelatde,3,ededlaletob,edtaleboi,edtalebox,False
+TR16201,dulmi kanpi nudam towodusyu,4,oooroyuntu,cocolosuhnu,cocofomubhu,False
+TR16201,dukgese sipik nobelatde,3,wowoiesaoye,dodorebajte,dodorebajte,False
+TR16201,nunan,1,wawwu,lulugac,lulugab,False
+TR16201,suye sinus bipayu koltibe ora,5,ooma,ooka,ooya,False
+TR16201,yumapi,1,fufuwawi,wuwutayi,rurutaii,False
+TR16378,dogeyu nobelatde owi ewopum retiga,5,getiga,getiga,letiga,True
+TR16378,ayil,1,ayia,ayif,ayip,False
+TR16378,nobelatde ora palwa palwa teklore pirnu nowegami,7,nofwefgami,nowegami,nowegami,False
+TR16378,yokage,1,yokage,yokage,yokagef,True
+TR16378,nowegami itol goso rebir nipu nipu ewopum nobelatde,8,nobekatdo,nobegatde,nobegatde,False
+TR16397,supame ayil,2,yagl,ymgz,ymgz,False
+TR16397,dukho,1,pskxo,psynm,psmnm,False
+TR16397,tenrubemo ewadaro nowegami nudam ewisbir nobelatde,6,tmpczyvtc,nmbclyvtc,bmpczyvtc,False
+TR16397,petuklat,1,bchskbav,bcvsyzyv,bcvsyryv,False
+TR16397,nipu,1,zgpu,zgrs,zgds,False
+TR16424,dogeyu lopikmil,2,lnpikmhl,lnpikmil,lnpikmil,False
+TR16424,nobelatde,1,nobelatde,nobelatde,nobelatdd,True
+TR16424,tule lalolubi letsani nowegami alo nobelatde palwa,7,palwa,palwa,palwa,True
+TR16424,dipobe,1,dipobe,dipobe,dipobd,True
+TR16424,uhu suhum dogeyu reye uma,5,tma,tma,tmz,True
+TR16428,nobelatde ora,2,omaan,ofaan,oyaan,False
+TR16428,pene,1,peneen,peneen,pengen,True
+TR16428,towodusyu donade sesnuham mukik towodusyu ewopum goso,7,gosoon,gosoon,gosoon,True
+TR16428,suye misa tenine amo nowegami,5,nowegamiin,nowegamiin,nowegamiin,True
+TR16428,nowegami,1,nowegamiin,nowegamiin,nowggamiin,True
+TR16450,dogeyu dogeyu nobelatde,3,hoqekasce,hovekasce,hovefance,False
+TR16450,palwa,1,oakna,oakva,oafva,False
+TR16450,suye,1,jupe,ruxe,ruse,False
+TR16450,itaweyi ora tawengago wanehim,4,eahewbb,qahegig,qahebib,False
+TR16450,gurumde neger supame ora nobelatde,5,coaefanxe,hovefance,hovefanxe,False
+TR16500,teklore,1,toklere,toklere,tiolere,True
+TR16500,ewadaro itaweyi borumbisi ora mobagi nowegami,6,pewwaggimmo,aewagiso,zewagiso,False
+TR16500,sinus,1,siuis,suuis,susis,False
+TR16500,nipu,1,iupi,iupi,zupi,True
+TR16500,nogi,1,oigi,oigi,zigo,True
+TR16511,ora amo gurumde egul kanpi amo koltibe,7,koctibeka,koctibeka,koctibeka,True
+TR16511,hepel,1,hepecha,hepetha,hepecha,True
+TR16511,pindolgi,1,piadotgipa,pindocgipa,pindotgipa,False
+TR16511,nobelatde nipu misa eskunla dusan ora,6,oiara,oiara,oiara,True
+TR16511,ora lasidi minetsa umet ora petuklat nobelatde borumbisi,8,boiuzbihiba,boiumbisiba,boiumbisiba,False
+TR16532,lisude lopikmil tiwuso,3,riwuso,riwuso,xiwuso,True
+TR16532,dusan tekla letlokar,3,lerloiar,lellocar,lexlooar,False
+TR16532,nogi,1,noqi,noqi,noki,True
+TR16532,itaweyi misa hepel misa nobelatde bokpe,6,foote,foote,foohe,True
+TR16532,dukho puwaso nobelatde wanoyenim,4,wanoyenicm,wanoyenim,wanoyenim,False
+TR16586,dogeyu misa,2,didija,didija,dijija,True
+TR16586,ora ora soliso dukol gurumde nelibi nobelatde,7,eoeoseiaqge,eoeosecaqge,eoeosecakue,False
+TR16586,goso ora nipu,3,eieigu,eieigu,eieisu,True
+TR16586,nowegami,1,eoeonexaji,eoeonexadi,eoeonexapi,False
+TR16586,surye yutmipuga nobelatde nipu yegebos supame,6,jujugaje,jujugade,jujugade,False
+TR16656,nobelatde supame dolini uma ubutdi,5,uuhuzjiin,uuludviin,uululliin,False
+TR16656,tule,1,zuzuleen,zuzuleen,zululeen,True
+TR16656,nobelatde,1,nonohelazjeen,nonoleladneen,nonolelalveen,False
+TR16656,misa lalolubi,2,lalaloluliin,lalaloluliin,lalalolutiin,True
+TR16656,kanu,1,qaqanuun,qaqanuun,qauanuun,True
+TR16680,dukgese,1,dekgesu,dekgesu,dekgefu,True
+TR16680,modukutpu lisude,2,kusedi,fusedi,kusedi,True
+TR16680,nobelatde yayi mordeki sesokogi neger,5,negeq,negel,negeq,True
+TR16680,gegamosmi nowegami sayuke demti nobelatde ora supame hepel,8,hepek,hepef,hepek,True
+TR16680,ora nowegami teklore ayil,4,iyaf,iyaf,iyak,True
+TR16731,padulhu nobelatde supame supame,4,miepasuen,mepasuen,emapusen,False
+TR16731,logumen dogeyu teklore ora,4,vaoan,aooan,aroan,False
+TR16731,padulhu ora sehupu dukol teklore,5,veloteken,reloteken,vevoveven,False
+TR16731,gurumde goso gegamosmi nokumtu nobelatde rebir,6,ebirin,birrein,birrein,False
+TR16731,aruyimok sesnuham sinus nowegami ayil,5,ayilin,ivavin,iyavin,False
+TR16792,nobelatde dogeyu ewisbir kiwo itaweyi ora kanu ewadaro,8,ewwayaxoe,ewiapoxe,ewiapoe,False
+TR16792,ora,1,oriao,oriao,oriso,True
+TR16792,supame sinus supame,3,nuvadesu,ssuvasesu,ssuvawesu,False
+TR16792,uma tobu,2,oohuto,kowuto,ooluto,False
+TR16792,osoki ayil teklore,3,veugoxetek,tieqroxetek,oefgoxetek,False
+TR16799,nobelatde hademkon dogeyu ora babuke,5,kebuba,bukeba,bekuba,False
+TR16799,mobagi honelo nowegami oli dipobe,5,bepodi,bepodi,pobedi,True
+TR16799,teklore gikat,2,katgi,katgi,gpkht,True
+TR16799,gurumde supame oli nimeso sinus mordeki gegamosmi,7,kiposgage,gapospige,piposgage,False
+TR16799,magogi dogeyu,2,yugedo,yudoge,yudoge,False
+TR16829,kelit,1,heliq,heliq,veliq,True
+TR16829,tunus,1,qunus,qunus,eunus,True
+TR16829,hepel nogi ayil esede,4,esece,esece,eseae,True
+TR16829,misa suhum nowegami,3,nowenami,nowenami,nowevami,True
+TR16829,ora,1,ora,ora,oaa,True
+TR16851,ora,1,oora,oora,oorf,True
+TR16851,dilumutor,1,diiflucutor,didilumutor,didilumujor,False
+TR16851,nudam kiwo,2,kiaiwo,kikiwo,kikimo,False
+TR16851,nelibi ora goso misa oli magogi,6,mamagogic,cacawowi,mamawowi,False
+TR16851,ora ayil lisude moyuyekam nokumtu hotkes mukik,7,cumukit,mumukik,mumumik,False
+TR16909,lawut,1,tuwal,tuwal,lawut,True
+TR16909,siye pishe nakuyot suktar kanu nipu nogi owi,8,iwo,iwo,owi,True
+TR16909,owewum,1,owewun,muwewo,owewuz,False
+TR16909,ayil,1,liya,ayil,liya,True
+TR16909,esede dalkal nobelatde sesokogi kikyul padulhu supame,7,smpaze,supaze,supame,False
+TR16978,misa supame alpa nogi teklore gimri gegamosmi,7,fefamosmi,xexamosmi,xexamosmi,False
+TR16978,lisude boyoru,2,aoyoru,foyoru,xoyoru,False
+TR16978,yuti lisude,2,liyuwe,lisuxe,lisuce,False
+TR16978,ahorpepo agupo meskanen,3,meswanen,mesfanen,mesranen,False
+TR16978,lasidi,1,layiwi,lasixi,lasiui,False
+TR17027,ora,1,oya,oya,oda,True
+TR17027,nobelatde teklore ora mukik dalkal yegebos teklore supame,8,uuwaee,uuwate,uuwaoe,False
+TR17027,dogeyu ewadaro sinus nipu,4,fiwu,piwu,piwu,False
+TR17027,nipu,1,fiwu,fiwu,piwu,True
+TR17027,dogeyu nobelatde letsani ayil sesokogi hademkon teklore,7,verxoye,vernoye,vernoye,False
+TR17034,ora ora luba,3,aeuolu,aeuolu,aeuolu,True
+TR17034,ora,1,auoo,aqoo,auoo,True
+TR17034,tini,1,iqiwti,iqqiwti,imiwti,False
+TR17034,tihubuk nogi itaweyi kekutem,4,pewunenke,pewunenke,pewunejke,True
+TR17034,demti ekiru nudam goso nowegami idi etak,7,nawee,nawee,nawee,True
+TR17126,dasbal nipu magogi nipu,4,spen,rpfn,rpfn,False
+TR17126,amo nipu hogohabi lerolir tekla,5,wlkbt,xlkbt,xlkbt,False
+TR17126,misa,1,wsem,wsfm,xsfm,False
+TR17126,kelit,1,tflbk,tflfk,tflbk,True
+TR17126,donade supame gikat,3,txkgc,txkfg,txkgg,False
+TR17265,dira palwa,2,oakva,oalwa,palwa,False
+TR17265,teklore ora,2,oora,ocra,ocrac,False
+TR17265,amo agupo letsani nobelatde pinabo beno dukho,7,dukhoc,dukho,duckho,False
+TR17265,tuyi nipu rakwubi teklore didikti,5,dicdicktic,dicdicktic,dicdickti,True
+TR17265,lerolir banol nipu nipu tihubuk ite mobagi,7,mobagi,mobagi,mobagi,True
+TR17309,nobelatde eyo,2,eeyo,eeyo,eyo,True
+TR17309,pindolgi supame retiga nobelatde,4,uodobelatde,momobelatde,momobelatde,False
+TR17309,ewisbir oyuni pebohum sipik gikat ora,6,oora,oora,oora,True
+TR17309,magogi,1,uatagogi,vacagogi,uuagogi,False
+TR17309,dukol kelit retiga,3,reretuga,reretiga,reretuga,True
+TR17314,teklore nakuyot,2,saouccexon,saoucoxon,saoucowon,False
+TR17314,dogeyu wuriru,2,buvivuun,buvivuun,buvivuun,True
+TR17314,goso dumta,2,iucqwaan,iuqyaan,iuqwaan,False
+TR17314,adi kiwipar beno ora koltibe lasidi letsani,7,qexvariin,qexvariin,qexxariin,True
+TR17314,nipu nobelatde towodusyu hemik minpi,5,rirsiin,rirsiin,riruiin,True
+TR17461,silegako ora misa ora lasidi ayil,6,ayili,ayil,ayil,False
+TR17461,ega bonkam nogi retiga teklore modukutpu,6,mohukiutilu,miodiukiutiu,miodiukiutipiu,False
+TR17461,kikyul ora,2,ora,ora,ira,True
+TR17461,ora nowegami hotkes ahorpepo puma nogi gisubu,7,giisiubiu,cisiubiu,gisiubiu,False
+TR17461,nerdita teklore gikat teklore,4,peolira,tiekiliorie,tiekiliora,False
+TR17506,hotkes,1,seueob,vedsod,vedmod,False
+TR17506,dukol nowegami ayil nipu ora teklore,6,dotwece,covwece,coveeev,False
+TR17506,omo asibo ora gegamosmi ora nipu dogeyu,7,nedujo,jejuoo,reruoo,False
+TR17506,padulhu titwi nipu gegamosmi wanoyenim,5,goxieixaw,xoyeyixaw,xoyeyixax,False
+TR17506,teklore ora nipu,3,wuqyi,yuyi,yuyi,False
+TR17584,ora tagak padulhu eyo ora,5,oaa,oaa,ora,True
+TR17584,pebohum lisude,2,uibume,lisude,lisuhe,False
+TR17584,lasidi wonityu wiyunkot demti nowegami eskunla nudam,7,nudazg,nudam,nudam,False
+TR17584,turmo padulhu dasbal,3,damval,dasbal,dasbal,False
+TR17584,mukam ute goso beno duya,5,muha,muya,duya,False
+TR17630,palwa eskunla,2,kunlaes,kunlaes,sunlaes,True
+TR17630,misa nowegami ora dogeyu,4,geyudo,geyudo,geyuzo,True
+TR17630,ora lisude weknilo oli suktar,5,gapsuk,tarsuk,tarsuk,False
+TR17630,nobelatde pindolgi tehusu itol teklore,5,loeetek,loretek,relotek,False
+TR17630,wisima,1,fizadr,simawi,siyawi,False
+TR17662,ora,1,orao,aroo,arao,False
+TR17662,temukubi,1,temukubite,tumukibete,temukubite,True
+TR17662,gurumde nobelatde,2,nabolatdono,nebaletdono,nobelatdeno,False
+TR17662,lisude,1,lisujddoli,lusedili,lisudeli,False
+TR17662,gehokil hepel gimri,3,gijmmrrigim,gimrigim,gimrigim,False
+TR17678,nobelatde palwa,2,owlolan,ywlypan,ywlypan,False
+TR17678,nipu koltibe,2,cbmtlcken,sbmtlmken,cbmtlmken,False
+TR17678,sesokogi towodusyu oyuni ayil,4,lgyyin,lwyyin,lwyyin,False
+TR17678,rakwubi,1,mbiwlyrin,wbiwkorin,wbowkorin,False
+TR17678,towodusyu palwa mamo ora itdoni oli,6,glmin,glmin,glgin,True
+TR17725,gehokil nobelatde nogi mobagi nobelatde worpa,6,worha,worfa,worwa,False
+TR17725,tini,1,fini,fini,oini,True
+TR17725,lopikmil goso,2,yoso,noso,woso,False
+TR17725,nogi ora rupehi dogeyu nogi suktar,6,survar,suraar,suraar,False
+TR17725,teklore hepel goso,3,yoso,koso,noso,False
+TR17779,nogi simos teklore demti,4,aemai,kemxi,kemzi,False
+TR17779,padulhu bipayu supame pindolgi,4,ainaolai,dinrolui,winholki,False
+TR17779,nipu amo,2,umo,amo,umo,True
+TR17779,nobelatde dusan kiwo uma nowegami nowegami suhum,7,suhum,suhum,suhum,True
+TR17779,ewopum ora,2,oru,ora,oru,True
+TR17884,dipobe nobelatde palwa meskanen nipu,5,niouna,nipuna,nipuna,False
+TR17884,dukho nobelatde ubutdi ninalu gegamosmi osoki dipobe nipu,8,niouna,nipuna,nipuna,False
+TR17884,ite megober dogeyu,3,dogeyuda,dogeyuda,dogeyuda,True
+TR17884,teklore goso supame nogi nowegami lerolir,6,pevopiqla,pevopivla,jevopivla,False
+TR17884,dogeyu amo,2,omama,omama,amoma,True
+TR18055,elhuhes rupehi,2,hkpdrq,hkpgrw,pghkrw,False
+TR18055,amo yayi mobagi nudam esede,5,dgsda,sgdgn,szdg,False
+TR18055,nobelatde,1,dglztbanq,dglctbgnq,dglctbgne,False
+TR18055,uma,1,ucj,mcw,mcu,False
+TR18055,yawuwo gegamosmi,2,ukmnsgwgg,mkmqsgcgg,mkmksgcgg,False
+TR18138,kasre supame,2,ispymc,sipemi,sypemi,False
+TR18138,ora muma,2,myme,mime,myme,True
+TR18138,moyuyekam yokage suye ahorpepo,4,yxsrpips,ehcrpspc,ehcrpspc,False
+TR18138,nelibi,1,nilmbm,nilmbw,nslmbw,False
+TR18138,kiwipar ora,2,cro,sre,cre,False
+TR18156,behokhal,1,xeposbambe,xepospatbe,xeposbatbe,False
+TR18156,tunus nipu,2,jieuni,jixuni,jiluni,False
+TR18156,supame nobelatde ayil kanpi,4,gaojikan,gavjikan,gavjikan,False
+TR18156,tunus wanoyenim pishe hepel logumen,5,hooubevlo,hoaubevlo,hoaubevlo,False
+TR18156,retiga,1,nebivare,nebivare,nebioare,True
+TR18163,nogi,1,civo,civo,givo,True
+TR18163,dukgese,1,daezvehu,seaeeuu,seaesue,False
+TR18163,ora gegamosmi ewadaro emnu ayil teklore,6,taoefele,bosteze,bostele,False
+TR18163,pebohum,1,paoquweu,pauvobe,paovube,False
+TR18163,hepel supame teklore tekla supame dasbal gegamosmi,7,gaavobihue,oauoauiae,oauoaiaee,False
+TR18176,nipu nudam nobelatde,3,nibqbatde,nobezatde,nobeaatde,False
+TR18176,lisude supame nowegami nipu,4,nipu,nipu,nipu,True
+TR18176,lalolubi pila,2,pcba,piaa,piaa,False
+TR18176,amo tekla,2,tykba,tekaa,tekaa,False
+TR18176,ayil tawengago goso,3,gojo,goso,goso,False
+TR18213,ewadaro letsani natuno tenine ora sesnuham nobelatde misa,8,tqsima,mqsima,mqsima,False
+TR18213,nipu ora pene gegamosmi tunus teklore,6,tmhlurita,tmklwrmta,tmkloreta,False
+TR18213,gegamosmi hokme nowegami towodusyu supame ute,6,ctejta,ctmta,ctmta,False
+TR18213,misa,1,tqsima,mqsima,mqsama,False
+TR18213,goso gegamosmi nobelatde ayil nobelatde nobelatde nobelatde dogeyu,8,dojdkyyda,dwgmycda,dwgmyuda,False
+TR18270,amo,1,oya,oya,oza,True
+TR18270,kuta nowegami nudam kelit lawut alpa honelo,7,oxezot,oxezot,oxezot,True
+TR18270,ulne,1,eztu,ezsu,ezxu,False
+TR18270,ora goso nogi worpa tekla pila lisude,7,epueix,epueix,epueix,True
+TR18270,lasidi idi supame puwaso rebir teklore rebir,7,zined,dined,dined,False
+TR18328,ayil munsowe nokumtu amo,4,yoama,yoama,yoama,True
+TR18328,ora,1,saora,caora,saora,True
+TR18328,nowegami teklore pindolgi,3,eohcilijpa,poxsibizpa,noxsibizpa,False
+TR18328,nipu,1,quoina,aunina,suqina,False
+TR18328,dogeyu nunan towodusyu itaweyi ayil,5,yaimaya,kixaya,kicaya,False
+TR18386,megober,1,bigober,begober,begubor,False
+TR18386,makrisno kisponrin tekla nowegami hotkes nobelatde retiga,7,retoga,rejtijgaj,rejtigaj,False
+TR18386,nowegami dogeyu worpa borumbisi sayuke itaweyi reye,7,riei,rejyej,reye,False
+TR18386,nuhe seko,2,siko,seko,sejkoj,False
+TR18386,nipu,1,copu,cipu,cupi,False
+TR18473,teklore ayil,2,asit,azim,azia,False
+TR18473,dipobe nogi pindolgi botit,4,jouib,couiu,coiiu,False
+TR18473,mumto tekla dukol nowegami ora nipu,6,hixu,oiqu,hiqu,False
+TR18473,nobelatde supame,2,tuuxamme,tuqane,muqane,False
+TR18473,nobelatde supame,2,tuuxamme,tuqane,muqane,False
+TR18534,nowegami dogeyu nipu gikat teklore gegamosmi nowegami gikat,8,yadiy,yayiu,yayiu,False
+TR18534,nudam,1,maiun,marun,mayun,False
+TR18534,lasidi nobelatde,2,epyalegon,eyfalepon,eyyaleyon,False
+TR18534,gurumde,1,eimurus,eymuruu,efmuruu,False
+TR18534,nudam,1,maiun,marun,mayun,False
+TR18633,dogeyu gehokil,2,hokilege,geokilge,gehokilge,False
+TR18633,tunus ewadaro,2,vearoee,woararoee,woararoe,False
+TR18633,nipu teklore luba,3,lualu,lubalu,luvalu,False
+TR18633,padulhu reyupi walo,3,welowa,walowa,walowa,False
+TR18633,nimeso ripewabu sinus ora dimi,5,miidi,dimidi,dimidi,False
+TR18865,natuno,1,yayaeuyona,yaeuyona,yaeuhona,False
+TR18865,rupehi gegamosmi ayil retiga bipayu hotkes,6,cocootopeexhot,cocooofeshot,cocooofeeshot,False
+TR18865,tekla,1,eeevwatek,eeevwatek,vevevoatek,True
+TR18865,lisude yesiwam dukol nipu nobelatde ninalu,6,iiiiaguni,sisisaauni,sisisaquni,False
+TR18865,nowegami puwaso,2,kukuraaxopu,uuuhanopu,uuuhadopu,False
+TR18945,nuder pindolgi nobelatde,3,belatdemo,belatdeno,belatdevo,False
+TR18945,dimi,1,moidi,midi,didi,False
+TR18945,ora lopikmil,2,rikrilqo,pikmillo,pikrillo,False
+TR18945,titwi,1,witit,witit,ditit,True
+TR18945,nobelatde misa ora pishe owi padulhu,6,dulmupa,dulhupa,dulhupa,False
+TR18969,nobelatde ora teklore retiga gegamosmi,5,ieuomesma,ueuamosmi,ueuamosmi,False
+TR18969,nowegami itaweyi letsani,3,letusani,ledsani,lehsani,False
+TR18969,ora,1,ora,ora,orua,True
+TR18969,aruyimok,1,aruyimoy,aruyimoy,aruuyimoy,True
+TR18969,supame ora nowegami dusan yutmipuga,5,yuvmidiqa,yuhmiduua,yuhmiduua,False
+TR18974,wisima tekla pindolgi nipu teklore ora nobelatde,7,welatidieno,kelamweno,kelamienio,False
+TR18974,ora misa ora dalkal nipu,5,piuni,puni,wuni,False
+TR18974,dogeyu ubi dukol pila,4,lapii,lawi,liapi,False
+TR18974,ora dukol,2,kiolwu,koldu,kolwu,False
+TR18974,nobelatde nobelatde oyuni logumen titwi,5,wiiaim,wiitiiti,witiiti,False
+TR19016,sesnuham,1,peppepkueaj,peppepkueaj,peppepkukaj,True
+TR19016,wuriru gurumde garkuka nokumtu teklore mordeki,6,nosnoseeli,nonodoeli,nonodaeli,False
+TR19016,padulhu dira,2,pipida,pipida,pypyda,True
+TR19016,nowegami,1,kokotedaji,kokotedaji,kokotedajji,True
+TR19016,danilwo,1,aaaakiito,aaakiito,aakakiito,False
+TR19029,goso yilmikli,2,midliyeil,milyilyi,yilmiuli,False
+TR19029,nogi,1,noqi,noqi,noqe,True
+TR19029,sinus nobelatde supame nogi,4,noqi,noqi,noqqi,True
+TR19029,ora tunus esede,3,esewe,eseee,esene,False
+TR19029,ora nipu,2,qqni,nizu,niqu,False
+TR19124,goso demti,2,leubi,leubi,leibi,True
+TR19124,norumot ninalu nipu itaweyi nobelatde beno simos nobelatde,8,vojetable,vojetable,vojetable,True
+TR19124,gegamosmi nipu,2,vixu,vixu,vixu,True
+TR19124,teklore,1,peghorie,pegtoze,pestoze,False
+TR19124,duya uma,2,uua,uua,uia,True
+TR19166,hepel pishe ora ayil wanehim supame,6,supae,supake,supaee,False
+TR19166,teklore pindolgi,2,pidolgii,pildolgi,pifdolgi,False
+TR19166,banol,1,balol,balol,bafol,True
+TR19166,suhum supame yuboga hepel ora mordeki,6,ordieki,kordeki,eordeki,False
+TR19166,demti worpa,2,worpia,worpa,worpa,False
+TR19212,kiwo,1,kiwoki,kiwoki,kiweki,True
+TR19212,mordeki walo lalolubi,3,lalolubila,lalolubila,lalolubuila,True
+TR19212,hademkon misa ora supame tehusu,5,tohusute,tehusute,tehesute,False
+TR19212,supame,1,supamesu,supamesu,supemesu,True
+TR19212,nowegami,1,nowegamino,nowegamino,nowefamino,True
+TR19262,teklore,1,tekuluore,tekulore,teklore,False
+TR19262,garkuka nowegami lasidi,3,laszdi,lasidi,lasidi,False
+TR19262,punusi,1,punuusz,punusi,punuusi,False
+TR19262,yuti,1,yutui,yuti,yutui,True
+TR19262,owi sipik,2,szpik,sipik,szpik,True
+TR19310,nipu nipu dusan aspulha lorha,5,annot,anton,anpon,False
+TR19310,teklore nobelatde mordeki ora sinus,5,yutiy,sunis,quliq,False
+TR19310,lorha goso dogeyu nudam itaweyi nobelatde,6,etkarehov,ennanenon,ennanedon,False
+TR19310,dalkal nipu,2,ukit,unin,unin,False
+TR19310,rupehi,1,ipexrh,inerux,inenux,False
+TR19331,supame rupehi nobelatde ora,4,orao,orao,prao,True
+TR19331,nogi tekla padulhu misa gegamosmi,5,gpgafosfpge,gegajosjige,gegajosjpge,False
+TR19331,teklore teklore nokumtu kewen kanpi,5,kakppkan,kacppkan,kakppkan,True
+TR19331,nowegami padulhu nokumtu ayil retiga titwi oyuni,7,pypcpo,pypgpo,oybgpo,False
+TR19331,wuriru petuklat nobelatde kikyul,4,kikyplkik,kpkyplkik,kpkyulkik,False
+TR19332,asibo,1,axaxsibosa,aasinosa,aasisoosa,False
+TR19332,lopikmil dusan nokumtu,3,nonobumkuna,nonobumfuna,nonowumfuna,False
+TR19332,nudam basel kiwipar nobelatde,4,nonobelabuena,nononelakuena,nonoselakuena,False
+TR19332,nakuyot,1,naxnaxbuyobna,nabuyoofna,nafuyoxfna,False
+TR19332,ewadaro mobagi,2,momosaxima,momosasima,momosaxima,True
+TR19639,ora,1,afe,ano,ono,False
+TR19639,boyoru goso boris,3,benis,blrfs,sirlb,False
+TR19639,ora nipu,2,nipr,nfpr,upfn,False
+TR19639,magogi letsani,2,hbtsqnf,lbtsxnf,lbtsxnb,False
+TR19639,nobelatde weknilo nobelatde hepel itol hademkon itaweyi,7,ftxwuyf,iyewati,iyxwati,False
+TR19645,palwa ora amo nokumtu sinus dukol,6,tueol,tuaol,tuaol,False
+TR19645,nipu nopu retiga nowegami ayil,5,ayil,ayil,ayil,True
+TR19645,dalkal,1,talial,balial,balmal,False
+TR19645,dadomral sesokogi dumta nowegami,4,noweeami,noweiami,noweiami,False
+TR19645,wonityu ayil yopipu lalolubi hune,5,hune,hune,hune,True
+TR19655,nobelatde sayuke goso,3,kofo,tono,towo,False
+TR19655,supame ewopum ora sayuke,4,wacuon,watufe,watuoe,False
+TR19655,kutlosito,1,fuogowixx,fuogonixo,fuogonioo,False
+TR19655,hepel,1,cetey,cekeg,ceceg,False
+TR19655,nunan,1,iuiai,iuiai,iuiar,True
+TR19662,honelo dogeyu nobelatde sinus,4,nuoiz,hucih,hucih,False
+TR19662,nipu leloda yilmikli,3,isribait,iazibain,iszibain,False
+TR19662,towodusyu sorenti nipu rupehi,4,iiequy,iwewug,iweeug,False
+TR19662,ora,1,ago,amo,ago,True
+TR19662,ora tekla suktar,3,gaizun,gaizuh,yaizuh,False
+TR19714,nobelatde goso demti kiwipar gegamosmi sipik,6,piksi,piksi,piksic,True
+TR19714,dalkal nobelatde latlitpi ora loma palwa,6,wapal,wapal,wapaz,True
+TR19714,nipu,1,puni,puni,punic,True
+TR19714,dukho,1,hocduk,hoduk,hocduk,True
+TR19714,ora goso,2,socgo,sogo,sogoc,False
+TR19887,nipu gikat,2,guiwafga,guiwafga,guixafga,True
+TR19887,misa mobagi dogeyu nowegami,4,nuoiexayina,xoiesayina,zoiesayina,False
+TR19887,supame,1,cubayesa,cubayesa,cuxayesa,True
+TR19887,dasbal amebu nipu nobelatde lopikmil ora ninalu,7,xizaxuna,xizaxuna,zizaxuna,True
+TR19887,muma tobu mukam nipu nogi nipu mukik,7,wuwixma,wuwiwma,yuwiwma,False
+TR19961,nipu ayil pindolgi retiga,4,revivaan,rivavean,rivivean,False
+TR19961,supame,1,mevasuen,uavesuen,uevasuen,False
+TR19961,nakuyot hepel goso moyuyekam pila yikge itaweyi,7,iqaveyvin,iyewaiiin,iaweyiiin,False
+TR19961,kisponrin hotkes,2,hoypesen,peshoven,heshoven,False
+TR19961,tuyi,1,yuviin,yivuin,uivuin,False
+TR19988,mobagi,1,mosaxi,mosaxi,moxaxi,True
+TR19988,latlitpi towodusyu nudam linseme supame,5,sugame,sugame,suxame,True
+TR19988,dusan kikyul,2,gigyun,bigyul,gigyul,False
+TR19988,ayil,1,ayil,ayil,ayiu,True
+TR19988,norumot,1,norumok,norumok,norumou,True
+TR19994,titwi hotkes,2,hptkfs,hptkfs,hgtkfs,True
+TR19994,loma suye,2,ssyc,spyf,svyf,False
+TR19994,ora,1,prb,prb,drb,True
+TR19994,nobelatde ayil kumere ora,4,grs,mry,gry,False
+TR19994,alo,1,blm,blp,bld,False
+TR20019,tenrubemo sinus dusan lisude retiga ora dulmi,7,ducmw,ducmi,dupmi,False
+TR20019,walo,1,wapo,wapo,waio,True
+TR20019,suye uma,2,bma,uma,umw,False
+TR20019,ewisbir sinus tihubuk lalolubi nudam luba,6,pbba,puba,puba,False
+TR20019,hepel nobelatde dukol hurnumpe padulhu nipu koltibe,7,koptibe,koptibe,koctibe,True
+TR20039,pindolgi hotkes dira,3,eieaan,diraan,diraan,False
+TR20039,gegamosmi supame ora nipu retiga,5,reticgaan,retigaan,retigaan,False
+TR20039,kisponrin nobelatde nipu meskanen ripewabu nudam ora,7,oraan,oraan,oraan,True
+TR20039,kekutem,1,kekuteten,kekuteden,kekuteeen,False
+TR20039,ewopum,1,ewoputun,ewopudun,ewopuxun,False
+TR20058,munsowe ayil nelibi towodusyu teklore itaweyi nobelatde,7,noyeiaqee,koyeiaqoe,koyeiaqae,False
+TR20058,magogi,1,madodi,madodi,midodi,True
+TR20058,ewopum lasidi pindolgi retiga,4,oeqida,oeqida,oeqida,True
+TR20058,nowegami,1,notedami,notedaji,notedami,True
+TR20058,suye dilumutor pindolgi,3,yinioipi,mikaoidi,mikooidi,False
+TR20098,nobelatde teklore ninalu hepel mamo kanpi misa hepel,8,hfpclha,lcpclha,hipilha,False
+TR20098,dogeyu egul ewadaro,3,vivdjliwa,cwydyrmwa,cwydyrjwa,False
+TR20098,nudam gikat nobelatde sesnuham ora,5,elsra,srera,frera,False
+TR20098,kanpi sesnuham nobelatde nobelatde aspulha uwu,6,pwpwa,swywa,swswa,False
+TR20098,rebir muma,2,mbmvma,mymema,mymbma,False
+TR20135,nogi ora ora ora nipu oli tiwato,7,zicazo,zicazo,zicazo,True
+TR20135,teklore padulhu,2,vajurhou,vajurnu,vajurpu,False
+TR20135,nobelatde itaweyi teklore nobelatde,4,toherazae,toherazje,toherazje,False
+TR20135,nowegami,1,cocemasi,tocemasi,cocemasi,True
+TR20135,tihubuk,1,iinuhuq,iinuhuq,ninuhuq,True
+TR20149,hepel oyuni,2,oyuni,oyuni,oyuni,True
+TR20149,rakomiyo tenine dukol nobelatde,4,nobezatde,nobexatde,nobezatde,True
+TR20149,nobelatde lerolir supame nobelatde dogeyu nipu misa,7,misa,misa,misa,True
+TR20149,gurumde,1,guvfmde,guvumde,gudumde,False
+TR20149,tekla,1,tekpa,tekxa,tekfa,False
+TR20185,lisude padulhu mamo tenmo ariyu nobelatde,6,nabilutdi,nuobelatde,nobelatde,False
+TR20185,teklore ora nipu suktar,4,tursak,tarsuk,suktar,False
+TR20185,ora tenrubemo ayil,3,yali,yila,yila,False
+TR20185,ora,1,roa,rao,roa,True
+TR20185,dukol nowegami ombon tawengago beno hepel,6,pelhi,hepuel,hepel,False
+TR20189,nudam dulmi nobelatde misa,4,sami,sami,samm,True
+TR20189,ora mobagi,2,gibamo,gibamo,gibamm,True
+TR20189,nogi ute nowegami bipayu mordeki,5,kidemor,kidemor,kidemmo,True
+TR20189,babuke nowegami,2,migaweno,migaweno,migawenm,True
+TR20189,dogeyu kuke osoki sesnuham tawengago baboyu nokumtu itaweyi,8,yiwetai,yiwetai,yiwetai,True
+TR20228,mordeki dalkal nipu nobelatde butabosu,5,qibiqitaqosi,bubutabosu,bubutabosu,False
+TR20228,kelit linseme supame tekla teklore,5,iektezieklore,tekteklore,tekteklore,False
+TR20228,nobelatde piwedum suye oli letsani,5,letleisaqa,letletsasi,letletsazi,False
+TR20228,magogi lalolubi pedumi,3,eepesusi,pepedeupi,pepepedupi,False
+TR20228,uni dogeyu lalolubi,3,lulululoliba,lalalolubi,lalalolubi,False
+TR20325,goso nipu,2,ujinun,ujinun,uvinun,True
+TR20325,ora,1,aroan,aroan,axoan,True
+TR20325,nowegami wiyunkot gegamosmi osoki,4,ilosoin,izosoin,izosoin,False
+TR20325,muma sokgo,2,oososon,oavoson,oasoson,False
+TR20325,surye nobelatde ora teklore pindolgi ora dogeyu sinus,8,sunisun,sunisun,sunisun,True
+TR20372,nobelatde ekiru nobelatde supame tagak itaweyi dukol,7,dudukob,dudukox,dudukox,False
+TR20372,gegamosmi yutmipuga,2,yutyutmipuga,yutyutmipuga,yutyutmipuka,True
+TR20372,nobelatde,1,nonibebatde,nonobexatde,nonobebatde,False
+TR20372,supame dusan kuta wumo letsani,5,pettetsani,vetvetsani,zetzetsani,False
+TR20372,yilmikli yilmikli hotkes nowegami rakwubi,5,vakoakwubi,bakbakwubi,bakbakwubi,False
+TR20379,dogeyu,1,dhgrybun,dhgxynun,dhgxybun,False
+TR20379,dogeyu dukho,2,dvkhjon,dvkhvon,dbkhpon,False
+TR20379,sesnuham ora aspulha tagak teklore letsani mobagi,7,mbbhajin,mvbbgjin,mvbbgfin,False
+TR20379,ora dogeyu puma,3,pnmnan,pvmban,pvmtan,False
+TR20379,misa teklore,2,tlklprzen,tlklvrlen,tfklprfen,False
+TR20506,rupehi,1,nulehi,rulehi,ruvehi,False
+TR20506,pene ora letsani rupehi,4,nulihi,rulehi,rupehi,False
+TR20506,itaweyi dogeyu pindolgi,3,pindohci,pindolgi,pindslgi,False
+TR20506,tenrubemo idi gegamosmi,3,gecaiosmi,gegamosmi,gecamosmi,False
+TR20506,ora moli nudam boris temukubi,5,tiiuguxi,temukubi,pemukubi,False
+TR20532,walo pindolgi rupehi supame,4,supameen,supameen,supaameen,True
+TR20532,ora nowegami nopu,3,naopauun,nopuun,nopauun,False
+TR20532,uni kelit,2,gulidin,kelitin,kelitain,False
+TR20532,palwa mukam nobelatde ayil yutmipuga,5,yutmipugaan,yutmipugaan,yutmipugaaan,True
+TR20532,nipu ora goso nunan dukgese,5,daukagaesaeen,dukgeseen,tukgeseen,False
+TR20542,luba ahorpepo dogeyu dira,4,diradi,diradi,daridi,True
+TR20542,dukgese yutmipuga gikat dusan norumot goso tekla,7,eaklitek,teklatek,teklatek,False
+TR20542,nuder retiga hepel,3,hepelhe,hepelhe,hepelhe,True
+TR20542,ewopum nudam bipayu tekla dumta,5,ductadum,surtadum,sursadum,False
+TR20542,nogi nipu turmo nokumtu,4,sukuctono,sokurtuno,sozurtuno,False
+TR20613,supame teklore behokhal,3,ehohal,behokhal,behoyhal,False
+TR20613,retiga basel ewisbir suhum,4,suhum,suhum,sihum,True
+TR20613,boris nudam puba,3,zuba,puba,ua,False
+TR20613,ora misa rakomiyo hepel nobelatde tule nipu,7,nizu,nipu,niu,False
+TR20613,rebir wonityu sinus megober ora tihubuk,6,tahibuz,tihubuk,tihubuk,False
+TR20642,ora duya,2,uupn,uuya,duya,False
+TR20642,itaweyi,1,itawryic,itaweyi,itaweyv,False
+TR20642,nobelatde moli meskanen,3,mesknnrn,drjknen,drjkneee,False
+TR20642,padulhu mukik titwi,3,kvkni,kvkwv,tvkwv,False
+TR20642,goso wanoyenim,2,wanoyrnvm,wnebpreid,wnnbpreid,False
+TR20645,gehokil,1,wunokeb,oinokeb,oifokeb,False
+TR20645,sesokogi kelit towodusyu,3,ujdugozoo,utvuoogoo,utvuoogoo,False
+TR20645,nobelatde nakuyot tihubuk ora,4,amo,omo,omo,False
+TR20645,goso amo tekla koltibe nogi dogeyu,6,ubebow,uteboy,ujeboy,False
+TR20645,koltibe rupehi hogohabi,3,ieokoboc,iwakoboc,iwakobox,False
+TR20796,dukol padulhu ora egul lalolubi,5,lalolunila,lalolurila,lalolufila,False
+TR20796,ayil nobelatde supame tunus wiyunkot ayil ayil,7,ayilya,ayilya,ayilya,True
+TR20796,modukutpu nobelatde wisima palwa towodusyu worpa,6,worfawa,worfawa,werfawa,True
+TR20796,dogeyu hohogi bokpe,3,roafeba,roafeba,reafeba,True
+TR20796,nudam,1,nupamna,nutamna,nupamna,True
+TR20926,ora odisa petuklat nipu nobelatde,5,noyefaqaeen,nozelapzeen,noxelapzeen,False
+TR20926,renemi,1,renemiin,renemiin,renhmiin,True
+TR20926,lisude nowegami supame nokumtu butabosu tuyi rupehi,7,fulehiin,runehiin,rucehiin,False
+TR20926,ayil nobelatde piwedum lawut puma padulhu,6,lazulhuun,nabulhuun,nabulhuun,False
+TR20926,towodusyu teklore emnu,3,emnuun,emnuun,emnuun,True
+TR21017,munsowe,1,wesomunma,wesomunma,wesomrnma,True
+TR21017,uhu,1,huuha,huuha,huuhha,True
+TR21017,alpa,1,saalla,gaalla,saalla,True
+TR21017,gegamosmi nowegami dogeyu padulhu,4,huyultapa,huqulcapa,huqulcapa,False
+TR21017,tule dogeyu munsowe,3,wesomunma,wesomunma,wesomunma,True
+TR21024,gilu tagak,2,tagakta,tagakta,tagakta,True
+TR21024,dimi,1,dimida,dimida,dlmida,True
+TR21024,latlitpi,1,lititpala,gitgitpala,mitgitpala,False
+TR21024,ora hurnumpe banol ripewabu pila,5,pagipa,pagipa,pagipa,True
+TR21024,bokpe magogi,2,mogigama,mogigama,mogigama,True
+TR21045,hotkes ora,2,ora,ora,ora,True
+TR21045,nobelatde tunus hepel oli teklore,5,aerlore,sealore,jealore,False
+TR21045,towodusyu,1,sowocusyu,sowocusyu,sowotusyu,True
+TR21045,hohogi,1,hohofi,hohofi,hohowi,True
+TR21045,mumto letsani gegamosmi ewopum nowegami,5,noweeami,nowewami,nowewami,False
+TR21068,walo,1,mamo,mamo,mamom,True
+TR21068,nudam nowegami,2,nowegami,nowegami,nooweegami,True
+TR21068,towodusyu,1,momomummu,momomummu,momomum,True
+TR21068,pindolgi letlokar sinus litepas nipu amo nowegami,7,nnowweggammi,momemami,momemami,False
+TR21068,lerolir teklore yilmikli dusan nowegami hepel,6,hepej,hepel,hhepell,False
+TR21087,ahorpepo teklore nowegami,3,owegai,nowegami,gowegami,False
+TR21087,ekiru nowegami,2,gygegai,nowegami,gowegami,False
+TR21087,gegamosmi dalkal supame,3,supame,sugame,supame,True
+TR21087,idi gegamosmi muma,3,mua,muma,guma,False
+TR21087,nipu ora nobelatde,3,ogegagge,nobelatde,nogelatde,False
+TR21121,goso dukho soliso demti lasidi,5,sqdizain,sidizain,sqdizain,True
+TR21121,ora pila,2,bapian,zapian,fapian,False
+TR21121,ayil dumta ayil pindolgi goso,5,swgoon,sogoon,swgoon,True
+TR21121,teklore ora kikyul padulhu palwa,5,wipazan,wapazan,wipazan,True
+TR21121,hotkes litepas pindolgi supame nowegami,5,wmgaminoin,wegaminoin,wmgaminoin,True
+TR21133,teklore ora ute ora,4,awo,awo,auo,True
+TR21133,wisima retiga dilumutor,3,mouuraoiy,guuupoyia,guuupoaiu,False
+TR21133,letsani nowegami gehokil nowegami tehusu,5,wukexd,wukuve,wukuve,False
+TR21133,nipu boyoru reye,3,eeha,eebu,aebe,False
+TR21133,muma,1,paru,papu,rapu,False
+TR21231,mobagi,1,nobfgi,nobfgi,nobfgf,True
+TR21231,erok sinus ora meskanen ayil nudam gegamosmi puba,8,pubf,puba,puba,False
+TR21231,ora,1,ora,orf,ora,True
+TR21231,widaso emnu ninalu seko,4,seko,seko,seko,True
+TR21231,weknilo ora,2,orf,ora,orf,True
+TR21277,hepel padulhu,2,gucukoapa,gucukoapa,gucukfapa,True
+TR21277,lisude nipu hepel boyoru hurnumpe pindolgi,6,witobfidpa,ficodfidpa,ficodfiupa,False
+TR21277,suktar tagak,2,fajsata,fajsata,fassata,True
+TR21277,hademkon supame nipu nobelatde palwa,5,vaoakpa,vaoakpa,vaoaupa,True
+TR21277,dogeyu amo ida,3,taida,caida,waida,False
+TR21535,nipu nudam hotkes nobelatde irno nobelatde meskanen lasidi,8,disilala,disilala,dilasila,True
+TR21535,padulhu tunus misa lalolubi palwa,5,palwapa,wapalpa,wapalpa,False
+TR21535,hurnumpe sinus ora itol,4,itolta,itolta,tolita,True
+TR21535,ora dogeyu goso nakuyot,4,yotkucana,yotkugana,yotkunana,False
+TR21535,gegamosmi tekla walo,3,wwalowa,lowawa,walowa,False
+TR21639,nokumtu nokumtu lalolubi beno yegebos,5,xojoqejuej,qojhejoej,qojhejoej,False
+TR21639,ora beno,2,jojxej,coxe,coqe,False
+TR21639,nobelatde padulhu ewisbir,3,eiygihej,jijnije,jijgije,False
+TR21639,ewopum matnetsi dukol nowegami yayi,5,uina,nijnaj,niva,False
+TR21639,tiwuso,1,aojsuii,holuwi,holuii,False
+TR21656,dogeyu amo tuyi sesokogi,4,solohise,sohoqise,sohohise,False
+TR21656,norumot reyupi ora ora goso misa,6,sami,sami,sami,True
+TR21656,ewisbir,1,wiscire,wisyire,wisqire,False
+TR21656,teklore sipik gegamosmi,3,ramosmire,mamosmide,ramosmide,False
+TR21656,nobelatde modukutpu supame minetsa,4,neusami,neqsami,nehsami,False
+TR21659,nobelatde gimri nobelatde gegamosmi hotkes wutu,6,wjtj,wvtv,wvtv,False
+TR21659,nudam nipu aspulha pindolgi supame lisude boyoru supame,8,svpbmb,svpbmf,svpbmf,False
+TR21659,nokumtu ora,2,prb,prb,prt,True
+TR21659,nipu emnu,2,fmnv,fmnv,bmnv,True
+TR21659,medoru yokage,2,ypkbgb,ypkbgf,ypkxgb,False
+TR21754,poras kewen borumbisi,3,yoriudyiji,soiudsiji,soiudqiji,False
+TR21754,kiwipar mordeki,2,mqidebi,doiuebi,joiuebi,False
+TR21754,tihubuk ayil nipu nowegami sipik,5,jiib,jigib,jimib,False
+TR21754,teklore teklore nelibi,3,egegcii,eecisi,eecisi,False
+TR21754,dipobe alpa,2,acacpa,acga,acia,False
+TR21771,ripewabu ora,2,asoan,apoan,apoan,False
+TR21771,dulmi goso nokumtu gilu,4,fujiun,gujiun,gujciun,False
+TR21771,widaso,1,wbdtshon,whdtshon,wtdtshon,False
+TR21771,rugewe teklore padulhu lasidi nobelatde kiwo,6,kbwhon,kowion,kowion,False
+TR21771,nokumtu beno moli ora,4,hvaan,apoan,apoan,False
+TR21797,gilu,1,biuz,uuip,uuiu,False
+TR21797,padulhu,1,kamuugz,uqummay,uquumay,False
+TR21797,tehusu reruda,2,amzaea,amuaea,amuaeu,False
+TR21797,supame kiwipar didikti nipu dogeyu,5,zhepom,uhepom,uhevom,False
+TR21797,nipu supame puma,3,avuy,avuy,avus,True
+TR21811,tehusu ewadaro,2,efanaso,elasabo,exanabo,False
+TR21811,gikat wuke sesnuham,3,tesiwuran,siesnuhiaw,siesnuhiav,False
+TR21811,bipayu itaweyi,2,icagezi,iuaxeii,iialeii,False
+TR21811,teklore nogi dogeyu gikat,4,hicac,qilai,qilac,False
+TR21811,uni ayil,2,azid,aiiv,aniv,False
+TR21883,ora palwa omo dusan nipu puwaso,6,pupuwasopu,pupuwasopu,pupuwasopu,True
+TR21883,nobelatde nowegami ora temukubi dalkal,5,daldalkaldal,dadarkardal,daxdaxkaxdal,False
+TR21883,sesokogi teklore boswo ida ayil,5,aayina,aayira,aayiba,False
+TR21883,wisima sinus,2,sisinussi,sisinussi,sinussi,True
+TR21883,dipobe ora goso,3,gogosogo,gogosogo,gogosogo,True
+TR22034,nokumtu oli nipu oli,4,llll,xlll,dlll,False
+TR22034,nogi,1,nfnfgz,nvnvgz,nfntgl,False
+TR22034,nowegami hotkes gurumde borumbisi nobelatde rebir goso,7,glglsl,gdgdsd,gdgdsd,False
+TR22034,amo gegamosmi misa lalolubi lisude osoki,6,llslkf,tdsdkl,xxshkl,False
+TR22034,tenmo dogeyu ora goso teklore meskanen,6,mnsmnskjnnn,mhsmhskdnhn,mhsmhskxnhn,False
+TR22041,demti alo teklore ora goso sipik,6,supuksa,stptksa,stptksa,False
+TR22041,itol,1,stylita,mtslta,stslta,False
+TR22041,yilmikli teklore,2,tpklizrpta,tpklzrpta,tpklzrpta,False
+TR22041,lasidi nobelatde dogeyu nobelatde kiwo ora tekla wutu,8,wgtgwa,wftfwa,wytfwa,False
+TR22041,turmo,1,termyta,termsta,tyrmzta,False
+TR22081,wanehim sehupu nipu,3,niniku,ninixu,niniou,False
+TR22081,kukuru kelit,2,seselib,seselib,seselik,True
+TR22081,loma ora tekla hepel,4,hehekel,hehexel,hehexel,False
+TR22081,nowegami,1,nonoweoami,nonoweoami,nonowesami,True
+TR22081,temukubi amo,2,aamo,aamo,amo,True
+TR22140,dilumutor amo,2,aro,azo,ayo,False
+TR22140,rebir sinus nipu ewopum ayil,5,ayil,ayil,ayilu,True
+TR22140,ora goso gikat lopikmil ora,5,ora,ora,ora,True
+TR22140,gegamosmi dogeyu,2,dsgeyu,dogeyu,dogeyuu,False
+TR22140,misa uwu misa emnu gegamosmi misa pindolgi,7,pisdolgi,piadolgi,piadslgi,False
+TR22266,gikat wuke,2,wukewu,wukewu,wukexwu,True
+TR22266,reye nipu sinus,3,sioussi,sikussi,sijussi,False
+TR22266,itaweyi nipu misa yegebos mamo ora letlokar,7,letlokarlet,letlokarlet,letlokarlet,True
+TR22266,nobelatde logumen nowegami mumto tekla,5,tkklatek,teklatek,teklaxtek,False
+TR22266,tiwuso tawengago itaweyi danilwo,4,dajoilwoda,dakilwoda,dajilwoda,False
+TR22344,sayuke nipu matnetsi nobelatde ayil,5,aayila,aahiua,aaciua,False
+TR22344,nobelatde nobelatde nuhe palwa misa,5,sisiyami,vivibami,vivibami,False
+TR22344,tenine,1,cecewiwete,cecewiwete,cecewirete,True
+TR22344,nowegami nogi hotkes,3,noznozqeyhot,qocqoctebhot,qocqoctewhot,False
+TR22344,puwaso dipobe banol uma tekla ora seyoti,7,vevebowise,bebehocise,bebehocise,False
+TR22376,tenine mamo wisima ora teklore tuyi,6,suxita,suxita,suxita,True
+TR22376,asibo,1,ariaosa,ariaosa,amiaosa,True
+TR22376,dusan nobelatde teklore ayil lisude lawut nipu,7,ziouna,miouna,miouna,False
+TR22376,atiliye teklore nudam yayi dira ewisbir,6,eviraiqwa,eviraiqwa,evirciqwa,True
+TR22376,pindolgi linseme,2,kimrelela,kimrelela,kimrelela,True
+TR22388,kelit magogi teklore sipik sayuke magogi,6,ugrgrmma,rgbgjmma,rgbgnmma,False
+TR22388,gikat hohogi,2,rgahahha,rgbhrhha,rgbhmhha,False
+TR22388,alpa odisa nobelatde nowegami itdoni,5,mnrdcrta,rnbdta,rnrdtrta,False
+TR22388,ora,1,ersra,yrmra,crmra,False
+TR22388,ora,1,ersra,yrmra,crmra,False
+TR22488,padulhu ora nimeso nelibi,4,eezipi,eecisi,eeeisi,False
+TR22488,asibo amo sesokogi,3,jegovoki,jejoboxi,jepoboxi,False
+TR22488,ora padulhu puwaso teklore,4,keywoie,kebcoie,kebcoie,False
+TR22488,supame temukubi dogeyu pindolgi pirnu,5,gifyu,giieu,gifeu,False
+TR22488,yutmipuga nokumtu nogi nopoben,4,eobomee,eogosee,eogosee,False
+TR22490,uwu,1,uvu,uvu,uhu,True
+TR22490,palwa owewum pedumi hepel yayi ewisbir,6,eehidmic,ehidmic,ehidaic,False
+TR22490,dilumutor palwa ora hotkes gegamosmi padulhu,6,aaouisu,aaoouwsu,aaaouwsu,False
+TR22490,nobelatde supame teklore kumere nobelatde wure rupehi dogeyu,8,ioledu,ioledu,ioledu,True
+TR22490,tekla teklore ute yokage oli,5,oqi,oqi,oqi,True
+TR22497,turmo sinus tawengago nipu kiwipar,5,kiwidar,riwirar,riwiwar,False
+TR22497,ora muma gegamosmi ayil tehusu,5,hevusr,aehusu,tehusu,False
+TR22497,ewisbir ora,2,ora,ora,ora,True
+TR22497,lisude teklore oli dusan lawut,5,lawrt,lawut,lawuh,False
+TR22497,padulhu goso boyoru lisude gisubu,5,gisupu,gisubu,gisuuu,False
+TR22686,wiyunkot supame lalolubi,3,lnljlxbpla,lpldldbxla,lpldldljbxla,False
+TR22686,owi pishe pindolgi,3,pxnpxnddlgxpa,pxnddlgxpa,pxnddlgrpa,False
+TR22686,emnu tuyi puma,3,ppmjpa,pjmppmpa,pjmppmppa,False
+TR22686,ora nowegami supame nobelatde supame garkuka,6,gprgprkjkpga,gprgprkjga,gprkjkpga,False
+TR22686,sinus kisponrin dukho dukol ora misa,6,mpsxma,mxmxspma,mxmxspma,False
+TR22695,padulhu nobelatde ora lalolubi kanu rakwubi,6,rakwufbira,rafkwufbifra,rakwubira,False
+TR22695,gegamosmi amo dusan ora hademkon nobelatde gegamosmi reyupi,8,reyupgra,reyupira,refyupira,False
+TR22695,misa nobelatde nobelatde gurumde ripewabu sinus,6,siyussa,sifyufssa,sifaufssa,False
+TR22695,dulmi,1,dulzida,dulzida,duazida,True
+TR22695,nelibi teklore owi,3,owiwa,owiwa,owifwa,True
+TR22728,nobelatde,1,pohevadne,poheradne,pohevadne,True
+TR22728,lisude padulhu rupehi ora nipu ora nowegami,7,togeiaoz,tocemasi,tocemawi,False
+TR22728,gurumde supame nudam nobelatde,4,xoderuzje,xolevadne,toherazje,False
+TR22728,pindolgi gegamosmi yayi ewopum,4,ewwozuw,egozuw,ecovuw,False
+TR22728,egul aspulha,2,assvurhha,ayvurna,acvurna,False
+TR22763,wuke,1,wuis,wuic,wuie,False
+TR22763,dilumutor,1,wilumubor,bilumuwor,bilumuror,False
+TR22763,ora,1,ora,ora,orc,True
+TR22763,mukik kuta,2,nuba,duma,dura,False
+TR22763,pila nowegami alo owi tenrubemo ora,6,ora,ora,ora,True
+TR22773,nobelatde,1,vovooeyableen,vovojeyarbeen,vovooeyagqeen,False
+TR22773,ora dogeyu tenmo ahorpepo,4,aapozbeboon,aapozbexoon,aapopnexoon,False
+TR22773,letsani nobelatde boyoru nipu yawuwo ora pinabo,7,xixivajoon,xixivazoon,xixivajoon,True
+TR22773,yutmipuga supame padulhu nudam lopikmil,5,toxoniikijin,jojoxiikijin,jojoniikijin,False
+TR22773,nimeso,1,vivivefoon,vivieeeoon,vivieekoon,False
+TR22812,wisima ora padulhu nipu pishe ora gegamosmi,7,gegamosmi,gegamosmi,gegamosmi,True
+TR22812,kelit,1,kewit,kevit,keuit,False
+TR22812,ora hotkes rebe misa meskanen,5,meskanen,meskanen,meskanen,True
+TR22812,teklore,1,tekyoce,tekvobe,tekuobe,False
+TR22812,puwaso botit supame,3,supkme,supame,supkme,True
+TR22834,misa nobelatde lalolubi,3,lialiolubiin,lalolubiin,lalolujiin,False
+TR22834,yegebos,1,yegeboson,yegeboson,yegebeson,True
+TR22834,ora,1,oraan,oraan,oraaan,True
+TR22834,letsani yutmipuga yutmipuga ora kutlosito,5,kutlositoon,kutlositoon,kutlositoon,True
+TR22834,dusan dogeyu titwi,3,titwiin,titwiin,titwiin,True
+TR22843,nowegami towodusyu ora nobelatde,4,eswaueqo,emcauekow,emcaaekow,False
+TR22843,weknilo gurumde ite nobelatde sibadat yuti ora,7,aao,ao,aao,True
+TR22843,yilmikli,1,iii,iippip,iihpip,False
+TR22843,eskunla nogi yumapi,3,ikavut,iyavuh,iyavuh,False
+TR22843,hena,1,aew,ace,aqe,False
+TR22911,kiwo lalolubi meskanen suktar turmo ayil,6,byic,ayil,ayil,False
+TR22911,oli,1,oqli,oli,oqli,True
+TR22911,adi,1,aqdi,adi,aqdi,True
+TR22911,nobelatde danilwo lisude titwi yopipu letsani hotkes nowegami,8,towelbmi,nowegami,noqwegami,False
+TR22911,bipayu,1,biqpayu,biqpayu,bipayu,True
+TR22932,nedeyagu,1,nedeyaguna,nedeyaguna,nedeyagena,True
+TR22932,nowegami nipu towodusyu dalkal,4,dallkalda,dalkalda,kaldalda,False
+TR22932,mobagi ora nobelatde rebir,4,rrebirra,rebirra,reberra,False
+TR22932,wuke,1,wukewa,wukewa,kewuwa,True
+TR22932,ora misa nobelatde kekutem kukuru nobelatde dusan,7,dqsaanda,dusanda,sanduda,False
+TR22972,tunus rebir tagak reruda ora ahorpepo nobelatde,7,roweoaeyeno,yomewaeoeno,bomewaeoeno,False
+TR22972,dogeyu palwa minetsa lisude,4,einugeli,aiduoeli,aiduoeli,False
+TR22972,supame,1,gusaxesu,pukaxesu,nukaxesu,False
+TR22972,sipik kutlosito dogeyu,3,hobebudo,oorejudo,oorejudo,False
+TR22972,itaweyi surye weknilo puwaso osoki lalolubi,6,eawogueila,aawowumila,wawowumila,False
+TR23046,gikat,1,uhnlaan,lauhian,lauqian,False
+TR23046,lawut hokme towodusyu kuke bokpe lemile teklore,7,evwoceeen,evwoceven,eqoxeeuen,False
+TR23046,norumot pindolgi mordeki,3,coevixoin,ocevixoin,ocevixoin,False
+TR23046,gegamosmi teklore,2,roxezeqen,roxezeqen,qoxezeqen,True
+TR23046,dolini gurumde gegamosmi elhuhes dumta ewadaro dogeyu,7,oreauoun,rejuooun,rejujoun,False
+TR23083,retiga supame letsani megober misa ora owi,7,iwo,iwo,iwo,True
+TR23083,ora,1,aro,aro,axo,True
+TR23083,ora amo logumen lisude uwu,5,uwu,uwu,uwu,True
+TR23083,nobelatde nobelatde kikyul munsowe yilmikli matnetsi,6,iusrentaj,isteqtaj,isteqtaj,False
+TR23083,mogi,1,igox,igox,igoy,True
+TR23101,ora,1,ooaa,hah,nah,False
+TR23101,sinus,1,shnhs,nussh,nussi,False
+TR23101,bokpe,1,bokbokpe,pebok,pebhk,False
+TR23101,reyupi yayi hepel lisude nowegami,5,gamhweno,migaweno,migaweno,False
+TR23101,pindolgi nudam amo,3,moa,amo,moa,True
+TR23217,odisa mobagi hademkon sinus teklore,5,gedwoke,medeoke,medeoke,False
+TR23217,nobelatde retiga,2,kemiza,kemiza,iemiza,True
+TR23217,teklore,1,uedwoke,uedeoke,uedwoke,True
+TR23217,supame hotkes,2,aomvel,aomdel,aomfel,False
+TR23217,teklore bipayu pila dipobe,4,wiioue,wiioue,oiioue,True
+TR23277,elhuhes dogeyu eskunla bokpe,4,pebok,pebok,kebok,True
+TR23277,dusan ora,2,rao,rao,yra,True
+TR23277,yayi nudam retiga rakwubi letsani hotkes,6,eskataho,keshot,kushot,False
+TR23277,reye goso dogeyu nakuyot ora,5,fra,rao,aro,False
+TR23277,tawengago nipu,2,puni,puni,upini,True
+TR23303,sesokogi nobelatde amo,3,aaoa,avoa,aaoa,True
+TR23303,gegamosmi dogeyu teklore,3,tekloretek,tekloretek,tokleretek,True
+TR23303,tuyi ayil temukubi litepas nowegami nowegami,6,aowogaaino,woweganino,aoweganino,False
+TR23303,nowegami nipu teklore pila kumere,5,kenereku,kunereku,kuvereku,False
+TR23303,ahorpepo lasidi ledano itol,4,itoli,itoli,itali,True
+TR23307,gobulsi dadomral moli ginan nipu alo nobelatde,7,nobrnabrrotdr,noberatdeno,nobenatdeno,False
+TR23307,dogeyu,1,dodeguyo,dodogeyu,dogeyudo,False
+TR23307,lopikmil lisude ora,3,oaxo,oofao,otao,False
+TR23307,teklore dukol dimi,3,difidi,dimvdimv,dimvdimvdi,False
+TR23307,nogi bokpe hena hogohabi nowegami boris minetsa,7,memienatve,minetsami,miminetsami,False
+TR23326,boyoru,1,uoovoy,uoovoy,uoovot,True
+TR23326,tenrubemo,1,ojeyuokeq,ojeyujkeq,ojeyuokeq,True
+TR23326,nobelatde wanehim,2,ligemav,liiemav,ligemav,True
+TR23326,supame sinus,2,rumir,rumir,tumir,True
+TR23326,lasidi ora titwi lopikmil teklore eskunla,6,amoulae,ammujte,ammulte,False
+TR23386,worpa amo dogeyu nipu,4,upinun,upinun,upinun,True
+TR23386,hokme towodusyu pindolgi hokme poras,5,saropan,saropan,zaropan,True
+TR23386,goso nobelatde ewisbir ora tunus,5,sunutun,sunutun,zunutun,True
+TR23386,rupehi ora sesnuham goso nowegami teklore ora logumen,8,numugelen,nemugolen,nemuoolen,False
+TR23386,ayil retiga basel nipu,4,upinun,upinun,upinun,True
+TR23443,padulhu owi didikti goso,4,soso,soso,soso,True
+TR23443,dogeyu ubutdi,2,unukfi,upufpi,uiufpi,False
+TR23443,lisude,1,lisufe,lisufe,lisupe,True
+TR23443,supame,1,suramue,suwame,surame,False
+TR23443,lerolir nowegami padulhu,3,wapulhu,gauulhu,bapulhu,False
+TR23463,pebohum dogeyu lisude,3,deluiela,desulila,desuilila,False
+TR23463,nowegami lalolubi ora,3,kaora,kaora,raora,True
+TR23463,leloda itaweyi lasidi nowegami,4,migapenona,migawenona,imagewonana,False
+TR23463,towodusyu nipu dusan nipu ora kisponrin,6,innupokilka,rinponkiska,kinponkiska,False
+TR23463,osoki,1,kiloosa,kisoosa,kisooosa,False
+TR23491,nobelatde hurnumpe alo wuriru gehokil,5,hexoptf,exolim,exoqim,False
+TR23491,modukutpu pishe rupehi,3,iitjtw,xufexi,xuxexi,False
+TR23491,nudam nobelatde ora lisude ombon gegamosmi dipobe padulhu,8,qatiqmu,fatubxu,facubxu,False
+TR23491,meskanen oli babuke tagak,4,pawau,jawaa,jawav,False
+TR23491,bonkam nipu sayuke,3,taoipe,aouae,eoua,False
+TR23506,nedeyagu,1,neneddeyaggu,nenedeyagu,neneddeyagu,False
+TR23506,tenine nowegami nobelatde,3,nonobbeleattde,nonobelatde,nonobbelattde,False
+TR23506,nogi nunan itaweyi dusan wanoyenim pindolgi,6,pinpindolegoi,pinpindolgi,pinpinddolgi,False
+TR23506,hotkes ewisbir dumta ora goso nipu,6,ninippu,ninipu,ninippu,True
+TR23506,ora mobagi elhuhes,3,eleelehoxhes,elelhuhes,elelhuhhes,False
+TR23523,ayil,1,uypla,iyala,hyala,False
+TR23523,nobelatde teklore,2,tlklnnatek,tokleretek,taklnrdtek,False
+TR23523,gurumde sayuke lisude nudam sesokogi padulhu,6,udblhtapa,pudulhapa,padulhapa,False
+TR23523,padulhu sayuke,2,suybkdsa,suyekasa,shybkasa,False
+TR23523,ora ora ora ora ida,5,hdui,adii,adii,False
+TR23591,letsani itaweyi nobelatde hotkes ora nobelatde sinus,7,skmus,sisus,silus,False
+TR23591,tuyi lisude,2,lisude,lisude,lisudk,True
+TR23591,nowegami misa lisude dogeyu,4,doleyu,dogeyu,dogeyu,False
+TR23591,teklore hepel itol amo,4,ado,alo,ako,False
+TR23591,hotkes litepas nowegami,3,mowlgadi,lowegaji,kowegaji,False
+TR23633,kisponrin nobelatde,2,baluetdone,belatdeno,bellatdeno,False
+TR23633,dasbal,1,dasbalu,baldas,dasbal,False
+TR23633,lisude mobagi sinus norumot,4,romotnu,rumotno,rumotnu,False
+TR23633,lasidi teklore hepel rebir nobelatde nudam koltibe,7,kolbeti,tibekol,tobekil,False
+TR23633,turmo duya dogeyu garkuka ora,5,roa,roa,rao,True
+TR23639,behokhal supame sibadat,3,sjbbdbt,skbbdbt,sjbbdbt,True
+TR23639,gilu,1,gilj,gilu,gilv,False
+TR23639,elhuhes,1,elhvhfs,elhuhes,elhvhes,False
+TR23639,dogeyu amo ora ora retiga ora,6,re,orp,prp,False
+TR23639,boyoru nipu,2,njpv,njpv,nipv,True
+TR23688,supame nobelatde,2,totoherahre,bobopezahre,bobopelahre,False
+TR23688,nipu supame nobelatde bipayu,4,pbdapbdamu,pipidayu,pipipayu,False
+TR23688,dogeyu lisude,2,rbgnlerbgnle,ririgure,zizigure,False
+TR23688,ewisbir ayil nowegami,3,bokeoaab,bobokegaai,bobokeuaai,False
+TR23688,gegamosmi tuyi hademkon osoki,4,ooyosi,ooaogi,oogogi,False
+TR23697,nowegami tenine itaweyi gegamosmi nowegami,5,wubumunuin,wegaminoin,wegaminoin,False
+TR23697,dogeyu dogeyu gegamosmi lisude uwu,5,wuuun,wuuun,wuuun,True
+TR23697,teklore hokme,2,mehoken,mehopen,mehofen,False
+TR23697,ora nobelatde magogi teklore misa,5,sumuan,samian,sumian,False
+TR23697,goso eskunla itol,3,oolion,tolion,yolion,False
+TR23799,lalolubi ora lasidi dukol,4,dukoc,doukooc,dukoc,True
+TR23799,ora lisude,2,cisude,cisude,wisude,True
+TR23799,boswo dusan padulhu hogohabi,4,hogohabi,hogohabi,hogohabi,True
+TR23799,nobelatde goso oli letsani,4,cetsani,cetsani,wetsani,True
+TR23799,bipayu,1,boipoayu,biipayu,bipayu,False
+TR23834,petuklat teklore pindolgi nudam lawut latlitpi,6,latlitpgla,latlitpila,latlitpgla,True
+TR23834,tuyi nobelatde ora,3,orara,orara,orara,True
+TR23834,tobu munsowe mobagi medoru tuyi ewisbir ora retiga,8,retggyra,retigara,retggara,False
+TR23834,teklore petuklat itaweyi ora,4,orara,orara,orara,True
+TR23834,nobelatde ora dukgese punusi,4,spusipa,pupusipa,psnssgpa,False
+TR23848,padulhu nudam,2,nudam,nudam,nadum,True
+TR23848,teklore mordeki nudam,3,uufkat,uufat,uafu,False
+TR23848,nipu,1,giiu,giiu,guii,True
+TR23848,tihubuk dimi matnetsi seko,4,goye,gofe,goye,True
+TR23848,nudam wisima odisa dukgese pene ombon,6,ombon,ombon,ombon,True
+TR23913,nobelatde,1,jpfaljntn,jtjaljqtn,jtjaljrtn,False
+TR23913,koltibe alo,2,tla,ola,ola,False
+TR23913,ora padulhu sinus hotkes,4,sjwfth,seqzoh,setjoh,False
+TR23913,misa nowegami padulhu linseme nowegami tenrubemo,6,omequrnei,omekurnez,omehurnez,False
+TR23913,boyoru nipu tekla dogeyu,4,uyeyov,uyemoj,uyemoj,False
+TR23922,linseme petuklat hokme,3,hokme,hokme,hokmo,True
+TR23922,ora petuklat,2,petwktat,petukoat,petwkoat,False
+TR23922,nobelatde nobelatde nowegami ahorpepo modukutpu,5,modwkutpw,modukutpu,modukutpw,False
+TR23922,nerdita,1,oeudwta,oeuditu,oeudita,False
+TR23922,teklore hogohabi nobelatde alpa mumto,5,mwmto,mwmto,mumto,True
+TR23950,gilu,1,galm,galm,gawlm,True
+TR23950,nobelatde yilmikli itaweyi nowegami ayil,5,hyal,syal,vyal,False
+TR23950,nipu tekla ayil ewisbir,4,wwaswwasbar,lwasbar,wwassbar,False
+TR23950,ora emnu gikat dogeyu,4,dggwym,dggwym,dggwym,True
+TR23950,ora ayil,2,hyal,syal,vyal,False
+TR23984,wisima oli,2,ilo,ilo,oli,True
+TR23984,ahorpepo nobelatde teklore hepel gegamosmi,5,eahomismu,hahomisme,hahomisme,False
+TR23984,supame asibo kukuru,3,mumuru,uucuru,cucuru,False
+TR23984,lasidi,1,lisida,lisida,lisiva,True
+TR23984,sesnuham nowegami,2,newahimo,newahimo,newayimo,True
+TR24007,amo linseme nogi goso ninalu,5,ndbanu,nuinualuu,ninalu,False
+TR24007,gegamosmi gehokil nipu norumot dipobe nobelatde,6,bodenavfe,nobuezahre,nobelavfe,False
+TR24007,hemik,1,huemuiy,huemuiku,hemuiku,False
+TR24007,hotkes,1,huotukuesu,huotukuesu,huotkuesu,True
+TR24007,ninalu nobelatde,2,poqeaaise,nuopezahre,nobuezahre,False
+TR24212,ora minetsa dukho surye gegamosmi,5,gngjixsma,gngjmxsmr,gngjmxsmr,False
+TR24212,dogeyu towodusyu yutmipuga aspulha siye,5,sayt,sryn,sryn,False
+TR24212,nowegami lalolubi ora nowegami rebir ewisbir,6,nwusbar,nwrsbrr,nwrsbur,False
+TR24212,yumapi donade yawuwo megober wanehim tunus nobelatde teklore,8,tnklxrn,tnklxrn,tnklxrn,True
+TR24212,ewadaro nipu,2,jrpi,jrpd,nrpd,False
+TR24219,walo nobelatde nobelatde itaweyi nowegami,5,fooeyaei,fooeyaei,fooeyaei,True
+TR24219,gegamosmi ora boyoru odisa itaweyi supame tekla,7,zeqra,zeqra,zeqra,True
+TR24219,ora titwi,2,liloi,liloi,lilci,True
+TR24219,itol ora dogeyu,3,gogegu,hokecu,hoyecu,False
+TR24219,nobelatde muma tunus nobelatde sinus ora,6,ova,ova,oja,True
+TR24225,yayi nipu gehokil,3,gchnkalin,gshkkelin,gjhtknlin,False
+TR24225,supame gimri nipu suhum ora yilmikli,6,ywlmeklwin,ynlmnklnin,ynlmnklnin,False
+TR24225,irno latlitpi lisude honelo wisima nobelatde,6,nsbflatdcen,ntbjlftdjen,ntbjlbtdjen,False
+TR24225,ora nobelatde hepel tekla yutmipuga,5,ywtmqpxgian,yztmnpzgfan,yztmnpzgfan,False
+TR24225,tuyi nipu teklore,3,tcklarben,tjkltrjen,tskltrjen,False
+TR24286,eskunla teklore nobelatde,3,noberatde,noberatde,nobebatde,True
+TR24286,gegamosmi litepas hepel,3,seper,heper,heper,False
+TR24286,hune padulhu kisponrin wisima padulhu,5,paduxsu,padubhu,paduxhu,False
+TR24286,poras nipu seko soliso,4,sobiso,soriso,sobiso,True
+TR24286,hemik ora,2,orua,oda,oxa,False
+TR24439,dogeyu nowegami yawuwo miyimas hepel,5,xetne,xetpe,xetpe,False
+TR24439,hepel,1,xetwe,xetpe,cetpe,False
+TR24439,boswo,1,acoqo,oojoa,cojoa,False
+TR24439,tenine,1,evivei,vivebe,jivebe,False
+TR24439,kiwipar nopu miyimas,3,igiuaau,giuaaui,iuauaui,False
+TR24458,ayil baboyu nogi,3,mhfi,joci,joci,False
+TR24458,loma rupehi ora dogeyu nowegami teklore lisude yumapi,8,auoaii,ruiali,uuiali,False
+TR24458,sesokogi,1,lelodozi,lelodozi,lelodoci,True
+TR24458,koltibe weknilo nobelatde teklore,4,peghone,medeoke,medloke,False
+TR24458,ora ledano nowegami hotkes,4,jovmeu,aomdel,domdel,False
+TR24464,biktobu,1,mimieooeu,miemienovu,miemienowu,False
+TR24464,ora ewopum kiwipar,3,ziziqijad,zizizisau,fifiqijal,False
+TR24464,nokumtu,1,yoyonumeou,yoyonugnu,yoyonugeu,False
+TR24464,ora nowegami teklore pindolgi palwa tihubuk amebu,7,aayeeu,aageeu,aageeu,False
+TR24464,kekutem,1,vevenunep,veveeuneg,vevenunem,False
+TR24491,itol ayil tekla ewopum nobelatde nowegami nowegami ora,8,obaan,oiaan,opaan,False
+TR24491,wanoyenim palwa nogi,3,lueiin,eoxiin,eoxiin,False
+TR24491,bokpe,1,zuineen,zoigeen,zoineen,False
+TR24491,ora muma gegamosmi erok teklore,5,rkijopeen,kebcoieen,deuvobeen,False
+TR24491,dipobe dukho,2,baifoon,uubyoon,nubyoon,False
+TR24506,yayi,1,yayiya,yayiya,yajiya,True
+TR24506,nobelatde poras lisude padulhu teklore mukik,6,jukikmu,jukikmu,pukikmu,True
+TR24506,itol nipu esede,3,epepee,esedee,epedee,False
+TR24506,demti adi ayil tuyi dira gegamosmi nowegami,7,powegacino,kowegajino,kowegajino,False
+TR24506,nowegami nimeso,2,kicesoni,kijesoni,kikesoni,False
+TR24514,eskunla lasidi leloda,3,lblltx,lblldx,ljlldx,False
+TR24514,nobelatde natuno itaweyi hena pishe nogi,6,ntkf,nlgf,nlgf,False
+TR24514,ora,1,trx,prx,zrx,False
+TR24514,muma nogi dalkal eskunla sinus dimi letsani gegamosmi,8,gbkxmlsmf,gbgxmlsmf,gbgxmlsmf,False
+TR24514,ora sokgo adi nogi,4,ntkf,ntgf,ntgf,False
+TR24533,eyo,1,hyt,tyh,hyr,False
+TR24533,gehokil nipu ora retiga,4,rntngf,rhtlgd,rhtlgd,False
+TR24533,alpa teklore ripewabu ewadaro petuklat dogeyu dogeyu mordeki,8,mxrdjkp,mrrdhkl,mrrdhki,False
+TR24533,nobelatde nobelatde kisponrin alo,4,dlx,fll,dll,False
+TR24533,kelit ewadaro nokumtu ida wumasa itaweyi supame,7,sxpdmh,sxpjmh,sxpjmb,False
+TR24536,ora teklore,2,loretek,loretek,loreetek,True
+TR24536,padulhu ahorpepo,2,horpepoa,horpepoa,horpepoaa,True
+TR24536,ayil siye,2,yesy,yesi,yesiv,False
+TR24536,ora boris dogeyu ora,4,rao,rao,rao,True
+TR24536,reye,1,yere,yere,yera,True
+TR24551,nobelatde nudam boyoru,3,boyoru,xoyoru,boyoru,True
+TR24551,medoru reruda,2,reruza,reruza,reruca,True
+TR24551,mobagi,1,moxaci,moxaci,moxaki,True
+TR24551,pindolgi tagak lawut nobelatde teklore atiliye teklore,7,peglore,peglore,deglore,True
+TR24551,borumbisi lisude lalolubi eskunla ora,5,orj,ora,ora,False
+TR24702,misa towodusyu,2,noionuuau,dogonuciu,dogonucau,False
+TR24702,nipu itaweyi nopoben goso,4,iomo,iouo,iouo,False
+TR24702,nudam etak,2,efau,edau,efaw,False
+TR24702,nobelatde letlokar wisima nowegami nogi ayil,6,aaif,akix,akiv,False
+TR24702,koltibe muma goso nipu,4,niizu,piru,niru,False
+TR24769,yayi nobelatde bokpe rakwubi nobelatde,5,erhalepon,erhalexon,erhalepon,True
+TR24769,ulne nogi ora,3,aro,aro,aro,True
+TR24769,reye,1,recyec,recyec,ecyecr,True
+TR24769,ora dumta medoru ora,4,ocrac,acroc,aroc,False
+TR24769,nipu nipu tuyi sokgo nobelatde nobelatde dogeyu nipu,8,ukin,ulin,ulin,False
+TR24856,tenine,1,nitete,ninete,tinete,False
+TR24856,dukol ayil sinus gegamosmi butabosu turmo nobelatde,7,betatdeno,betatdeno,betatdeno,True
+TR24856,sesokogi nopu aspulha,3,tuqhaas,puqhaas,puthaas,False
+TR24856,ledano,1,edatoo,danote,datote,False
+TR24856,ora,1,uao,tao,tat,False
+TR24914,nipu uwu boris,3,totojik,tojik,tojif,False
+TR24914,nobelatde tini nipu,3,fiiu,fihu,fihu,False
+TR24914,hotkes,1,zilzolcek,zoldek,zoldel,False
+TR24914,padulhu nogi hepel rugewe ahorpepo nobelatde bipayu sinus,8,kikiful,kifuk,kifuk,False
+TR24914,nobelatde nokumtu worpa nowegami,4,fopezafi,fooeyaei,fooeyaei,False
+TR25035,nopu,1,ooou,ooou,oomu,True
+TR25035,silegako titwi tunus rebir biktobu ora nowegami nipu,8,mimu,miou,miou,False
+TR25035,nipu tehusu,2,qeiuru,seguru,leguru,False
+TR25035,nudam,1,oucaj,oucal,ouoal,False
+TR25035,simos boris,2,foqip,aoqir,coqir,False
+TR25038,dogeyu rugewe pishe dimi itaweyi walo ora hepel,8,verne,xetpe,xefbe,False
+TR25038,supame,1,uqlaqieqo,naqieqquq,naqgeqmuq,False
+TR25038,nowegami ora nowegami dogeyu supame hotkes,6,seapob,seqebo,seqabo,False
+TR25038,nowegami,1,seqcaqiiqjoq,qeqqaqiqqoq,qeqqaqiqoq,False
+TR25038,itaweyi,1,paqsequiqiq,zeqsiqzaiq,zeqsiqzaqiq,False
+TR25046,pila,1,pilaan,pilaan,piloaan,True
+TR25046,pishe puma goso goso nogi nogi,6,nogiin,nogiin,nogoin,True
+TR25046,ayil gegamosmi oyuni ora nobelatde,5,nobelatdeen,nobelatdeen,nobelaatdeen,True
+TR25046,boyoru,1,boyoruun,boyoruun,boyorouun,True
+TR25046,surye dukol tunus reruda nowegami ora,6,oraan,oraan,oraan,True
+TR25062,nowegami,1,nowegkmbin,nowegkmbin,nowegkmiin,True
+TR25062,ayil ora letlokar yayi ewopum,5,ewopemun,ewopumun,ewopbmun,False
+TR25062,nobelatde,1,nobelktdeen,nobelktdeen,nobelatdeen,True
+TR25062,dogeyu,1,dogeyeun,dogeybun,dogeyuun,False
+TR25062,punusi gegamosmi itaweyi lalolubi,4,laloluvbivin,lalolubiin,lalolbbiin,False
+TR25133,supame tuyi,2,uuai,tuyi,tuzi,False
+TR25133,nobelatde nogi gegamosmi,3,gehaoouoi,gegamosmi,geqapovpi,False
+TR25133,hotkes,1,hotleu,hotkes,hotekes,False
+TR25133,lalolubi aspulha,2,atqunj,aspulha,aspuoha,False
+TR25133,ora nudam ora koltibe yilmikli rehor,6,seios,refop,rehor,False
+TR25167,towodusyu solum gurumde nobelatde nokumtu munsowe padulhu hotkes,8,segpohhot,sevaohhot,seveohhot,False
+TR25167,hepel ekiru reye omo,4,omoo,omoo,omoo,True
+TR25167,dogeyu supame nude supame pebohum yokage ora,7,aroo,aroo,aroo,True
+TR25167,tiwato baboyu petuklat nobelatde ora yayi nelibi,7,ixilenne,imilenne,iiilenne,False
+TR25167,kelit,1,lilecke,eilevke,eilezke,False
+TR25169,letsani,1,litsenk,litsenm,litsenc,False
+TR25169,gegamosmi kanpi ruyeyi,3,royyyc,royyyc,rcyyyc,True
+TR25169,padulhu ora nowegami nogi nowegami hokme,6,hakmq,hakmq,hakmq,True
+TR25169,walo,1,wels,wels,welk,True
+TR25169,nudam leloda nobelatde dumta ewopum,5,iwspym,qwwpcm,qwwpwm,False
+TR25204,nobelatde teklore dogeyu,3,dogeiu,cofexu,dogeyu,False
+TR25204,logumen dogeyu nobelatde emnu lasidi padulhu,6,paduliu,oacukgu,padulhu,False
+TR25204,nipu wanoyenim,2,wanoxemik,vamoxemil,wamoxemil,False
+TR25204,nobelatde supame,2,supame,supame,ruoale,True
+TR25204,nobelatde nokumtu tunus uwu retiga,5,seuiha,retiga,sesiga,False
+TR25253,elhuhes ora boris nogi,4,nctw,notw,nctw,True
+TR25253,ewisbir nowegami hotkes lalolubi,4,lolcliow,lalcliow,laloliow,False
+TR25253,nowegami tekla nobelatde misa ayil dusan,6,nosiq,qisan,qusan,False
+TR25253,tukek babuke aspulha,3,asgulhw,ascilha,oscilha,False
+TR25253,imo gegamosmi misa,3,misw,misa,mwsa,False
+TR25280,renemi hogohabi gobulsi nobelatde nowegami pishe mobagi,7,miabfgg,mtaffn,mtacgn,False
+TR25280,gehokil latlitpi soliso,3,salusa,stlnst,stlgst,False
+TR25280,itol,1,bsal,bthl,nthl,False
+TR25280,nokumtu sesnuham palwa dalkal ora,5,arm,trf,hrf,False
+TR25280,lawut kuke misa nobelatde suhum,5,szhzm,snhnm,snhzm,False
+TR25302,oli wisima,2,zasdwi,masiwi,masdwi,False
+TR25302,nokumtu ora ewopum teklore,4,reljtek,relotek,reljtek,True
+TR25302,ora,1,raj,rao,raz,False
+TR25302,magogi padulhu owi,3,wifj,wio,wdj,False
+TR25302,weryo,1,yowzr,yowzr,yower,True
+TR25324,minetsa lopikmil rupehi,3,rucxhwra,rbpshpra,ripshbra,False
+TR25324,dukho wumo nipu gimri,4,gwmriga,gpmrpga,gpmriga,False
+TR25324,danilwo ora teklore,3,gexlcglta,tsklcrsta,tsklhrsta,False
+TR25324,ayil petuklat nobelatde mordeki nogi irno ora,7,crhra,crara,crara,False
+TR25324,oli,1,clpla,clpla,vlpla,True
+TR25380,eskunla ora nowegami ora,4,orara,orara,orara,True
+TR25380,ora nipu lawut,3,lawutla,lawutla,lawutla,True
+TR25380,tobu,1,tebuta,tobuta,tubota,False
+TR25380,puma garkuka,2,gorkukaga,garkukaga,garkukaga,False
+TR25380,bokpe nobelatde,2,bebelatdena,xobelatdena,xebaletdona,False
+TR25485,lasidi nipu,2,naicu,aicu,kimu,False
+TR25485,megober supame ora,3,oua,oca,oca,False
+TR25485,reye baboyu,2,yayovu,yamoju,yamoru,False
+TR25485,amebu,1,ajeou,ajeeu,ajeyu,False
+TR25485,nobelatde rebir,2,eeoie,oeoie,eemik,False
+TR25603,nowegami didikti,2,zjdjdjktj,djdjdjktj,djdjkttj,False
+TR25603,itaweyi rupehi kasre ayil misa wiyunkot teklore,7,pfhtfhltrt,tfktfklprf,jfktfklprf,False
+TR25603,ida ora irno nipu reyupi,5,ntrtyqpj,rfrfyvpj,rfrvyvpj,False
+TR25603,nudam ayil nokumtu nipu nudam yutmipuga,6,uqqyqtmqpvgb,yvtyvtmjpvgb,yvtyvtmjpvgw,False
+TR25603,nipu towodusyu amebu solum ewopum ewisbir nobelatde,7,jwnwbflptdf,jwnpbflbtdf,jwnwbflbtdf,False
+TR25605,mobagi ora owi nobelatde misa leloda,6,xodaxe,joxare,lozaje,False
+TR25605,ora nobelatde idi,3,qii,xii,zii,False
+TR25605,seyoti yayi logumen,3,tuzenlo,tuzeayo,tuzeazo,False
+TR25605,tuyi,1,lfgf,ligu,lizu,False
+TR25605,dalkal,1,xayqay,xayqay,xayxay,True
+TR25654,ayil lisude bokpe reye,4,roqc,ryyy,ryyo,False
+TR25654,ora,1,irri,iro,iru,False
+TR25654,yuti,1,yotc,yotc,yotw,True
+TR25654,lasidi nudam mordeki supame,4,sqpwma,skpqmy,scpomy,False
+TR25654,nobelatde,1,nibbmlwtda,nibylutdy,nibslutdy,False
+TR25671,owi,1,xio,cio,xio,True
+TR25671,dogeyu teklore wumo linseme ayil suye,6,dezu,eeyu,eezu,False
+TR25671,ora padulhu uhu nobelatde dukol wanehim,6,yeiinxa,nenimwa,nenitxa,False
+TR25671,ora yalpepo tawengago supame,4,daatnu,qaseyu,vaseyu,False
+TR25671,ahorpepo,1,ioxzeaoa,coweqosoa,coqeqosoa,False
+TR25722,loma nipu nipu yuboga nudam,5,nxdrm,nrdxm,nrdxmo,False
+TR25722,pindolgi rupehi,2,rbpfho,rrpbhf,rrpohl,False
+TR25722,ora,1,xll,xrh,xrv,False
+TR25722,nobelatde wutu nimeso tunus biktobu teklore,6,tlklbrb,tbkllrb,tbklrrb,False
+TR25722,dogeyu supame latlitpi nobelatde bokpe nobelatde gegamosmi ora,8,xrl,lrx,lrx,False
+TR25742,gegamosmi kelit mordeki nelibi ora suktar lasidi,7,lcskdela,lcsydela,lcsedyla,False
+TR25742,teklore,1,takleruta,tgklqrgta,tgklkrgta,False
+TR25742,nogi dogeyu,2,dkguyujda,dqggywda,dqggyqda,False
+TR25742,nokumtu teklore supame ora,4,qrcra,qrcra,qrcra,True
+TR25742,padulhu,1,pwdujlhoujpa,pcdwlhqpa,pcdwlhwpa,False
+TR25755,rakwubi hepel petuklat,3,helztuac,helucdal,helucdal,False
+TR25755,dusan,1,nutao,nupaf,nukaf,False
+TR25755,nowegami lerolir itaweyi ora ariyu,5,arivu,ajiqu,ajivu,False
+TR25755,aspulha ginan nowegami ora piwedum nobelatde nowegami,7,xotedaji,fooeyaei,fooeyaei,False
+TR25755,ora,1,ooa,ooa,oea,True
+TR25758,hotkes,1,hotkes,hotkes,hotkxs,True
+TR25758,dalkal nudam ewisbir,3,ewisbbr,ewisbir,ewisbbr,True
+TR25758,wutu nipu padulhu towodusyu padulhu,5,ptdulpu,ptdulhu,padulhu,False
+TR25758,ulne tekla goso titwi yawuwo,5,yawuwo,ytwnwh,ytwuwh,False
+TR25758,dogeyu nedeyagu kukuru,3,knknrn,kukuru,knkuru,False
+TR25775,ora kewen ora tuyi nobelatde,5,nobedatde,nobebatde,nobezatde,False
+TR25775,nopoben punusi nerdita,3,nefdixta,neldita,neddita,False
+TR25775,supame kiwipar,2,kiwixpah,kiwipaw,kiwipah,False
+TR25775,supame towodusyu ayil,3,ayif,ayif,ayiz,True
+TR25775,basel litepas temukubi ora dogeyu nowegami,6,nowegami,nowegami,nowegami,True
+TR25794,temukubi ayil nipu gegamosmi ora nowegami hepel,7,tebex,xebex,rebex,False
+TR25794,teklore ripewabu aspulha ora teklore suye,6,gume,gume,guke,True
+TR25794,nobelatde,1,dorebajle,dorebadne,dorebajte,False
+TR25794,tekla nipu nogi dogeyu hotkes,5,xojlei,vohyeg,xodueg,False
+TR25794,ora ora nipu nobelatde reyupi,5,heoufi,hemudi,femudi,False
+TR25802,suhum kewen didikti punusi teklore nogi tenrubemo,7,xanrwfamn,xanrqbamk,tanrzbamk,False
+TR25802,gikat nogi tekla nobelatde tagak,5,twgwk,twgwk,twgwk,True
+TR25802,dusan ayil nudam nobelatde dukgese irno,6,brnn,ernk,nrnk,False
+TR25802,nobelatde,1,nnfalcxha,ntfalwxha,ntfalcxha,False
+TR25802,oli,1,elk,eln,ele,False
+TR25810,dogeyu nobelatde luba nobelatde dogeyu,5,cofexu,gojebu,cofebu,False
+TR25810,hotkes megober kelit poras ora pindolgi mobagi,7,wolaqi,loaafi,poeaji,False
+TR25810,alo,1,aoo,aoo,ato,True
+TR25810,ahorpepo,1,akouseso,akouseso,akougeso,True
+TR25810,kuta,1,nuha,nuwa,nuaa,False
+TR25892,dogeyu ora nerdita lalolubi yayi nobelatde wanoyenim,7,wanoyennim,wanoyenim,wanoyenim,False
+TR25892,petuklat baboyu puwaso ora teklore supame basel,7,bbasel,bbassell,bbasel,True
+TR25892,pishe,1,pisshhe,pishe,pisshe,False
+TR25892,sinus ora,2,ory,orra,ora,False
+TR25892,ayil nokumtu nowegami nobelatde nobelatde padulhu nobelatde,7,nobbelatde,nobelatde,nobbelatde,True
+TR26007,gegamosmi ekiru tekla agupo dusan ora,6,rao,rao,rao,True
+TR26007,ora itaweyi simos ora dogeyu sesnuham nipu,7,puci,puci,puoi,True
+TR26007,punusi,1,ousizu,ouzipu,ousipu,False
+TR26007,gegamosmi,1,qanosnige,ganosnige,nanosmige,False
+TR26007,basel nerdita lisude weknilo aspulha,5,zulhaas,pulhaas,pulhaas,False
+TR26294,dulmi tekla gegamosmi,3,yrgamosmi,yegamosmi,yeyamosmi,False
+TR26294,nipu ora nuhe wutu nelibi,5,yelibl,yelibi,yelibi,False
+TR26294,nudam,1,nudam,nudam,yudam,True
+TR26294,palwa ega,2,eya,ega,egr,False
+TR26294,ora supame ora,3,oya,ora,oya,True
+TR26456,renemi nipu minetsa ewisbir sipik,5,kipis,kipis,kipis,True
+TR26456,muma hepel,2,lepeh,lepeh,lepeh,True
+TR26456,mobagi osoki punusi wanoyenim borumbisi hotkes dogeyu itaweyi,8,iyewati,iyewati,iyewati,True
+TR26456,nipu sesokogi miyimas,3,saqiyiq,sakiyiq,sakiyik,False
+TR26456,demti tini,2,irit,ilit,irit,True
+TR26459,nudam pindolgi yopipu loma supame nipu,6,nelpx,puni,puni,False
+TR26459,dogeyu dogeyu nipu nudam nobelatde,5,becatdeno,delatbeno,belatdeno,False
+TR26459,towodusyu ora nudam gegamosmi notalege,5,talegeno,geletano,geletane,False
+TR26459,puba nobelatde dogeyu,3,geyxdo,yugedo,geyudo,False
+TR26459,silegako lasidi supame nobelatde lisude nobelatde,6,obelotdene,delatbeno,delatbenx,False
+TR26581,padulhu aspulha sesokogi surye nobelatde kanpi,6,pikankan,pikankan,pikankan,True
+TR26581,nipu odisa,2,disaoo,disaoo,disioo,True
+TR26581,teklore muma,2,mimcmu,mamumu,mumamu,False
+TR26581,donade,1,nidedodo,dwnadodo,dwnadedo,False
+TR26581,hotkes gehokil ora gegamosmi yalpepo nowegami nowegami,7,wmgaminono,wegaminono,wegaminwno,False
+TR26663,owi,1,oowij,oowi,oowij,True
+TR26663,ora towodusyu teklore nobelatde nowegami,5,nonowepamij,nonowefami,nonowepami,False
+TR26663,tuyi gurumde tunus siye erok,5,eerot,eeroj,eerof,False
+TR26663,hepel towodusyu,2,fofofofuffu,fofofofuffu,fofofofuffuf,True
+TR26663,sinus towodusyu hotkes goso lisude nipu wisima notalege,8,nonoqalede,nonojalefe,fofojafefe,False
+TR26736,lemile nuder nogi supame supame wisima,6,misqzqwi,masswwwi,masawiwi,False
+TR26736,mukam nowegami lisude,3,kqsclqli,disylgli,disylmli,False
+TR26736,boris punusi reye ora,4,riwo,rsko,roko,False
+TR26736,supame nipu pishe owi ora yutmipuga yokage,7,gokmtayo,gikgyyyo,gikkyyyo,False
+TR26736,lisude,1,dmkelsli,dmswlali,dmsmlali,False
+TR26832,worpa,1,wojha,wojha,wojpa,True
+TR26832,nipu retiga nogi ewopum,4,ewgpum,ewohum,ewopum,False
+TR26832,padulhu itol teklore pedumi yalpepo nudam,6,ngdgm,nudam,nudam,False
+TR26832,supame nipu nogi,3,fogi,nogi,noyi,False
+TR26832,misa ora,2,oja,oja,oza,True
+TR26902,nogi teklore nipu,3,bihu,lihu,linu,False
+TR26902,kanu reruda nobelatde teklore ora pindolgi,6,hilbopki,hifhodui,hifhodki,False
+TR26902,mobagi gegamosmi puwaso,3,huuaqo,duoaqo,nuoaqo,False
+TR26902,gegamosmi ora yegebos nobelatde ayil ora,6,oja,oja,oja,True
+TR26902,pindolgi tenrubemo,2,lelpuzeqo,leljuteeo,leljuteeo,False
+TR26918,suye nobelatde nipu ora,4,raora,laora,laora,False
+TR26918,supame nobelatde dusan petuklat nobelatde nipu hohogi moyuyekam,8,agesesugoma,gagesusoma,gagesuyoma,False
+TR26918,pindolgi leloda,2,xaxolela,xahohela,xahodela,False
+TR26918,ewadaro ninalu,2,ralmrana,fuhahina,fuhayina,False
+TR26918,lisude nokumtu aspulha dogeyu ora lalolubi,6,naluhofala,vifufofala,vifufofala,False
+TR27023,dogeyu teklore,2,relodeuen,reloneen,relonenen,False
+TR27023,nobelatde ora,2,raoan,raoan,roaan,True
+TR27023,boyoru lalolubi gegamosmi,3,qeqqmosmiin,yeoomosmiin,yeomosmiain,False
+TR27023,nipu gikat,2,eanaian,aieanan,yieanan,False
+TR27023,nobelatde yokage mobagi minetsa ewisbir,5,virwisein,sirwisein,lisvirein,False
+TR27042,dira,1,jiradi,jiradi,airadi,True
+TR27042,nopu,1,noruno,noeuno,nosuno,False
+TR27042,nudam,1,nuuamnu,nusamnu,nugamnu,False
+TR27042,weknilo,1,weenilowek,wennilowek,weznilowek,False
+TR27042,dalkal botit,2,hovikbo,qoiiebo,qoiiibo,False
+TR27065,tekla supame sayuke tunus,4,nustu,nustu,tunus,True
+TR27065,hemik,1,hemik,hemik,himek,True
+TR27065,hepel nedeyagu,2,nedeyagux,nedayuge,nedeyagu,False
+TR27065,dogeyu,1,dogeyux,yugedo,deguyo,False
+TR27065,ayil tekla,2,tekdi,tekda,takde,False
+TR27100,ora hohogi odisa,3,owisa,oiisa,ouisa,False
+TR27100,ora mobagi tiwato,3,kiwayo,yiwayo,yiwamo,False
+TR27100,nogi demti nipu,3,nigu,nigu,niuu,True
+TR27100,lasidi,1,lasiii,lasiui,lasiii,True
+TR27100,dipobe nobelatde nowegami palwa mukam puma lisude nobelatde,8,nocelacce,noselayie,noselayie,False
+TR27124,tagak dusan nobelatde nobelatde tihubuk,5,iiciiuwuz,ciciwukut,ciciwuqut,False
+TR27124,dogeyu dumta pindolgi leloda worpa,5,loglogeaa,lologaa,lologea,False
+TR27124,nobelatde gegamosmi nowegami,3,ioiorebahi,wowofepavi,wowofepavi,False
+TR27124,ora pindolgi ayil,3,aahivm,aahiu,aahia,False
+TR27124,gurumde,1,hubuguvme,huhuauvme,huhueubme,False
+TR27152,mordeki mordeki ayil ubi nowegami ora,6,ora,ora,ora,True
+TR27152,tekla lasidi teklore,3,eeqloroe,eeqlore,eevlore,False
+TR27152,ora ekiru hotkes nobelatde teklore sorenti tuyi,7,euyi,euyi,euyi,True
+TR27152,ora lerolir towodusyu kelit,4,veliu,veliz,veliz,False
+TR27152,moli megober supame dusan nudam nogi,6,nomi,nomi,nomi,True
+TR27172,ayil wiyunkot meskanen palwa gikat wanoyenim silegako,7,siyegakosi,silegakosi,zilegakosi,False
+TR27172,nowegami muma suhum nobelatde,4,nobelatdeno,nobelatdeno,nobeyatdeno,True
+TR27172,nipu nokumtu padulhu rehor widaso,5,widasowi,widasowi,widasowi,True
+TR27172,pinabo tekla kanpi hotkes supame misa,6,misami,misami,misami,True
+TR27172,meskanen gegamosmi teklore ora,4,ocao,orao,oyao,False
+TR27174,nipu ora,2,rao,rao,rao,True
+TR27174,supame,1,supaze,supaee,supabe,False
+TR27174,mukik hepel magogi,3,bagogi,gigoza,gogiza,False
+TR27174,gikat,1,katgi,gikat,katgi,True
+TR27174,yalpepo supame nipu alpa ora teklore ayil,7,yila,yila,yila,True
+TR27220,nopoben,1,nobonen,nobonen,nononen,True
+TR27220,danilwo goso,2,aoko,soso,sosy,False
+TR27220,suhum elhuhes nipu nobelatde nobelatde dogeyu ewadaro,7,ewanaro,ewaparo,ewaxaro,False
+TR27220,ora reruda mukik nowegami nowegami pindolgi ora,7,ora,ora,ora,True
+TR27220,gegamosmi owi,2,oki,owi,ywi,False
+TR27271,letsani,1,lersani,lersani,leysani,True
+TR27271,garkuka ora tunus gegamosmi,4,lesamosmi,xexamosmi,eexamosmi,False
+TR27271,yayi,1,yayi,yayi,dayi,True
+TR27271,lopikmil rupehi,2,ruiehi,ruuehi,rukehi,False
+TR27271,nipu renemi teklore,3,keilore,reblore,reblore,False
+TR27319,worpa nowegami kekutem,3,kekupem,kekekutem,kekekuteq,False
+TR27319,nipu gegamosmi puma koltibe nobelatde ora,6,oora,oora,oora,True
+TR27319,goso,1,gouo,goro,gogoxo,False
+TR27319,gilu owewum nelibi nelibi simos,5,sisiqos,sisimos,simos,False
+TR27319,ora boyoru kiwipar dogeyu gobulsi,5,kopulni,gogobulsi,kokobulsi,False
+TR27434,supame nobelatde loma,3,lcpfan,lymxan,llmxan,False
+TR27434,ruyeyi ora kutlosito,3,kqtocsftkon,kqtlksetoon,kqtlksttkon,False
+TR27434,ayil ayil nobelatde nobelatde retiga nobelatde,6,ntealotgaen,nybalwtdaen,nobalwtdaen,False
+TR27434,kumere nobelatde,2,qtbalowdaen,ntbaljtdaen,ntbalwtdaen,False
+TR27434,makyo towodusyu ewisbir gimri gegamosmi lalolubi padulhu,7,swdqlkrun,pwdqlhqun,pxdqlhqun,False
+TR27472,behokhal emnu,2,umne,umnue,umne,True
+TR27472,owi tenine dukol bipayu ayil rupehi walo nowegami,8,newaguimo,newagimo,newaguimo,True
+TR27472,ewopum tunus goso,3,coso,goso,goso,False
+TR27472,teklore mobagi owewum hogohabi surye nobelatde ewadaro,7,awaduopue,awaduoe,awadoje,False
+TR27472,marbe,1,murebua,merubua,merba,False
+TR27608,kiwipar gisubu tekla hotkes supame nogi towodusyu sayuke,8,sayuuesa,sayuuesa,sayuuesa,True
+TR27608,dasbal,1,basxalda,naslalda,naszalda,False
+TR27608,marbe,1,marxema,marlema,marzema,False
+TR27608,ora nipu dumta elhuhes,4,elhubesla,elhuhesla,elhuhesla,False
+TR27608,ora,1,wrara,orara,ozara,False
+TR27663,nudam hotkes munsowe,3,waesomunaen,wesomunen,wesomucen,False
+TR27663,reye kelit supame nogi,4,gicoin,gicoin,ginoin,True
+TR27663,demti mukik nipu etak,4,takean,takaean,taakaean,False
+TR27663,imo padulhu nudam,3,daamnuan,daamnuan,daacnuan,True
+TR27663,mumto umet ayil,3,yailain,yilain,yailain,True
+TR27725,ombon goso odisa dimi nogi,5,nonogi,nonogi,nonogi,True
+TR27725,nobelatde,1,nonobelatde,nonobelatde,nonobelotde,True
+TR27725,kiwo dilumutor kutlosito sibadat gurumde babuke ora,7,oora,oora,oora,True
+TR27725,teklore owi sibadat supame,4,susupame,susupame,sisipame,True
+TR27725,sipik dusan,2,duduran,dudusan,dududan,False
+TR27771,moli supame aspulha supame nudam nopu munsowe,7,munsowemun,munsowemun,munsowemun,True
+TR27771,itol padulhu gikat supame,4,supamesu,supamesu,suptmesu,True
+TR27771,nipu nogi,2,nogino,nogino,nokino,True
+TR27771,lisude teklore,2,tekhobetek,tekvobetek,tekvojetek,False
+TR27771,nobelatde tunus ayil,3,tyiha,ayija,ayiba,False
+TR27819,sibadat nobelatde,2,nobexlatde,nobelatde,noxbelatde,False
+TR27819,gegamosmi nipu,2,nipu,nipu,nixpu,True
+TR27819,hohogi kiwo,2,kiwox,kiwo,kiwox,True
+TR27819,ora,1,oxrg,oxra,oxrax,False
+TR27819,magogi kikyul nobelatde,3,zoaelascex,noxbelatde,nobelatde,False
+TR27938,teklore,1,tekloreen,tekloreen,tkkloreen,True
+TR27938,walo,1,waloon,waloon,waluon,True
+TR27938,supame,1,sppameen,supameen,sppameen,True
+TR27938,ayil,1,ayplin,ayilin,ayklin,False
+TR27938,ewisbir nipu,2,nipuun,nipuun,nippuun,True
+TR27993,weknilo,1,wezfnizloz,wezfnizloz,wezwniloz,True
+TR27993,mordeki padulhu suktar,3,suktar,suktar,suzktar,True
+TR27993,nipu hotkes gegamosmi,3,gegawoswi,gegamosmi,gegamosmi,False
+TR27993,teklore tunus dogeyu nunan,4,nuznazn,nuznazn,fuznazn,True
+TR27993,palwa,1,fazlwa,fazlwaz,fazlwa,True
+TR28114,nipu lisude nowegami,3,newoagimo,newagimo,newavimo,False
+TR28114,hepel,1,hoepel,hepel,hepeli,False
+TR28114,tekla hepel,2,hecpel,hepel,hepeli,False
+TR28114,munsowe gikat nobelatde tuyi lopikmil,5,lippikkuol,lipikmol,licpikmol,False
+TR28114,ora,1,aro,aro,aroc,True
+TR28158,mumto padulhu ulne ombon odisa misa ayil ora,8,ova,ora,ova,True
+TR28158,pishe,1,ibsep,pishr,pishe,False
+TR28158,dogeyu ayil gegamosmi nokumtu goso nogi,6,opin,igon,nogi,False
+TR28158,aspulha esede rupehi ninalu yawuwo titwi,6,iqtit,titwi,titwi,False
+TR28158,dulmi tuyi,2,uyit,tuyi,uyit,True
+TR28183,ora nipu,2,nipu,nipu,noipou,True
+TR28183,nobelatde nowegami,2,nowegagi,nowegami,nowegamoi,False
+TR28183,uma ruyeyi nobelatde baboyu,4,vaboyl,baboyu,baboyl,False
+TR28183,goso magogi,2,moagogi,magogi,magoogi,False
+TR28183,tobu tagak,2,toagae,tagak,tagako,False
+TR28211,emnu sorenti retiga teklore letlokar pila garkuka,7,gujkakagar,gurkakagar,garkakagar,False
+TR28211,gehokil nipu,2,nupini,nupini,nupini,True
+TR28211,ute tekla koltibe aspulha pindolgi itaweyi,6,atewiyii,atewiyii,atewiyii,True
+TR28211,towodusyu alpa dogeyu,3,deguyodo,deguyodo,deguyodo,True
+TR28211,bonkam teklore sesnuham,3,susnahpmses,susnahemses,susnahemses,False
+TR28229,nipu nowegami nipu nipu mobagi,5,wiramo,mihamo,mizamo,False
+TR28229,towodusyu nipu aspulha,3,hatulas,hatulas,hapulas,True
+TR28229,sipik pinabo hepel reye ubi,5,riu,ziu,biu,False
+TR28229,nobelatde dogeyu tekla dogeyu surye lerolir lerolir,7,roldrle,lirrole,lirrole,False
+TR28229,nobelatde hune lawut tekla misa ayil nipu,7,ndtu,tuni,tuni,False
+TR28252,temukubi teklore,2,teklere,toklere,loretek,False
+TR28252,medoru,1,derume,oorume,dorume,False
+TR28252,ora ora ora nobelatde wuriru,5,wiruru,wiruru,ruriwu,True
+TR28252,puma ekiru,2,ikure,ikure,ikeru,True
+TR28252,nowegami gikat hepel hepel ora,5,aro,aro,aro,True
+TR28279,suye ora mukik,3,huhuniku,huhufif,huhuvil,False
+TR28279,tobu,1,oooeu,ooowu,oooowu,False
+TR28279,nogi supame nowegami dukgese tihubuk minetsa nobelatde,7,iioeewamye,iiowegaoye,iiowewaoye,False
+TR28279,solum,1,nonooux,nonoouo,nonoouu,False
+TR28279,kiwipar titwi nobelatde itol renemi pindolgi nipu,7,iiisu,iiiiku,iiiku,False
+TR28283,retiga dasbal lalolubi gegamosmi lisude rebe,6,vefe,vefe,vefe,True
+TR28283,lopikmil ora dogeyu,3,boeewu,boeewu,bokewu,True
+TR28283,lemile nowegami ora,3,opa,opa,opa,True
+TR28283,pindolgi,1,zixxlovqi,zixxnovqix,zixxnoxvqix,False
+TR28283,nowegami ora dogeyu gegamosmi nipu wanoyenim wisima,7,uiqika,aiwiqa,uiwiqa,False
+TR28304,nobelatde nobelatde eskunla turmo,4,tvrtnrmvta,tbrtbrmvta,tbrtbrmvta,False
+TR28304,nobelatde rebir adi tehusu,4,tltfhpnta,tltlhbsbta,tltlhbsbta,False
+TR28304,mobagi ora ahorpepo tekla boyoru,5,bhbbyvrvba,bvbvyvrbba,bvbvyvrbba,False
+TR28304,nakuyot sayuke titwi,3,tbttptwdta,tpttptwpta,tpttptwbta,False
+TR28304,amo,1,ttsbma,hhmvma,hcmvma,False
+TR28305,nipu sinus,2,nussiun,nussiun,nussuun,True
+TR28305,nobelatde,1,delatbenoen,delatbenoen,delatbecoen,True
+TR28305,kanpi,1,pikanin,pikanin,nikanin,True
+TR28305,nudam dogeyu nobelatde ripewabu dogeyu nowegami,6,migawenoin,migawenoin,migawenoin,True
+TR28305,nobelatde tenrubemo hune teklore,4,xeloteken,reloteken,relnteken,False
+TR28397,elhuhes nowegami bonkam puwaso,4,dupzavo,suzavo,suzavo,False
+TR28397,gegamosmi letsani ora wumo ora alpa,6,aoda,aosa,aosa,False
+TR28397,ewisbir,1,ezippiu,eziveiu,ezivpiu,False
+TR28397,nipu hepel ubutdi nobelatde nopu,5,qosu,qosu,qosu,True
+TR28397,ora nowegami padulhu uma ayil sinus tekla,7,henza,wenoa,wenga,False
+TR28401,kuta,1,qufaku,qufaku,quzaku,True
+TR28401,simos mobagi ora ewopum uhu nowegami ayil gegamosmi,8,yemayowsige,memasoeyige,sesayoeyige,False
+TR28401,owi supame hurnumpe,3,tujtuyhehur,nuxzushehur,nuxzusvehur,False
+TR28401,goso,1,moeogo,moeogo,moyogo,True
+TR28401,nogi gegamosmi amo nowegami yopipu nobelatde,6,tonedazpeno,toherazjeno,zoherazjeno,False
+TR28408,dogeyu agupo,2,agufo,agupo,agufo,True
+TR28408,gegamosmi modukutpu,2,modufutpu,modukutpu,modzkutpu,False
+TR28408,teklore magogi,2,magofi,magogi,magogz,False
+TR28408,nobelatde gegamosmi rupehi hohogi retiga gegamosmi,6,gegafoffi,gegamosmi,gegamosmi,False
+TR28408,alo,1,axo,ado,axo,True
+TR28424,ora nokumtu,2,vojucku,eobudku,eobudau,False
+TR28424,lerolir reye,2,iege,iepe,qexe,False
+TR28424,omo padulhu ora nipu retiga supame amo,7,amo,ado,ado,False
+TR28424,misa nipu osoki mukik sayuke,5,aaxuae,japube,jaxube,False
+TR28424,nobelatde hotkes ora ora,4,oqa,oia,oia,False
+TR28449,lisude nobelatde ora,3,qre,arm,aro,False
+TR28449,nipu supame nobelatde ora ora hademkon teklore teklore,8,tykrsri,tykliry,tyklary,False
+TR28449,koltibe leloda tobu,3,tibo,tibo,tibo,True
+TR28449,odisa gegamosmi nowegami alo ora palwa nobelatde,7,nabyletdy,nabqlutdy,nabqlutdq,False
+TR28449,pindolgi ora ora nimeso,4,numqkk,numysi,nemosi,False
+TR28456,supame,1,susuname,surame,suname,False
+TR28456,nobelatde lopikmil elhuhes gegamosmi owi reno,6,rerepo,rereno,rereno,False
+TR28456,gikat bipayu rupehi ayil agupo teklore osoki,7,oosoii,oosomi,oosomi,False
+TR28456,teklore goso nipu sayuke amo ora,6,oota,oora,oora,False
+TR28456,ora kanpi sayuke,3,sasayuie,sayume,sayure,False
+TR28788,magogi supame ayil,3,aayil,aayil,ayil,True
+TR28788,behokhal teklore yawuwo mobagi dogeyu nipu,6,ninipu,ninipu,ninbpu,True
+TR28788,nowegami teklore ora tekla irno,5,irirno,irirno,irirnu,True
+TR28788,goso puma suhum kekutem teklore gegamosmi dogeyu,7,ddogddoggeyu,dodogeyu,ddoddogeyu,False
+TR28788,ora,1,oora,oora,oosa,True
+TR28886,ora nobelatde dogeyu ewadaro gegamosmi lisude,6,edusil,edusil,jedusil,True
+TR28886,seko dogeyu reyupi nobelatde misa,5,asim,asim,jasim,True
+TR28886,wumasa gegamosmi suye,3,jeyzus,eyus,zeyus,False
+TR28886,itol,1,looti,loti,looti,True
+TR28886,bonkam,1,maknoob,maknob,maknoob,True
+TR28905,gegamosmi nowegami nipu hotkes,4,hotkes,hotkes,hoties,True
+TR28905,muma teklore nobelatde,3,hovefanxe,hovezahre,hovefahre,False
+TR28905,padulhu ora dumta lalolubi demti dukho minpi towodusyu,8,towodusyu,hokorugmu,nokorugmu,False
+TR28905,gegamosmi ora,2,ofa,ofa,ofo,True
+TR28905,teklore nowegami dusan tenine lisude goso,6,xogo,uogo,aogo,False
+TR28971,nobelatde ayil teklore,3,tekiode,tekioke,tzkioke,False
+TR28971,ewadaro teklore silegako,3,sitegako,siiegako,sizegako,False
+TR28971,nokumtu danilwo dipobe,3,dipobef,dipobe,dipjbe,False
+TR28971,nogi,1,njgi,nogi,njgi,True
+TR28971,itaweyi demti reno retiga,4,kztiga,ketiga,ketiga,False
+TR29002,nobelatde ora nowegami nobelatde pindolgi,5,pinpindolgi,pinpindolgi,pinpindolgij,True
+TR29002,nopoben lerolir ora soliso eskunla ayil,6,yblaybla,aayil,yila,False
+TR29002,towodusyu nobelatde nipu yopipu,4,yopkyopkpu,yoyopipu,yoyopipu,False
+TR29002,teklore tobu nudam nowegami dogeyu pindolgi rupehi ora,8,rarajoj,oora,oora,False
+TR29002,retiga puma,2,pujpujma,pupuma,pupumaj,False
+TR29013,dogeyu teklore,2,gebyoie,gexyoie,gexyoee,False
+TR29013,ayil nobelatde,2,aosecaiqe,aosecaiqe,aooeaaiqe,True
+TR29013,hotkes boyoru,2,oopoiu,oopoiu,oopoiu,True
+TR29013,sibadat nobelatde leloda,3,yecoua,yecoqa,yecoua,True
+TR29013,kisponrin kisponrin,2,xilcoeeig,xijcoeiic,xijcoeeic,False
+TR29043,didikti dusan sokgo nowegami nowegami emnu towodusyu itol,8,ipohon,imoeon,isoeon,False
+TR29043,ora notalege muma eskunla dusan nobelatde nudam,7,muzaian,guwafan,muwafan,False
+TR29043,tekla ora ripewabu mordeki,4,lonzegiin,fokwediin,fokwediin,False
+TR29043,hepel,1,geyeken,geieeen,zeieeen,False
+TR29043,ora alpa dogeyu,3,mopexuun,wozeruun,wozeruun,False
+TR29081,palwa nowegami,2,nowegiamiin,noweqamiin,nowegamiin,False
+TR29081,tenrubemo teklore nipu pindolgi nude nobelatde,6,nolelarneen,noleladneen,noleladdeen,False
+TR29081,dusan renemi gegamosmi ora towodusyu ninalu,6,ninalauun,ninaluun,ninaluun,False
+TR29081,padulhu hepel dulmi rehor lalolubi nogi,6,noeiin,noqiin,noqiin,False
+TR29081,amo,1,amoon,amoon,amioon,True
+TR29092,koltibe,1,ealnixeen,ealnileen,ealpixeen,False
+TR29092,gonupen,1,aanulenen,aanulenen,aanujenen,True
+TR29092,hotkes amo misa tenmo nudam dimi nobelatde dogeyu,8,zoceyuun,zoceyuun,xoceyuun,True
+TR29092,hepel yanahu teklore sinus ora dusan ripewabu nokumtu,8,naeumpuun,nogumpuun,nagumpuun,False
+TR29092,dogunti,1,xaaunpiin,xaaunniin,xacunpiin,False
+TR29159,pishe lawut lisude,3,fisude,risude,rirude,False
+TR29159,magogi ora,2,oxa,oxa,oha,True
+TR29159,tekla hademkon lasidi pinabo,4,pineabo,pinabo,pinabeo,False
+TR29159,nobelatde leloda,2,rhrrda,reroda,rerora,False
+TR29159,hotkes retiga lopikmil biktobu nipu supame itaweyi teklore,8,tekfrxh,tekroxe,tekrexe,False
+TR29216,goso,1,osovo,sogo,sovgov,False
+TR29216,ora nogi kuta aspulha nedeyagu nude,6,dunev,denu,denu,False
+TR29216,nipu irno retiga tekla,4,latevk,latek,latevk,True
+TR29216,pindolgi ora mobagi hepel ora nowegami nokumtu,7,mukovnut,kumtuno,kumtuvno,False
+TR29216,ora ora itaweyi,3,tawevyii,taweyii,taweyiv,False
+TR29237,natuno seyoti,2,aoyixse,eokitese,yoyitese,False
+TR29237,lalolubi nudam tagak,3,iamvata,aauayta,aauayta,False
+TR29237,misa,1,uarimi,uaximi,uauimi,False
+TR29237,towodusyu,1,yoiuxgueoto,voyujuukoto,voyujuykoto,False
+TR29237,teklore kisponrin nowegami mordeki gegamosmi ewisbir dogeyu modukutpu,8,iupuyuuromo,ruruyuhdomo,ruruyuhwomo,False
+TR29265,nogi,1,neogeiin,neogiin,neogeiin,True
+TR29265,ora ora,2,oreaan,oaaan,ohaan,False
+TR29265,itaweyi seyoti,2,seyotiin,seseyotiin,seyotiin,True
+TR29265,boyoru dipobe pishe,3,pispisheen,pispisheen,pisheen,True
+TR29265,puma retiga nobelatde supame supame mogi ayil,7,ayigin,ayiain,ayiein,False
+TR29272,tunus mobagi danilwo nipu ginan ora nobelatde,7,molubklotdk,momobelatde,momobelatdk,False
+TR29272,itaweyi nipu mobagi,3,lokubagii,lolobagi,lolobagi,False
+TR29272,dogeyu oli nobelatde ewadaro boyoru biktobu,6,bikbiktobu,bikbiktobu,bikbiktubu,True
+TR29272,nipu,1,milipu,milipu,lilipu,True
+TR29272,gimri ora nobelatde,3,molubklatidik,momobelatde,momobelatdk,False
+TR29275,alo titwi neger,3,rdgdq,regex,reger,False
+TR29275,wutu emnu teklore supame nobelatde retiga demti lorha,8,whrol,ahrol,arrol,False
+TR29275,nipu hademkon pila supame,4,etapus,ewapus,ecapus,False
+TR29275,hemik,1,kiheh,kiheh,kihei,True
+TR29275,hotkes,1,sektoh,sektoh,hektoh,True
+TR29359,muma yayi supame itol bonkam,5,pqniyqmi,bqnkqm,bqnkim,False
+TR29359,gikat gilu,2,uqlq,gqlq,gqly,False
+TR29359,yawuwo nobelatde nipu widaso yanahu yuboga,6,yqbqgq,yqbqgq,yuqbqgq,True
+TR29359,hena nerdita borumbisi,3,bqrqmipqsq,bqrqmbqsq,bqrqmbqsi,False
+TR29359,supame nowegami nudam,3,niqdqmi,nqdqm,nuqdqm,False
+TR29421,bonkam yuboga kekutem,3,miearure,emarure,meaurer,False
+TR29421,nobelatde,1,lealaeioni,eialaqeno,eealaqeno,False
+TR29421,reruda ora nudam worpa nunan dalkal,6,alluma,ralkal,ralral,False
+TR29421,nipu yuti,2,iayu,iayu,aiyu,True
+TR29421,nobelatde supame ayil ora,4,aro,rao,rao,False
+TR29434,ora padulhu ayil nobelatde lisude wanehim nudam palwa,8,jafqa,aafa,aaca,False
+TR29434,luba dukho supame sesokogi,4,meooi,eoooi,aoooi,False
+TR29434,misa ora,2,oa,oa,oao,True
+TR29434,gobulsi,1,vufmioo,foufi,fiufo,False
+TR29434,boyoru,1,souoo,ouoo,ouovo,False
+TR29480,nudam osoki rebe teklore ewopum,5,ecovuue,ecovuse,ecovuse,False
+TR29480,pindolgi nowegami nerdita nimeso nobelatde supame dogeyu,7,jomeeudo,jomeeudo,jomeeudo,True
+TR29480,ayil munsowe soliso,3,yariaoso,yoriyoso,yoruyoso,False
+TR29480,adi nowegami irno,3,izvair,ixtoir,ixooir,False
+TR29480,lasidi pishe tenine ora,4,axao,oxao,oxao,False
+TR29544,padulhu,1,wakusou,wakusou,wakusouf,True
+TR29544,supame nipu teklore gurumde pebohum lasidi,6,yafiqi,yafziqi,yafiki,False
+TR29544,nowegami tehusu,2,qeeupu,qeeupu,qeeufu,True
+TR29544,mobagi,1,moiani,toiani,moiani,True
+TR29544,oli wanoyenim,2,wuakovekij,takovekij,takofekij,False
+TR29568,minetsa gisubu,2,gusubigi,gusubigi,guusubigi,True
+TR29568,dukho teklore retiga dogeyu,4,deguyodo,deguyodo,deguyodo,True
+TR29568,dipobe ora nokumtu dusan nipu latlitpi,6,aitritpalat,nitritpalat,ritritpalat,False
+TR29568,nokumtu ninalu nokumtu goso nudam ora,6,avoo,avoo,aboo,True
+TR29568,goso,1,gosogo,gosogo,gosoogo,True
+TR29616,hepel kanpi palwa magogi padulhu,5,tahuplupa,bapuxtupa,tapuxtupa,False
+TR29616,ora,1,odara,odara,odpra,True
+TR29616,nipu hemik nowegami nogi nipu,5,rituna,zibuna,iikuna,False
+TR29616,agupo pishe aspulha,3,awcuyuasa,aebuxtasa,aekuxtasa,False
+TR29616,ora ora ginan,3,sizazga,sizazga,bizazga,True
+TR29619,gimri,1,giamgg,gimmi,gimgi,False
+TR29619,retiga sorenti ora nowegami titwi,5,titwi,titwi,titwi,True
+TR29619,mobagi nobelatde teklore nudam seko nipu,6,nupi,nupi,ngpg,True
+TR29619,lasidi ora ora nobelatde dukol,5,dokus,dokug,dokug,False
+TR29619,ayil,1,ayiaa,iyaaa,iyaala,False
+TR29921,behokhal,1,hvlhckbs,hvlkvlbs,hzlhzkbs,False
+TR29921,nobelatde,1,dzlotbsnc,dzlotbsnc,dzlvtbsnc,True
+TR29921,beno,1,njbz,nnbs,njbz,True
+TR29921,supame nimeso,2,sjrzrd,somsnw,scmsnw,False
+TR29921,owi nipu ayil suktar rugewe,5,wlglru,wlglrb,wlgsri,False
+TR29950,nobelatde baboyu nobelatde sesnuham hepel eskunla ora,7,rrf,roi,rof,False
+TR29950,teklore nobelatde ewisbir gimri nipu,5,puqniq,pinw,pinw,False
+TR29950,boyoru ilunot beno,3,niby,nobs,nabs,False
+TR29950,reruda oli nipu bonkam ora,5,roc,roi,roc,True
+TR29950,gegamosmi ewisbir dolini,3,lcncdi,lznzdf,lwnzdf,False
+TR29968,nuder,1,mfceq,muceq,mtceq,False
+TR29968,puwaso nogi dusan litepas wure hepel,6,yeaec,yeoek,yeoec,False
+TR29968,ora rupehi pindolgi,3,gieuocxi,gimcokxi,gimcokfi,False
+TR29968,wuriru,1,vuqiqu,vuqiqu,vtqiqu,True
+TR29968,tukek,1,sujej,sujej,stjej,True
+TR30040,kikyul ayil beno ora hademkon irno,6,ouri,ori,iro,False
+TR30040,nakuyot,1,toyukag,toyukag,goyukag,True
+TR30040,misa lawut pishe nobelatde,4,edtalebou,edtalebog,edtalebof,False
+TR30040,nobelatde nobelatde wutu,3,utuw,utuw,utuw,True
+TR30040,nogi ora gikat nowegami rakwubi dogeyu teklore,7,erolket,erolket,erolket,True
+TR30073,dogeyu,1,dlgbyrda,dlgbyrda,dbgbyrda,True
+TR30073,koltibe,1,klltfbbka,klltfbbka,kbltfbbka,True
+TR30073,neger punusi mobagi lopikmil dusan nowegami supame,7,srpxmbsa,srpxmbsa,srpxmbsa,True
+TR30073,moyuyekam,1,milyrybkxmma,mlyrybkxmma,mbyrybkxmma,False
+TR30073,nogi,1,nilgfna,nlgfna,nbgfna,False
+TR30077,rebir,1,mkioy,mbwfm,mbwmm,False
+TR30077,ite muma demti linseme punusi nokumtu,6,atarauu,ilfrhon,ilfrhor,False
+TR30077,lerolir supame tekla nobelatde tekla,5,lotok,obfgx,obfgx,False
+TR30077,demti lisude nowegami itaweyi ilunot,5,oseitt,fgrilo,fgrilo,False
+TR30077,goso hademkon padulhu,3,akxyrzo,kxyrgcu,kxyrgca,False
+TR30082,nuder osoki yopipu goso nobelatde ayil nudam ora,8,gajoo,aaoo,gaoo,False
+TR30082,gegamosmi weryo elhuhes dogeyu nowegami,5,migaweznono,migawenono,migawenono,False
+TR30082,nogi,1,ginono,ginono,ginojno,True
+TR30082,gurumde retiga kumere,3,gemekuku,gemekuku,geaekuku,True
+TR30082,ora nopoben pindolgi litepas teklore,5,gezotektek,gezotektek,geaotektek,True
+TR30121,ora ayil,2,abio,aviv,abiv,False
+TR30121,behokhal teklore,2,venooue,wenooue,wevooue,False
+TR30121,ora medoru nogi idi,4,ioi,ivi,ivi,False
+TR30121,mordeki gegamosmi wutu gegamosmi towodusyu,5,vococuccu,wovovuvbu,covovuvvu,False
+TR30121,moyuyekam teklore dogeyu gegamosmi nobelatde,5,covecacce,vovevavve,vovevacve,False
+TR30180,ayil elhuhes nobelatde goso,4,goso,goso,goso,True
+TR30180,nobelatde loma ida ora nelibi supame,6,sueale,supale,supoale,False
+TR30180,litepas pindolgi,2,pikdolgi,pikdolgi,pimdolgi,True
+TR30180,ora sayuke kanpi sipik boswo,5,boswo,boswo,boswo,True
+TR30180,hotkes petuklat teklore ledano mukik lasidi punusi reye,8,reye,reye,reye,True
+TR30313,reye lisude teklore gegamosmi amebu ewisbir hademkon ora,8,fau,aro,axo,False
+TR30313,soliso gilu ora,3,aro,aro,axo,True
+TR30313,ora walo,2,wola,wooa,wola,True
+TR30313,boyoru,1,boyuro,boyuro,boyuuo,True
+TR30313,notalege supame kanpi,3,qitya,ninsa,ninia,False
+TR30340,lopikmil nobelatde,2,bopezayie,kopezahre,kopezahae,False
+TR30340,kasre,1,qaseree,qasexe,qayxe,False
+TR30340,piwedum,1,viweejus,viweejuj,viweejus,True
+TR30340,suhum ora nudam babuke reno moyuyekam,6,aomumeyaa,aomumeyaa,aomuveyaa,True
+TR30340,dalkal yutmipuga tekla nobelatde nipu atiliye padulhu,7,vadeuvwu,daruznu,daruzfu,False
+TR30345,rebe dogeyu ewopum ora kiwipar,5,zivaxqi,tivaqqi,tivaqqi,False
+TR30345,retiga neger mordeki hotkes magogi pirnu,6,lunip,cueig,cueig,False
+TR30345,teklore rebir ora makyo bipayu,5,vabuhi,maxuyi,mavuyi,False
+TR30345,muma,1,saju,jaju,saju,True
+TR30345,ora elhuhes,2,ieueepe,gueepea,eguweae,False
+TR30380,palwa ora ute dipobe,4,ebowii,ebopid,egopid,False
+TR30380,nobelatde lerolir tehusu aspulha reye ora padulhu dogeyu,8,uyeuod,uyegod,uyepod,False
+TR30380,lisude asibo emnu gikat,4,takig,takig,tapig,True
+TR30380,teklore,1,erolket,erolket,erolkek,True
+TR30380,padulhu irno nipu nipu nobelatde lasidi,6,idisal,idisal,itisal,True
+TR30404,pishe dogeyu hena ora,4,ozoa,oooa,ooa,False
+TR30404,hotkes,1,woqpeo,woqhep,woqzep,False
+TR30404,dipobe ora,2,ozoa,ooa,oooa,False
+TR30404,padulhu nobelatde towodusyu,3,iosoaupbuu,iotoaupvu,iotoaupvu,False
+TR30404,nobelatde owi,2,ozsi,oti,otii,False

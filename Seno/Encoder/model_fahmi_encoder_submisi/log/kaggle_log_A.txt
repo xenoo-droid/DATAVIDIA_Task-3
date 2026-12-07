@@ -1,0 +1,201 @@
+[{"stream_name":"stderr","time":8.355747826,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.355821139,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.355827702,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.355831492,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.976191999,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.97624117,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.976247062,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.976251535,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.174732292,"data":"Writing enc_model.py\n"}
+,{"stream_name":"stdout","time":17.332759954,"data":"torch 2.11.0+cu130 | numpy 2.1.3 | pandas 2.3.3\n"}
+,{"stream_name":"stdout","time":17.332797591,"data":"PLATFORM kaggle | device cuda | GPU 2 ['Tesla T4', 'Tesla T4']\n"}
+,{"stream_name":"stdout","time":17.332802593,"data":"AMP_DTYPE torch.float16 | USE_DATAPARALLEL True | HEAD ctc | MAX_LEN 1024 | TOKENS_PER_BATCH 32768 | OUT_DIR /kaggle/working | RUN A\n"}
+,{"stream_name":"stdout","time":17.871634577000002,"data":"train: /kaggle/input/competitions/task-3-datavidia-11-0/train.csv | split: /kaggle/input/datasets/fahmidzul/arkavidia-task3-enc-data/split.json | val_T: /kaggle/input/datasets/fahmidzul/arkavidia-task3-enc-data/val_T.pkl | val_TR: /kaggle/input/datasets/fahmidzul/arkavidia-task3-enc-data/val_TR.pkl\n"}
+,{"stream_name":"stdout","time":22.417018881,"data":"mesin latih 29070 | mesin val 1530 | val T 1530 episode / 7650 query | val TR 1530 episode / 1530 query\n"}
+,{"stream_name":"stdout","time":23.253288983,"data":"ctc: 25.15 M parameter  {'n_layer': 10, 'd_model': 512, 'n_head': 8, 'd_ff': 1408, 'dropout': 0.1, 'attn_dropout': 0.0}\n"}
+,{"stream_name":"stdout","time":23.59918743,"data":"slot: 25.15 M parameter  {'n_layer': 10, 'd_model': 512, 'n_head': 8, 'd_ff': 1408, 'dropout': 0.1, 'attn_dropout': 0.0}\n"}
+,{"stream_name":"stdout","time":23.703166677,"data":"pembanding: 25.15 M parameter  {'n_layer': 10, 'd_model': 512, 'n_head': 8, 'd_ff': 1408, 'dropout': 0.1, 'attn_dropout': 0.0}\n"}
+,{"stream_name":"stdout","time":23.848609252,"data":"subset evaluasi: T 2000 query | TR 300 query\n"}
+,{"stream_name":"stdout","time":30.417381746,"data":"ctc: 25.15 M parameter | {'n_layer': 10, 'd_model': 512, 'n_head': 8, 'd_ff': 1408, 'dropout': 0.1, 'attn_dropout': 0.0} | LR 0.0005 warmup 2000 TOTAL_STEPS 100000 MAX_MINUTES 660 EVAL_EVERY 3000\n"}
+,{"stream_name":"stdout","time":60.146696657,"data":"[kecepatan 50 langkah pertama] 1.67 langkah/s (0.598 s/langkah) | VRAM puncak 4.73 GB | perkiraan selesai 2026-12-02 23:15 (±11.0 jam, ±66258 langkah; belum termasuk evaluasi)\n"}
+,{"stream_name":"stdout","time":320.561208387,"data":"langkah 500 | 4.8 mnt | LR 1.25e-04 | loss 2.4092\n"}
+,{"stream_name":"stdout","time":611.688906822,"data":"langkah 1000 | 9.7 mnt | LR 2.50e-04 | loss 2.1576\n"}
+,{"stream_name":"stdout","time":904.620749433,"data":"langkah 1500 | 14.6 mnt | LR 3.75e-04 | loss 1.9740\n"}
+,{"stream_name":"stdout","time":1196.549726851,"data":"langkah 2000 | 19.4 mnt | LR 4.99e-04 | loss 1.8010\n"}
+,{"stream_name":"stdout","time":1488.798460083,"data":"langkah 2500 | 24.3 mnt | LR 4.98e-04 | loss 1.6756\n"}
+,{"stream_name":"stdout","time":1782.155731875,"data":"langkah 3000 | 29.2 mnt | LR 4.98e-04 | loss 1.5793\n"}
+,{"stream_name":"stdout","time":1799.33625068,"data":"[eval] langkah 3000 | 29.5 mnt | LR 4.98e-04 | loss 1.5793 | T acc1 0.2345 acc2 0.3135 Δ 0.7500 kosong 0.000% | TR acc2 0.3533 | skor 0.3175 *terbaik* | 1.71 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":2092.126186356,"data":"langkah 3500 | 34.4 mnt | LR 4.97e-04 | loss 1.0716\n"}
+,{"stream_name":"stdout","time":2385.277687084,"data":"langkah 4000 | 39.3 mnt | LR 4.96e-04 | loss 1.0452\n"}
+,{"stream_name":"stdout","time":2679.31967975,"data":"langkah 4500 | 44.2 mnt | LR 4.95e-04 | loss 1.0252\n"}
+,{"stream_name":"stdout","time":2972.156824413,"data":"langkah 5000 | 49.0 mnt | LR 4.93e-04 | loss 1.0104\n"}
+,{"stream_name":"stdout","time":3264.986893513,"data":"langkah 5500 | 53.9 mnt | LR 4.92e-04 | loss 0.9982\n"}
+,{"stream_name":"stdout","time":3557.367039346,"data":"langkah 6000 | 58.8 mnt | LR 4.90e-04 | loss 0.9844\n"}
+,{"stream_name":"stdout","time":3574.29676481,"data":"[eval] langkah 6000 | 59.1 mnt | LR 4.90e-04 | loss 0.9844 | T acc1 0.2815 acc2 0.3645 Δ 0.7815 kosong 0.000% | TR acc2 0.3933 | skor 0.3674 *terbaik* | 1.71 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":3867.843932328,"data":"langkah 6500 | 64.0 mnt | LR 4.89e-04 | loss 0.9086\n"}
+,{"stream_name":"stdout","time":4162.450719654,"data":"langkah 7000 | 68.9 mnt | LR 4.87e-04 | loss 0.8984\n"}
+,{"stream_name":"stdout","time":4455.692007505,"data":"langkah 7500 | 73.8 mnt | LR 4.85e-04 | loss 0.8910\n"}
+,{"stream_name":"stdout","time":4749.542414869,"data":"langkah 8000 | 78.7 mnt | LR 4.83e-04 | loss 0.8825\n"}
+,{"stream_name":"stdout","time":5042.597283029,"data":"langkah 8500 | 83.5 mnt | LR 4.81e-04 | loss 0.8731\n"}
+,{"stream_name":"stdout","time":5336.323658137,"data":"langkah 9000 | 88.4 mnt | LR 4.79e-04 | loss 0.8668\n"}
+,{"stream_name":"stdout","time":5353.247199961,"data":"[eval] langkah 9000 | 88.7 mnt | LR 4.79e-04 | loss 0.8668 | T acc1 0.3115 acc2 0.3940 Δ 0.7935 kosong 0.000% | TR acc2 0.4133 | skor 0.3959 *terbaik* | 1.70 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":5647.353920109,"data":"langkah 9500 | 93.6 mnt | LR 4.76e-04 | loss 0.8128\n"}
+,{"stream_name":"stdout","time":5940.576803559,"data":"langkah 10000 | 98.5 mnt | LR 4.74e-04 | loss 0.8081\n"}
+,{"stream_name":"stdout","time":6233.766398233,"data":"langkah 10500 | 103.4 mnt | LR 4.71e-04 | loss 0.8019\n"}
+,{"stream_name":"stdout","time":6526.662348541,"data":"langkah 11000 | 108.3 mnt | LR 4.68e-04 | loss 0.7955\n"}
+,{"stream_name":"stdout","time":6819.519251657,"data":"langkah 11500 | 113.2 mnt | LR 4.65e-04 | loss 0.7899\n"}
+,{"stream_name":"stdout","time":7112.295113504,"data":"langkah 12000 | 118.0 mnt | LR 4.62e-04 | loss 0.7860\n"}
+,{"stream_name":"stdout","time":7129.14461662,"data":"[eval] langkah 12000 | 118.3 mnt | LR 4.62e-04 | loss 0.7860 | T acc1 0.3300 acc2 0.4210 Δ 0.7985 kosong 0.000% | TR acc2 0.4367 | skor 0.4226 *terbaik* | 1.71 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":7129.388238722,"data":"[tahap] bobot EMA langkah 12000 disimpan: A_step12000.pt\n"}
+,{"stream_name":"stdout","time":7423.121639662,"data":"langkah 12500 | 123.2 mnt | LR 4.59e-04 | loss 0.7531\n"}
+,{"stream_name":"stdout","time":7716.329981563,"data":"langkah 13000 | 128.1 mnt | LR 4.56e-04 | loss 0.7503\n"}
+,{"stream_name":"stdout","time":8009.72238281,"data":"langkah 13500 | 133.0 mnt | LR 4.53e-04 | loss 0.7451\n"}
+,{"stream_name":"stdout","time":8303.359343803,"data":"langkah 14000 | 137.9 mnt | LR 4.49e-04 | loss 0.7395\n"}
+,{"stream_name":"stdout","time":8596.962688688,"data":"langkah 14500 | 142.8 mnt | LR 4.46e-04 | loss 0.7347\n"}
+,{"stream_name":"stdout","time":8890.544201229,"data":"langkah 15000 | 147.7 mnt | LR 4.42e-04 | loss 0.7304\n"}
+,{"stream_name":"stdout","time":8907.349532209,"data":"[eval] langkah 15000 | 147.9 mnt | LR 4.42e-04 | loss 0.7304 | T acc1 0.3460 acc2 0.4380 Δ 0.8020 kosong 0.000% | TR acc2 0.4500 | skor 0.4392 *terbaik* | 1.70 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":9201.180059233,"data":"langkah 15500 | 152.8 mnt | LR 4.38e-04 | loss 0.7064\n"}
+,{"stream_name":"stdout","time":9495.249426363,"data":"langkah 16000 | 157.7 mnt | LR 4.34e-04 | loss 0.7026\n"}
+,{"stream_name":"stdout","time":9790.019478887,"data":"langkah 16500 | 162.7 mnt | LR 4.30e-04 | loss 0.6961\n"}
+,{"stream_name":"stdout","time":10083.756217145,"data":"langkah 17000 | 167.6 mnt | LR 4.26e-04 | loss 0.6944\n"}
+,{"stream_name":"stdout","time":10377.947612397,"data":"langkah 17500 | 172.5 mnt | LR 4.22e-04 | loss 0.6920\n"}
+,{"stream_name":"stdout","time":10670.445207486,"data":"langkah 18000 | 177.3 mnt | LR 4.18e-04 | loss 0.6886\n"}
+,{"stream_name":"stdout","time":10687.347195643,"data":"[eval] langkah 18000 | 177.6 mnt | LR 4.18e-04 | loss 0.6886 | T acc1 0.3500 acc2 0.4500 Δ 0.7985 kosong 0.000% | TR acc2 0.4467 | skor 0.4497 *terbaik* | 1.70 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":10979.51038965,"data":"langkah 18500 | 182.5 mnt | LR 4.13e-04 | loss 0.6656\n"}
+,{"stream_name":"stdout","time":11271.029721674,"data":"langkah 19000 | 187.3 mnt | LR 4.09e-04 | loss 0.6646\n"}
+,{"stream_name":"stdout","time":11563.331617616,"data":"langkah 19500 | 192.2 mnt | LR 4.04e-04 | loss 0.6627\n"}
+,{"stream_name":"stdout","time":11853.96750624,"data":"langkah 20000 | 197.1 mnt | LR 4.00e-04 | loss 0.6604\n"}
+,{"stream_name":"stdout","time":12144.544279662,"data":"langkah 20500 | 201.9 mnt | LR 3.95e-04 | loss 0.6572\n"}
+,{"stream_name":"stdout","time":12436.0109166,"data":"langkah 21000 | 206.8 mnt | LR 3.91e-04 | loss 0.6552\n"}
+,{"stream_name":"stdout","time":12452.839894658,"data":"[eval] langkah 21000 | 207.0 mnt | LR 3.91e-04 | loss 0.6552 | T acc1 0.3635 acc2 0.4635 Δ 0.8035 kosong 0.000% | TR acc2 0.4500 | skor 0.4622 *terbaik* | 1.72 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":12744.598323541,"data":"langkah 21500 | 211.9 mnt | LR 3.86e-04 | loss 0.6369\n"}
+,{"stream_name":"stdout","time":13035.695702766,"data":"langkah 22000 | 216.8 mnt | LR 3.81e-04 | loss 0.6331\n"}
+,{"stream_name":"stdout","time":13326.507010049,"data":"langkah 22500 | 221.6 mnt | LR 3.76e-04 | loss 0.6342\n"}
+,{"stream_name":"stdout","time":13617.445638443,"data":"langkah 23000 | 226.5 mnt | LR 3.71e-04 | loss 0.6329\n"}
+,{"stream_name":"stdout","time":13908.334100152,"data":"langkah 23500 | 231.3 mnt | LR 3.66e-04 | loss 0.6292\n"}
+,{"stream_name":"stdout","time":14199.172164044,"data":"langkah 24000 | 236.1 mnt | LR 3.61e-04 | loss 0.6258\n"}
+,{"stream_name":"stdout","time":14215.964978856,"data":"[eval] langkah 24000 | 236.4 mnt | LR 3.61e-04 | loss 0.6258 | T acc1 0.3810 acc2 0.4770 Δ 0.8120 kosong 0.000% | TR acc2 0.4600 | skor 0.4753 *terbaik* | 1.72 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":14216.156025881,"data":"[tahap] bobot EMA langkah 24000 disimpan: A_step24000.pt\n"}
+,{"stream_name":"stdout","time":14507.622490291,"data":"langkah 24500 | 241.3 mnt | LR 3.55e-04 | loss 0.6043\n"}
+,{"stream_name":"stdout","time":14799.257307909,"data":"langkah 25000 | 246.2 mnt | LR 3.50e-04 | loss 0.6031\n"}
+,{"stream_name":"stdout","time":15091.142576475,"data":"langkah 25500 | 251.0 mnt | LR 3.45e-04 | loss 0.6014\n"}
+,{"stream_name":"stdout","time":15382.914315987,"data":"langkah 26000 | 255.9 mnt | LR 3.40e-04 | loss 0.5994\n"}
+,{"stream_name":"stdout","time":15674.125630321,"data":"langkah 26500 | 260.7 mnt | LR 3.34e-04 | loss 0.5981\n"}
+,{"stream_name":"stdout","time":15964.995783439,"data":"langkah 27000 | 265.6 mnt | LR 3.29e-04 | loss 0.5966\n"}
+,{"stream_name":"stdout","time":15981.701937105,"data":"[eval] langkah 27000 | 265.9 mnt | LR 3.29e-04 | loss 0.5966 | T acc1 0.3925 acc2 0.4920 Δ 0.8145 kosong 0.000% | TR acc2 0.4867 | skor 0.4915 *terbaik* | 1.72 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":16273.095016348,"data":"langkah 27500 | 270.7 mnt | LR 3.23e-04 | loss 0.5727\n"}
+,{"stream_name":"stdout","time":16564.055228102,"data":"langkah 28000 | 275.6 mnt | LR 3.18e-04 | loss 0.5764\n"}
+,{"stream_name":"stdout","time":16854.955103179,"data":"langkah 28500 | 280.4 mnt | LR 3.12e-04 | loss 0.5746\n"}
+,{"stream_name":"stdout","time":17145.93108518,"data":"langkah 29000 | 285.3 mnt | LR 3.07e-04 | loss 0.5729\n"}
+,{"stream_name":"stdout","time":17437.469889362,"data":"langkah 29500 | 290.1 mnt | LR 3.01e-04 | loss 0.5723\n"}
+,{"stream_name":"stdout","time":17728.670838901,"data":"langkah 30000 | 295.0 mnt | LR 2.96e-04 | loss 0.5711\n"}
+,{"stream_name":"stdout","time":17745.483106327,"data":"[eval] langkah 30000 | 295.2 mnt | LR 2.96e-04 | loss 0.5711 | T acc1 0.3910 acc2 0.4940 Δ 0.8165 kosong 0.000% | TR acc2 0.5000 | skor 0.4946 *terbaik* | 1.72 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":18037.209059301,"data":"langkah 30500 | 300.1 mnt | LR 2.90e-04 | loss 0.5647\n"}
+,{"stream_name":"stdout","time":18328.2058451,"data":"langkah 31000 | 305.0 mnt | LR 2.84e-04 | loss 0.5594\n"}
+,{"stream_name":"stdout","time":18618.976275517,"data":"langkah 31500 | 309.8 mnt | LR 2.79e-04 | loss 0.5588\n"}
+,{"stream_name":"stdout","time":18910.230573003,"data":"langkah 32000 | 314.7 mnt | LR 2.73e-04 | loss 0.5571\n"}
+,{"stream_name":"stdout","time":19201.623133791,"data":"langkah 32500 | 319.5 mnt | LR 2.67e-04 | loss 0.5560\n"}
+,{"stream_name":"stdout","time":19493.236023797,"data":"langkah 33000 | 324.4 mnt | LR 2.62e-04 | loss 0.5543\n"}
+,{"stream_name":"stdout","time":19509.997741962,"data":"[eval] langkah 33000 | 324.7 mnt | LR 2.62e-04 | loss 0.5543 | T acc1 0.4125 acc2 0.5140 Δ 0.8185 kosong 0.000% | TR acc2 0.5033 | skor 0.5129 *terbaik* | 1.72 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":19801.44608436,"data":"langkah 33500 | 329.5 mnt | LR 2.56e-04 | loss 0.5388\n"}
+,{"stream_name":"stdout","time":20093.235173733,"data":"langkah 34000 | 334.4 mnt | LR 2.50e-04 | loss 0.5400\n"}
+,{"stream_name":"stdout","time":20383.929153949,"data":"langkah 34500 | 339.2 mnt | LR 2.44e-04 | loss 0.5398\n"}
+,{"stream_name":"stdout","time":20675.026461559,"data":"langkah 35000 | 344.1 mnt | LR 2.39e-04 | loss 0.5390\n"}
+,{"stream_name":"stdout","time":20966.169631521,"data":"langkah 35500 | 348.9 mnt | LR 2.33e-04 | loss 0.5370\n"}
+,{"stream_name":"stdout","time":21257.116547633,"data":"langkah 36000 | 353.8 mnt | LR 2.27e-04 | loss 0.5366\n"}
+,{"stream_name":"stdout","time":21273.961823733,"data":"[eval] langkah 36000 | 354.1 mnt | LR 2.27e-04 | loss 0.5366 | T acc1 0.4250 acc2 0.5255 Δ 0.8230 kosong 0.000% | TR acc2 0.5300 | skor 0.5260 *terbaik* | 1.72 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":21274.154186994,"data":"[tahap] bobot EMA langkah 36000 disimpan: A_step36000.pt\n"}
+,{"stream_name":"stdout","time":21565.969823896,"data":"langkah 36500 | 358.9 mnt | LR 2.21e-04 | loss 0.5234\n"}
+,{"stream_name":"stdout","time":21857.274316069,"data":"langkah 37000 | 363.8 mnt | LR 2.16e-04 | loss 0.5234\n"}
+,{"stream_name":"stdout","time":22149.027832009,"data":"langkah 37500 | 368.6 mnt | LR 2.10e-04 | loss 0.5216\n"}
+,{"stream_name":"stdout","time":22440.478249194,"data":"langkah 38000 | 373.5 mnt | LR 2.05e-04 | loss 0.5196\n"}
+,{"stream_name":"stdout","time":22731.530225072,"data":"langkah 38500 | 378.4 mnt | LR 1.99e-04 | loss 0.5184\n"}
+,{"stream_name":"stdout","time":23022.68584638,"data":"langkah 39000 | 383.2 mnt | LR 1.94e-04 | loss 0.5179\n"}
+,{"stream_name":"stdout","time":23039.36855921,"data":"[eval] langkah 39000 | 383.5 mnt | LR 1.94e-04 | loss 0.5179 | T acc1 0.4255 acc2 0.5225 Δ 0.8170 kosong 0.000% | TR acc2 0.5333 | skor 0.5236 | 1.72 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":23330.716329087,"data":"langkah 39500 | 388.3 mnt | LR 1.88e-04 | loss 0.5058\n"}
+,{"stream_name":"stdout","time":23622.475538235,"data":"langkah 40000 | 393.2 mnt | LR 1.82e-04 | loss 0.5060\n"}
+,{"stream_name":"stdout","time":23913.95824857,"data":"langkah 40500 | 398.1 mnt | LR 1.77e-04 | loss 0.5064\n"}
+,{"stream_name":"stdout","time":24204.595934048,"data":"langkah 41000 | 402.9 mnt | LR 1.72e-04 | loss 0.5061\n"}
+,{"stream_name":"stdout","time":24495.693813598,"data":"langkah 41500 | 407.8 mnt | LR 1.66e-04 | loss 0.5048\n"}
+,{"stream_name":"stdout","time":24787.406653859,"data":"langkah 42000 | 412.6 mnt | LR 1.61e-04 | loss 0.5037\n"}
+,{"stream_name":"stdout","time":24804.219808843,"data":"[eval] langkah 42000 | 412.9 mnt | LR 1.61e-04 | loss 0.5037 | T acc1 0.4310 acc2 0.5365 Δ 0.8200 kosong 0.000% | TR acc2 0.5400 | skor 0.5369 *terbaik* | 1.72 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":25100.596700449,"data":"langkah 42500 | 417.8 mnt | LR 1.56e-04 | loss 0.4937\n"}
+,{"stream_name":"stdout","time":25397.497189431,"data":"langkah 43000 | 422.8 mnt | LR 1.50e-04 | loss 0.5002\n"}
+,{"stream_name":"stdout","time":25692.992862508,"data":"langkah 43500 | 427.7 mnt | LR 1.45e-04 | loss 0.4977\n"}
+,{"stream_name":"stdout","time":25986.416975272,"data":"langkah 44000 | 432.6 mnt | LR 1.40e-04 | loss 0.4944\n"}
+,{"stream_name":"stdout","time":26278.344791753,"data":"langkah 44500 | 437.5 mnt | LR 1.35e-04 | loss 0.4927\n"}
+,{"stream_name":"stdout","time":26570.386171463,"data":"langkah 45000 | 442.3 mnt | LR 1.30e-04 | loss 0.4912\n"}
+,{"stream_name":"stdout","time":26587.173041794,"data":"[eval] langkah 45000 | 442.6 mnt | LR 1.30e-04 | loss 0.4912 | T acc1 0.4340 acc2 0.5395 Δ 0.8215 kosong 0.000% | TR acc2 0.5200 | skor 0.5375 *terbaik* | 1.70 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":26880.000089218,"data":"langkah 45500 | 447.5 mnt | LR 1.25e-04 | loss 0.4822\n"}
+,{"stream_name":"stdout","time":27172.263933635,"data":"langkah 46000 | 452.4 mnt | LR 1.20e-04 | loss 0.4870\n"}
+,{"stream_name":"stdout","time":27464.656326648,"data":"langkah 46500 | 457.2 mnt | LR 1.16e-04 | loss 0.4841\n"}
+,{"stream_name":"stdout","time":27758.536890843,"data":"langkah 47000 | 462.1 mnt | LR 1.11e-04 | loss 0.4833\n"}
+,{"stream_name":"stdout","time":28053.208289729,"data":"langkah 47500 | 467.0 mnt | LR 1.06e-04 | loss 0.4836\n"}
+,{"stream_name":"stdout","time":28348.21692356,"data":"langkah 48000 | 472.0 mnt | LR 1.02e-04 | loss 0.4821\n"}
+,{"stream_name":"stdout","time":28365.365995664,"data":"[eval] langkah 48000 | 472.2 mnt | LR 1.02e-04 | loss 0.4821 | T acc1 0.4405 acc2 0.5455 Δ 0.8335 kosong 0.000% | TR acc2 0.5333 | skor 0.5443 *terbaik* | 1.70 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":28365.571447801,"data":"[tahap] bobot EMA langkah 48000 disimpan: A_step48000.pt\n"}
+,{"stream_name":"stdout","time":28660.840109242,"data":"langkah 48500 | 477.2 mnt | LR 9.71e-05 | loss 0.4780\n"}
+,{"stream_name":"stdout","time":28955.818193923,"data":"langkah 49000 | 482.1 mnt | LR 9.27e-05 | loss 0.4747\n"}
+,{"stream_name":"stdout","time":29250.60238974,"data":"langkah 49500 | 487.0 mnt | LR 8.85e-05 | loss 0.4727\n"}
+,{"stream_name":"stdout","time":29544.648973035,"data":"langkah 50000 | 491.9 mnt | LR 8.43e-05 | loss 0.4722\n"}
+,{"stream_name":"stdout","time":29838.711298716,"data":"langkah 50500 | 496.8 mnt | LR 8.03e-05 | loss 0.4709\n"}
+,{"stream_name":"stdout","time":30133.440242053,"data":"langkah 51000 | 501.7 mnt | LR 7.63e-05 | loss 0.4697\n"}
+,{"stream_name":"stdout","time":30150.396513804,"data":"[eval] langkah 51000 | 502.0 mnt | LR 7.63e-05 | loss 0.4697 | T acc1 0.4450 acc2 0.5510 Δ 0.8310 kosong 0.000% | TR acc2 0.5567 | skor 0.5516 *terbaik* | 1.70 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":30446.337830109,"data":"langkah 51500 | 506.9 mnt | LR 7.22e-05 | loss 0.4634\n"}
+,{"stream_name":"stdout","time":30740.761176253,"data":"langkah 52000 | 511.8 mnt | LR 6.84e-05 | loss 0.4626\n"}
+,{"stream_name":"stdout","time":31035.444225298,"data":"langkah 52500 | 516.8 mnt | LR 6.48e-05 | loss 0.4622\n"}
+,{"stream_name":"stdout","time":31329.945538706,"data":"langkah 53000 | 521.7 mnt | LR 6.12e-05 | loss 0.4615\n"}
+,{"stream_name":"stdout","time":31624.436487502,"data":"langkah 53500 | 526.6 mnt | LR 5.78e-05 | loss 0.4602\n"}
+,{"stream_name":"stdout","time":31916.813298438,"data":"langkah 54000 | 531.4 mnt | LR 5.45e-05 | loss 0.4601\n"}
+,{"stream_name":"stdout","time":31933.611822929,"data":"[eval] langkah 54000 | 531.7 mnt | LR 5.45e-05 | loss 0.4601 | T acc1 0.4500 acc2 0.5475 Δ 0.8310 kosong 0.000% | TR acc2 0.5667 | skor 0.5494 | 1.70 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":32225.574800285,"data":"langkah 54500 | 536.6 mnt | LR 5.11e-05 | loss 0.4509\n"}
+,{"stream_name":"stdout","time":32517.352830704,"data":"langkah 55000 | 541.5 mnt | LR 4.80e-05 | loss 0.4520\n"}
+,{"stream_name":"stdout","time":32808.927620739,"data":"langkah 55500 | 546.3 mnt | LR 4.50e-05 | loss 0.4518\n"}
+,{"stream_name":"stdout","time":33099.570640069,"data":"langkah 56000 | 551.2 mnt | LR 4.22e-05 | loss 0.4510\n"}
+,{"stream_name":"stdout","time":33390.715445314,"data":"langkah 56500 | 556.0 mnt | LR 3.94e-05 | loss 0.4501\n"}
+,{"stream_name":"stdout","time":33682.213762815,"data":"langkah 57000 | 560.9 mnt | LR 3.68e-05 | loss 0.4490\n"}
+,{"stream_name":"stdout","time":33698.973484593,"data":"[eval] langkah 57000 | 561.1 mnt | LR 3.68e-05 | loss 0.4490 | T acc1 0.4420 acc2 0.5565 Δ 0.8300 kosong 0.000% | TR acc2 0.5567 | skor 0.5565 *terbaik* | 1.72 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":33991.334942435,"data":"langkah 57500 | 566.0 mnt | LR 3.41e-05 | loss 0.4453\n"}
+,{"stream_name":"stdout","time":34282.306402872,"data":"langkah 58000 | 570.9 mnt | LR 3.17e-05 | loss 0.4438\n"}
+,{"stream_name":"stdout","time":34573.452807302,"data":"langkah 58500 | 575.7 mnt | LR 2.95e-05 | loss 0.4430\n"}
+,{"stream_name":"stdout","time":34864.245568194,"data":"langkah 59000 | 580.6 mnt | LR 2.73e-05 | loss 0.4431\n"}
+,{"stream_name":"stdout","time":35154.794260387,"data":"langkah 59500 | 585.4 mnt | LR 2.53e-05 | loss 0.4439\n"}
+,{"stream_name":"stdout","time":35445.482256664,"data":"langkah 60000 | 590.3 mnt | LR 2.34e-05 | loss 0.4433\n"}
+,{"stream_name":"stdout","time":35462.018540566,"data":"[eval] langkah 60000 | 590.5 mnt | LR 2.34e-05 | loss 0.4433 | T acc1 0.4450 acc2 0.5520 Δ 0.8275 kosong 0.000% | TR acc2 0.5533 | skor 0.5521 | 1.72 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":35462.100345431,"data":"[tahap] bobot EMA langkah 60000 disimpan: A_step60000.pt\n"}
+,{"stream_name":"stdout","time":35753.141030989,"data":"langkah 60500 | 595.4 mnt | LR 2.15e-05 | loss 0.4370\n"}
+,{"stream_name":"stdout","time":36043.891923137,"data":"langkah 61000 | 600.2 mnt | LR 1.99e-05 | loss 0.4378\n"}
+,{"stream_name":"stdout","time":36333.414614603,"data":"langkah 61500 | 605.1 mnt | LR 1.83e-05 | loss 0.4395\n"}
+,{"stream_name":"stdout","time":36625.578588463,"data":"langkah 62000 | 609.9 mnt | LR 1.69e-05 | loss 0.4402\n"}
+,{"stream_name":"stdout","time":36917.069091564,"data":"langkah 62500 | 614.8 mnt | LR 1.57e-05 | loss 0.4399\n"}
+,{"stream_name":"stdout","time":37208.346471617,"data":"langkah 63000 | 619.6 mnt | LR 1.45e-05 | loss 0.4408\n"}
+,{"stream_name":"stdout","time":37224.945586412,"data":"[eval] langkah 63000 | 619.9 mnt | LR 1.45e-05 | loss 0.4408 | T acc1 0.4455 acc2 0.5500 Δ 0.8270 kosong 0.000% | TR acc2 0.5600 | skor 0.5510 | 1.72 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":37517.121211734,"data":"langkah 63500 | 624.8 mnt | LR 1.34e-05 | loss 0.4426\n"}
+,{"stream_name":"stdout","time":37809.029976793,"data":"langkah 64000 | 629.6 mnt | LR 1.26e-05 | loss 0.4436\n"}
+,{"stream_name":"stdout","time":38102.094510111,"data":"langkah 64500 | 634.5 mnt | LR 1.18e-05 | loss 0.4430\n"}
+,{"stream_name":"stdout","time":38394.923542989,"data":"langkah 65000 | 639.4 mnt | LR 1.12e-05 | loss 0.4416\n"}
+,{"stream_name":"stdout","time":38688.74890404,"data":"langkah 65500 | 644.3 mnt | LR 1.07e-05 | loss 0.4412\n"}
+,{"stream_name":"stdout","time":38982.617842835,"data":"langkah 66000 | 649.2 mnt | LR 1.03e-05 | loss 0.4397\n"}
+,{"stream_name":"stdout","time":38999.520957364,"data":"[eval] langkah 66000 | 649.5 mnt | LR 1.03e-05 | loss 0.4397 | T acc1 0.4470 acc2 0.5520 Δ 0.8310 kosong 0.000% | TR acc2 0.5600 | skor 0.5528 | 1.71 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":39293.292442528,"data":"langkah 66500 | 654.4 mnt | LR 1.01e-05 | loss 0.4361\n"}
+,{"stream_name":"stdout","time":39586.455118749,"data":"langkah 67000 | 659.3 mnt | LR 1.00e-05 | loss 0.4374\n"}
+,{"stream_name":"stdout","time":39647.447547295,"data":"[eval] langkah 67075 | 660.3 mnt | LR 1.00e-05 | loss 0.4384 | T acc1 0.4455 acc2 0.5530 Δ 0.8310 kosong 0.000% | TR acc2 0.5633 | skor 0.5540 | 1.70 langkah/s | eval 17s\n"}
+,{"stream_name":"stdout","time":39647.915092316,"data":"SELESAI (MAX_MINUTES): langkah 67075, 660.3 menit, skor terbaik 0.5565 | log /kaggle/working/logs/train_log_A.csv | checkpoint /kaggle/working/checkpoints/A_best.pt / _last.pt\n"}
+,{"stream_name":"stdout","time":39662.172834713,"data":"best.pt langkah 57000: skor tersimpan 0.5565 | T acc2 tersimpan 0.5565 -\u003e dimuat ulang 0.5565 (SAMA)\n"}
+,{"stream_name":"stdout","time":39662.200010979,"data":"/kaggle/working/logs/train_log_A.csv                              0.0 MB\n"}
+,{"stream_name":"stdout","time":39662.200052712,"data":"/kaggle/working/checkpoints/A_best.pt                           100.6 MB\n"}
+,{"stream_name":"stdout","time":39662.200056819,"data":"/kaggle/working/checkpoints/A_last.pt                           402.5 MB\n"}
+,{"stream_name":"stdout","time":39662.200059872,"data":"/kaggle/working/checkpoints/A_step12000.pt                      100.6 MB\n"}
+,{"stream_name":"stdout","time":39662.200062817,"data":"/kaggle/working/checkpoints/A_step24000.pt                      100.6 MB\n"}
+,{"stream_name":"stdout","time":39662.200065614,"data":"/kaggle/working/checkpoints/A_step36000.pt                      100.6 MB\n"}
+,{"stream_name":"stdout","time":39662.200088584,"data":"/kaggle/working/checkpoints/A_step48000.pt                      100.6 MB\n"}
+,{"stream_name":"stdout","time":39662.200094174,"data":"/kaggle/working/checkpoints/A_step60000.pt                      100.6 MB\n"}
+,{"stream_name":"stderr","time":39668.511134053,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":39668.511167267,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":39668.684982088,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":39668.685009063,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":39669.609048783,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":39669.714348516,"data":"[NbConvertApp] Writing 131144 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":39672.523826924,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":39673.420423102,"data":"[NbConvertApp] Writing 749006 bytes to __results__.html\n"}
+]

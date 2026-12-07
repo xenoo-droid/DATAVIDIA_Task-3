@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" font-family="sans-serif" font-size="12">
+<rect width="960" height="420" fill="white"/>
+<text x="480.0" y="20" text-anchor="middle" font-size="15" font-weight="bold">Run A (CTC, 512/10/8/1408, T4 x2) - validasi dalam loop tiap 3.000 langkah</text>
+<text x="247.5" y="32" text-anchor="middle" font-weight="bold">Akurasi validasi (EMA)</text>
+<line x1="55" x2="440.0" y1="370.0" y2="370.0" stroke="#e5e5e5"/>
+<text x="49" y="374.0" text-anchor="end" fill="#555">20%</text>
+<line x1="55" x2="440.0" y1="304.0" y2="304.0" stroke="#e5e5e5"/>
+<text x="49" y="308.0" text-anchor="end" fill="#555">34%</text>
+<line x1="55" x2="440.0" y1="238.0" y2="238.0" stroke="#e5e5e5"/>
+<text x="49" y="242.0" text-anchor="end" fill="#555">48%</text>
+<line x1="55" x2="440.0" y1="172.0" y2="172.0" stroke="#e5e5e5"/>
+<text x="49" y="176.0" text-anchor="end" fill="#555">62%</text>
+<line x1="55" x2="440.0" y1="106.0" y2="106.0" stroke="#e5e5e5"/>
+<text x="49" y="110.0" text-anchor="end" fill="#555">76%</text>
+<line x1="55" x2="440.0" y1="40.0" y2="40.0" stroke="#e5e5e5"/>
+<text x="49" y="44.0" text-anchor="end" fill="#555">90%</text>
+<line x1="55.0" x2="55.0" y1="40" y2="370" stroke="#f0f0f0"/>
+<text x="55.0" y="386" text-anchor="middle" fill="#555">0k</text>
+<line x1="123.9" x2="123.9" y1="40" y2="370" stroke="#f0f0f0"/>
+<text x="123.9" y="386" text-anchor="middle" fill="#555">12k</text>
+<line x1="192.8" x2="192.8" y1="40" y2="370" stroke="#f0f0f0"/>
+<text x="192.8" y="386" text-anchor="middle" fill="#555">24k</text>
+<line x1="261.6" x2="261.6" y1="40" y2="370" stroke="#f0f0f0"/>
+<text x="261.6" y="386" text-anchor="middle" fill="#555">36k</text>
+<line x1="330.5" x2="330.5" y1="40" y2="370" stroke="#f0f0f0"/>
+<text x="330.5" y="386" text-anchor="middle" fill="#555">48k</text>
+<line x1="399.4" x2="399.4" y1="40" y2="370" stroke="#f0f0f0"/>
+<text x="399.4" y="386" text-anchor="middle" fill="#555">60k</text>
+<rect x="55" y="40" width="385.0" height="330" fill="none" stroke="#999"/>
+<text x="247.5" y="404" text-anchor="middle" fill="#333">langkah</text>
+<text x="13" y="205.0" text-anchor="middle" fill="#333" transform="rotate(-90 13 205.0)">akurasi</text>
+<polyline points="72.2,110.7 89.4,95.9 106.7,90.2 123.9,87.8 141.1,86.2 158.3,87.8 175.5,85.5 192.8,81.5 210.0,80.3 227.2,79.4 244.4,78.4 261.6,76.3 278.9,79.1 296.1,77.7 313.3,77.0 330.5,71.3 347.7,72.5 365.0,72.5 382.2,73.0 399.4,74.2 416.6,74.4 433.8,72.5 440.0,72.5" fill="none" stroke="#7b5ea7" stroke-width="2"/>
+<circle cx="72.2" cy="110.7" r="2.3" fill="#7b5ea7"/>
+<circle cx="89.4" cy="95.9" r="2.3" fill="#7b5ea7"/>
+<circle cx="106.7" cy="90.2" r="2.3" fill="#7b5ea7"/>
+<circle cx="123.9" cy="87.8" r="2.3" fill="#7b5ea7"/>
+<circle cx="141.1" cy="86.2" r="2.3" fill="#7b5ea7"/>
+<circle cx="158.3" cy="87.8" r="2.3" fill="#7b5ea7"/>
+<circle cx="175.5" cy="85.5" r="2.3" fill="#7b5ea7"/>
+<circle cx="192.8" cy="81.5" r="2.3" fill="#7b5ea7"/>
+<circle cx="210.0" cy="80.3" r="2.3" fill="#7b5ea7"/>
+<circle cx="227.2" cy="79.4" r="2.3" fill="#7b5ea7"/>
+<circle cx="244.4" cy="78.4" r="2.3" fill="#7b5ea7"/>
+<circle cx="261.6" cy="76.3" r="2.3" fill="#7b5ea7"/>
+<circle cx="278.9" cy="79.1" r="2.3" fill="#7b5ea7"/>
+<circle cx="296.1" cy="77.7" r="2.3" fill="#7b5ea7"/>
+<circle cx="313.3" cy="77.0" r="2.3" fill="#7b5ea7"/>
+<circle cx="330.5" cy="71.3" r="2.3" fill="#7b5ea7"/>
+<circle cx="347.7" cy="72.5" r="2.3" fill="#7b5ea7"/>
+<circle cx="365.0" cy="72.5" r="2.3" fill="#7b5ea7"/>
+<circle cx="382.2" cy="73.0" r="2.3" fill="#7b5ea7"/>
+<circle cx="399.4" cy="74.2" r="2.3" fill="#7b5ea7"/>
+<circle cx="416.6" cy="74.4" r="2.3" fill="#7b5ea7"/>
+<circle cx="433.8" cy="72.5" r="2.3" fill="#7b5ea7"/>
+<circle cx="440.0" cy="72.5" r="2.3" fill="#7b5ea7"/>
+<line x1="290.0" x2="310.0" y1="306" y2="306" stroke="#7b5ea7" stroke-width="2"/>
+<text x="315.0" y="310" fill="#222">T akurasi Δ</text>
+<polyline points="72.2,316.5 89.4,292.4 106.7,278.5 123.9,265.8 141.1,257.8 158.3,252.1 175.5,245.8 192.8,239.4 210.0,232.3 227.2,231.4 244.4,222.0 261.6,216.6 278.9,218.0 296.1,211.4 313.3,210.0 330.5,207.1 347.7,204.5 365.0,206.2 382.2,201.9 399.4,204.1 416.6,205.0 433.8,204.1 440.0,203.6" fill="none" stroke="#1f77b4" stroke-width="2"/>
+<circle cx="72.2" cy="316.5" r="2.3" fill="#1f77b4"/>
+<circle cx="89.4" cy="292.4" r="2.3" fill="#1f77b4"/>
+<circle cx="106.7" cy="278.5" r="2.3" fill="#1f77b4"/>
+<circle cx="123.9" cy="265.8" r="2.3" fill="#1f77b4"/>
+<circle cx="141.1" cy="257.8" r="2.3" fill="#1f77b4"/>
+<circle cx="158.3" cy="252.1" r="2.3" fill="#1f77b4"/>
+<circle cx="175.5" cy="245.8" r="2.3" fill="#1f77b4"/>
+<circle cx="192.8" cy="239.4" r="2.3" fill="#1f77b4"/>
+<circle cx="210.0" cy="232.3" r="2.3" fill="#1f77b4"/>
+<circle cx="227.2" cy="231.4" r="2.3" fill="#1f77b4"/>
+<circle cx="244.4" cy="222.0" r="2.3" fill="#1f77b4"/>
+<circle cx="261.6" cy="216.6" r="2.3" fill="#1f77b4"/>
+<circle cx="278.9" cy="218.0" r="2.3" fill="#1f77b4"/>
+<circle cx="296.1" cy="211.4" r="2.3" fill="#1f77b4"/>
+<circle cx="313.3" cy="210.0" r="2.3" fill="#1f77b4"/>
+<circle cx="330.5" cy="207.1" r="2.3" fill="#1f77b4"/>
+<circle cx="347.7" cy="204.5" r="2.3" fill="#1f77b4"/>
+<circle cx="365.0" cy="206.2" r="2.3" fill="#1f77b4"/>
+<circle cx="382.2" cy="201.9" r="2.3" fill="#1f77b4"/>
+<circle cx="399.4" cy="204.1" r="2.3" fill="#1f77b4"/>
+<circle cx="416.6" cy="205.0" r="2.3" fill="#1f77b4"/>
+<circle cx="433.8" cy="204.1" r="2.3" fill="#1f77b4"/>
+<circle cx="440.0" cy="203.6" r="2.3" fill="#1f77b4"/>
+<line x1="290.0" x2="310.0" y1="322" y2="322" stroke="#1f77b4" stroke-width="2"/>
+<text x="315.0" y="326" fill="#222">T Acc@2</text>
+<polyline points="72.2,297.7 89.4,278.9 106.7,269.4 123.9,258.4 141.1,252.1 158.3,253.7 175.5,252.1 192.8,247.4 210.0,234.9 227.2,228.6 244.4,227.0 261.6,214.4 278.9,212.9 296.1,209.7 313.3,219.1 330.5,212.9 347.7,201.9 365.0,197.1 382.2,201.9 399.4,203.4 416.6,200.3 433.8,200.3 440.0,198.7" fill="none" stroke="#2ca02c" stroke-width="2"/>
+<circle cx="72.2" cy="297.7" r="2.3" fill="#2ca02c"/>
+<circle cx="89.4" cy="278.9" r="2.3" fill="#2ca02c"/>
+<circle cx="106.7" cy="269.4" r="2.3" fill="#2ca02c"/>
+<circle cx="123.9" cy="258.4" r="2.3" fill="#2ca02c"/>
+<circle cx="141.1" cy="252.1" r="2.3" fill="#2ca02c"/>
+<circle cx="158.3" cy="253.7" r="2.3" fill="#2ca02c"/>
+<circle cx="175.5" cy="252.1" r="2.3" fill="#2ca02c"/>
+<circle cx="192.8" cy="247.4" r="2.3" fill="#2ca02c"/>
+<circle cx="210.0" cy="234.9" r="2.3" fill="#2ca02c"/>
+<circle cx="227.2" cy="228.6" r="2.3" fill="#2ca02c"/>
+<circle cx="244.4" cy="227.0" r="2.3" fill="#2ca02c"/>
+<circle cx="261.6" cy="214.4" r="2.3" fill="#2ca02c"/>
+<circle cx="278.9" cy="212.9" r="2.3" fill="#2ca02c"/>
+<circle cx="296.1" cy="209.7" r="2.3" fill="#2ca02c"/>
+<circle cx="313.3" cy="219.1" r="2.3" fill="#2ca02c"/>
+<circle cx="330.5" cy="212.9" r="2.3" fill="#2ca02c"/>
+<circle cx="347.7" cy="201.9" r="2.3" fill="#2ca02c"/>
+<circle cx="365.0" cy="197.1" r="2.3" fill="#2ca02c"/>
+<circle cx="382.2" cy="201.9" r="2.3" fill="#2ca02c"/>
+<circle cx="399.4" cy="203.4" r="2.3" fill="#2ca02c"/>
+<circle cx="416.6" cy="200.3" r="2.3" fill="#2ca02c"/>
+<circle cx="433.8" cy="200.3" r="2.3" fill="#2ca02c"/>
+<circle cx="440.0" cy="198.7" r="2.3" fill="#2ca02c"/>
+<line x1="290.0" x2="310.0" y1="338" y2="338" stroke="#2ca02c" stroke-width="2"/>
+<text x="315.0" y="342" fill="#222">TR Acc@2</text>
+<polyline points="72.2,353.7 89.4,331.6 106.7,317.4 123.9,308.7 141.1,301.2 158.3,299.3 175.5,292.9 192.8,284.7 210.0,279.2 227.2,280.0 244.4,269.8 261.6,263.9 278.9,263.7 296.1,261.1 313.3,259.7 330.5,256.6 347.7,254.5 365.0,252.1 382.2,255.9 399.4,254.5 416.6,254.3 433.8,253.6 440.0,254.3" fill="none" stroke="#ff7f0e" stroke-width="2"/>
+<circle cx="72.2" cy="353.7" r="2.3" fill="#ff7f0e"/>
+<circle cx="89.4" cy="331.6" r="2.3" fill="#ff7f0e"/>
+<circle cx="106.7" cy="317.4" r="2.3" fill="#ff7f0e"/>
+<circle cx="123.9" cy="308.7" r="2.3" fill="#ff7f0e"/>
+<circle cx="141.1" cy="301.2" r="2.3" fill="#ff7f0e"/>
+<circle cx="158.3" cy="299.3" r="2.3" fill="#ff7f0e"/>
+<circle cx="175.5" cy="292.9" r="2.3" fill="#ff7f0e"/>
+<circle cx="192.8" cy="284.7" r="2.3" fill="#ff7f0e"/>
+<circle cx="210.0" cy="279.2" r="2.3" fill="#ff7f0e"/>
+<circle cx="227.2" cy="280.0" r="2.3" fill="#ff7f0e"/>
+<circle cx="244.4" cy="269.8" r="2.3" fill="#ff7f0e"/>
+<circle cx="261.6" cy="263.9" r="2.3" fill="#ff7f0e"/>
+<circle cx="278.9" cy="263.7" r="2.3" fill="#ff7f0e"/>
+<circle cx="296.1" cy="261.1" r="2.3" fill="#ff7f0e"/>
+<circle cx="313.3" cy="259.7" r="2.3" fill="#ff7f0e"/>
+<circle cx="330.5" cy="256.6" r="2.3" fill="#ff7f0e"/>
+<circle cx="347.7" cy="254.5" r="2.3" fill="#ff7f0e"/>
+<circle cx="365.0" cy="252.1" r="2.3" fill="#ff7f0e"/>
+<circle cx="382.2" cy="255.9" r="2.3" fill="#ff7f0e"/>
+<circle cx="399.4" cy="254.5" r="2.3" fill="#ff7f0e"/>
+<circle cx="416.6" cy="254.3" r="2.3" fill="#ff7f0e"/>
+<circle cx="433.8" cy="253.6" r="2.3" fill="#ff7f0e"/>
+<circle cx="440.0" cy="254.3" r="2.3" fill="#ff7f0e"/>
+<line x1="290.0" x2="310.0" y1="354" y2="354" stroke="#ff7f0e" stroke-width="2"/>
+<text x="315.0" y="358" fill="#222">T Acc@1</text>
+<line x1="382.2" x2="382.2" y1="40" y2="370" stroke="#d62728" stroke-dasharray="4 3"/>
+<text x="378.2" y="191.9" text-anchor="end" fill="#d62728">best 57k: skor 55.65%</text>
+<text x="747.5" y="32" text-anchor="middle" font-weight="bold">Loss latih dan LR</text>
+<line x1="555.0" x2="940.0" y1="370.0" y2="370.0" stroke="#e5e5e5"/>
+<text x="549.0" y="374.0" text-anchor="end" fill="#555">0.00</text>
+<line x1="555.0" x2="940.0" y1="304.0" y2="304.0" stroke="#e5e5e5"/>
+<text x="549.0" y="308.0" text-anchor="end" fill="#555">0.32</text>
+<line x1="555.0" x2="940.0" y1="238.0" y2="238.0" stroke="#e5e5e5"/>
+<text x="549.0" y="242.0" text-anchor="end" fill="#555">0.64</text>
+<line x1="555.0" x2="940.0" y1="172.0" y2="172.0" stroke="#e5e5e5"/>
+<text x="549.0" y="176.0" text-anchor="end" fill="#555">0.96</text>
+<line x1="555.0" x2="940.0" y1="106.0" y2="106.0" stroke="#e5e5e5"/>
+<text x="549.0" y="110.0" text-anchor="end" fill="#555">1.28</text>
+<line x1="555.0" x2="940.0" y1="40.0" y2="40.0" stroke="#e5e5e5"/>
+<text x="549.0" y="44.0" text-anchor="end" fill="#555">1.60</text>
+<line x1="555.0" x2="555.0" y1="40" y2="370" stroke="#f0f0f0"/>
+<text x="555.0" y="386" text-anchor="middle" fill="#555">0k</text>
+<line x1="623.9" x2="623.9" y1="40" y2="370" stroke="#f0f0f0"/>
+<text x="623.9" y="386" text-anchor="middle" fill="#555">12k</text>
+<line x1="692.8" x2="692.8" y1="40" y2="370" stroke="#f0f0f0"/>
+<text x="692.8" y="386" text-anchor="middle" fill="#555">24k</text>
+<line x1="761.6" x2="761.6" y1="40" y2="370" stroke="#f0f0f0"/>
+<text x="761.6" y="386" text-anchor="middle" fill="#555">36k</text>
+<line x1="830.5" x2="830.5" y1="40" y2="370" stroke="#f0f0f0"/>
+<text x="830.5" y="386" text-anchor="middle" fill="#555">48k</text>
+<line x1="899.4" x2="899.4" y1="40" y2="370" stroke="#f0f0f0"/>
+<text x="899.4" y="386" text-anchor="middle" fill="#555">60k</text>
+<rect x="555.0" y="40" width="385.0" height="330" fill="none" stroke="#999"/>
+<text x="747.5" y="404" text-anchor="middle" fill="#333">langkah</text>
+<text x="513.0" y="205.0" text-anchor="middle" fill="#333" transform="rotate(-90 513.0 205.0)">loss</text>
+<polyline points="572.2,44.3 589.4,167.0 606.7,191.2 623.9,207.9 641.1,219.4 658.3,228.0 675.5,234.9 692.8,240.9 710.0,247.0 727.2,252.2 744.4,255.7 761.6,259.3 778.9,263.2 796.1,266.1 813.3,268.7 830.5,270.6 847.7,273.1 865.0,275.1 882.2,277.4 899.4,278.6 916.6,279.1 933.8,279.3 940.0,279.6" fill="none" stroke="#444444" stroke-width="2"/>
+<circle cx="572.2" cy="44.3" r="2.3" fill="#444444"/>
+<circle cx="589.4" cy="167.0" r="2.3" fill="#444444"/>
+<circle cx="606.7" cy="191.2" r="2.3" fill="#444444"/>
+<circle cx="623.9" cy="207.9" r="2.3" fill="#444444"/>
+<circle cx="641.1" cy="219.4" r="2.3" fill="#444444"/>
+<circle cx="658.3" cy="228.0" r="2.3" fill="#444444"/>
+<circle cx="675.5" cy="234.9" r="2.3" fill="#444444"/>
+<circle cx="692.8" cy="240.9" r="2.3" fill="#444444"/>
+<circle cx="710.0" cy="247.0" r="2.3" fill="#444444"/>
+<circle cx="727.2" cy="252.2" r="2.3" fill="#444444"/>
+<circle cx="744.4" cy="255.7" r="2.3" fill="#444444"/>
+<circle cx="761.6" cy="259.3" r="2.3" fill="#444444"/>
+<circle cx="778.9" cy="263.2" r="2.3" fill="#444444"/>
+<circle cx="796.1" cy="266.1" r="2.3" fill="#444444"/>
+<circle cx="813.3" cy="268.7" r="2.3" fill="#444444"/>
+<circle cx="830.5" cy="270.6" r="2.3" fill="#444444"/>
+<circle cx="847.7" cy="273.1" r="2.3" fill="#444444"/>
+<circle cx="865.0" cy="275.1" r="2.3" fill="#444444"/>
+<circle cx="882.2" cy="277.4" r="2.3" fill="#444444"/>
+<circle cx="899.4" cy="278.6" r="2.3" fill="#444444"/>
+<circle cx="916.6" cy="279.1" r="2.3" fill="#444444"/>
+<circle cx="933.8" cy="279.3" r="2.3" fill="#444444"/>
+<circle cx="940.0" cy="279.6" r="2.3" fill="#444444"/>
+<line x1="790.0" x2="810.0" y1="54" y2="54" stroke="#444444" stroke-width="2"/>
+<text x="815.0" y="58" fill="#222">loss latih CTC</text>
+<polyline points="572.2,62.1 589.4,66.5 606.7,73.9 623.9,83.9 641.1,96.6 658.3,111.5 675.5,128.3 692.8,146.7 710.0,166.5 727.2,187.1 744.4,208.2 761.6,229.3 778.9,250.2 796.1,270.3 813.3,289.5 830.5,307.0 847.7,322.8 865.0,336.3 882.2,347.2 899.4,355.5 916.6,361.0 933.8,363.6 940.0,363.8" fill="none" stroke="#e377c2" stroke-width="2"/>
+<circle cx="572.2" cy="62.1" r="2.3" fill="#e377c2"/>
+<circle cx="589.4" cy="66.5" r="2.3" fill="#e377c2"/>
+<circle cx="606.7" cy="73.9" r="2.3" fill="#e377c2"/>
+<circle cx="623.9" cy="83.9" r="2.3" fill="#e377c2"/>
+<circle cx="641.1" cy="96.6" r="2.3" fill="#e377c2"/>
+<circle cx="658.3" cy="111.5" r="2.3" fill="#e377c2"/>
+<circle cx="675.5" cy="128.3" r="2.3" fill="#e377c2"/>
+<circle cx="692.8" cy="146.7" r="2.3" fill="#e377c2"/>
+<circle cx="710.0" cy="166.5" r="2.3" fill="#e377c2"/>
+<circle cx="727.2" cy="187.1" r="2.3" fill="#e377c2"/>
+<circle cx="744.4" cy="208.2" r="2.3" fill="#e377c2"/>
+<circle cx="761.6" cy="229.3" r="2.3" fill="#e377c2"/>
+<circle cx="778.9" cy="250.2" r="2.3" fill="#e377c2"/>
+<circle cx="796.1" cy="270.3" r="2.3" fill="#e377c2"/>
+<circle cx="813.3" cy="289.5" r="2.3" fill="#e377c2"/>
+<circle cx="830.5" cy="307.0" r="2.3" fill="#e377c2"/>
+<circle cx="847.7" cy="322.8" r="2.3" fill="#e377c2"/>
+<circle cx="865.0" cy="336.3" r="2.3" fill="#e377c2"/>
+<circle cx="882.2" cy="347.2" r="2.3" fill="#e377c2"/>
+<circle cx="899.4" cy="355.5" r="2.3" fill="#e377c2"/>
+<circle cx="916.6" cy="361.0" r="2.3" fill="#e377c2"/>
+<circle cx="933.8" cy="363.6" r="2.3" fill="#e377c2"/>
+<circle cx="940.0" cy="363.8" r="2.3" fill="#e377c2"/>
+<line x1="790.0" x2="810.0" y1="70" y2="70" stroke="#e377c2" stroke-width="2"/>
+<text x="815.0" y="74" fill="#222">LR (x3000, skala kanan)</text>
+<text x="944.0" y="374.0" fill="#e377c2" font-size="10">0.0e-4</text>
+<text x="944.0" y="308.0" fill="#e377c2" font-size="10">1.1e-4</text>
+<text x="944.0" y="242.0" fill="#e377c2" font-size="10">2.1e-4</text>
+<text x="944.0" y="176.0" fill="#e377c2" font-size="10">3.2e-4</text>
+<text x="944.0" y="110.0" fill="#e377c2" font-size="10">4.3e-4</text>
+<text x="944.0" y="44.0" fill="#e377c2" font-size="10">5.3e-4</text>
+</svg>
